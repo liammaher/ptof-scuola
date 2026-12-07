@@ -77,14 +77,14 @@ pages and write its folder; its guides, questions and plan are written afterward
 
 1. First the folder: the school's data may simply be elsewhere (another folder opened, the zip not
    put in this one). Ask them, alone in its message: «Qui non trovo i dati della tua scuola. Se la
-   persona che ti assiste ti ha mandato il file scuola.zip: mettilo nella cartella del PTOF, chiudi
-   questa conversazione, apri il progetto PTOF e scrivi lì "Compiliamo il PTOF". Se invece nessuno
+   persona che ti assiste ti ha mandato il file scuola.zip: apri il progetto PTOF e mandami lì il
+   file, trascinandolo nella chat (se siamo già nel progetto, mandamelo qui). Se invece nessuno
    ti ha mandato niente, la tua scuola non è ancora preparata: posso leggere le pagine del PTOF
    della tua scuola su SIDI, senza cambiare niente, e preparare la cartella per la persona che ti
    assiste. Va bene?» Go on only on a yes to reading the pages, after they say nobody sent them a
    file. If they say they have the file, or that they did open the project: don't read anything.
-   If they say they just put it in this folder, run `PY P/scuola.py installa` and `PY P/scuola.py`
-   again: a school found → phase 1. Otherwise (they are in the project and it is there, or the file
+   If they attach it here, or say they just put it in this folder, run phase 1 step 0's `installa`
+   (with the attachment's path) and `PY P/scuola.py` again: a school found → phase 1. Otherwise (they are in the project and it is there, or the file
    has another name) write the note (fase 1) with the output of `scuola.py`, `scuola.py installa`,
    `ls` and `pwd`, and stop.
 2. The browser and the sign-in as in phase 3, step 2; then navigate to
@@ -111,7 +111,12 @@ pages and write its folder; its guides, questions and plan are written afterward
 ## 1. Piano: where things stand
 
 0. First `PY P/scuola.py installa`: a `scuola.zip` the maintainer sent, put in their folder, becomes
-   its `scuola/` (checked; a newer zip replaces it, their answers stay). `installata`: tell them in
+   its `scuola/` (checked; a newer zip replaces it, their answers stay). If they attached a zip in
+   this conversation (`scuola.zip`, or a zip they say holds the school's data), give its path:
+   `PY P/scuola.py installa "<the attachment's path, as the app gives it>"` (checked where it is,
+   then copied into their folder). Only with a folder open in this session (in Cowork, the
+   project's): with none open, don't install it anywhere; tell them «Apri prima il progetto PTOF
+   e mandami lì il file.» and stop. `installata`: tell them in
    one line «Ho sistemato i dati della tua scuola che ti hanno mandato.» `nessuno` or `già`: say
    nothing. `ignorato` (a zip that won't do, with the school's folder already here): go on with the
    folder there; at the end of this phase write the note (fase 1) with that line, and tell them

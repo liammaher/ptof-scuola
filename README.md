@@ -49,9 +49,9 @@ Il plugin è uguale per ogni scuola. I dati della tua stanno in una cartella `sc
 cartella del PTOF: il codice meccanografico, le pagine del portale come sono per la tua scuola, le
 guide con i testi da scrivere e le domande da farti. Senza quella cartella Claude non compila
 niente, e te lo dice. Per ora la prepara chi ti assiste con il PTOF, e te la manda come file
-`scuola.zip`: mettilo così com'è nella cartella del PTOF, senza aprirlo. Quando scrivi «Compiliamo
-il PTOF», Claude lo sistema da solo; un file nuovo, messo allo stesso posto, aggiorna i dati e le tue
-risposte restano.
+`scuola.zip`: trascinalo nella chat del progetto PTOF, senza aprirlo, e Claude lo mette al posto
+giusto (o mettilo tu nella cartella del PTOF). Un file nuovo, mandato allo stesso modo, aggiorna i
+dati e le tue risposte restano.
 
 Il motore e il suo catalogo del portale, senza dati di nessuna scuola:
 [compila-ptof](https://github.com/liammaher/compila-ptof).

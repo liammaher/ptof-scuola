@@ -25,9 +25,11 @@ or a plugin built with a school inside). A folder named by $PTOF_SCUOLA without 
 error, never a silent fallback.
 
     python3 portale/scuola.py      the school found, or «manca» and where it looked (exit 1)
-    python3 portale/scuola.py installa
+    python3 portale/scuola.py installa [ZIP]
                                    `scuola.zip` in the current folder (as the maintainer sends it,
-                                   `plugin/build.py --motore`) becomes `scuola/`, checked first
+                                   `plugin/build.py --motore`) becomes `scuola/`, checked first;
+                                   ZIP: a file elsewhere (attached in the chat), checked, then copied
+                                   here as scuola.zip and installed
 """
 import hashlib
 import json
@@ -163,13 +165,23 @@ def controlla_zip(z):
     return dati
 
 
-def installa(qui):
+def installa(qui, da=None):
     """("nessuno" | "già" | "installata" | "ignorato" | "rifiutato", what): `scuola.zip` in `qui` becomes
     `qui/scuola`. An update replaces the folder (the old one kept as scuola-precedente/); the answers and
     the run record sit beside it, never inside, so they stay. A zip that won't do (damaged, laid out
     otherwise, another school's): «ignorato» when a school folder is already here (the run goes on with
     it), else «rifiutato»."""
     qui = Path(qui)
+    if da is not None:   # attached in the chat: checked where it is, copied here only if it will do
+        da = Path(da)
+        if not da.is_file():
+            return "rifiutato", f"{da.name}: no such file"
+        try:
+            controlla_zip(da)
+        except ValueError as e:
+            return ("ignorato" if (qui / "scuola" / "scuola.json").is_file() else "rifiutato"), f"{da.name}: {e}"
+        if da.resolve() != (qui / ZIP).resolve():
+            shutil.copyfile(da, qui / ZIP)   # a fresh copy: the newest here, so it is the one installed
     z = zip_qui(qui)
     if not z:
         return "nessuno", "no scuola.zip here"
@@ -215,8 +227,8 @@ def installa(qui):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["installa"]:
-        esito, cosa = installa(Path.cwd())
+    if sys.argv[1:2] == ["installa"] and len(sys.argv) <= 3:
+        esito, cosa = installa(Path.cwd(), sys.argv[2] if len(sys.argv) == 3 else None)
         print(f"{esito}: {cosa}")
         sys.exit(1 if esito == "rifiutato" else 0)
     if not presente():
