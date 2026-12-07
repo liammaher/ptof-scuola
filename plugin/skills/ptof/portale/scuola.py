@@ -25,11 +25,18 @@ or a plugin built with a school inside). A folder named by $PTOF_SCUOLA without 
 error, never a silent fallback.
 
     python3 portale/scuola.py      the school found, or «manca» and where it looked (exit 1)
+    python3 portale/scuola.py installa
+                                   `scuola.zip` in the current folder (as the maintainer sends it,
+                                   `plugin/build.py --motore`) becomes `scuola/`, checked first
 """
+import hashlib
 import json
 import os
 import re
+import shutil
 import sys
+import zipfile
+import zlib
 from pathlib import Path
 
 MOTORE = Path(__file__).resolve().parent     # the engine's portale/
@@ -102,7 +109,116 @@ if str(PORTALE) not in sys.path:
     sys.path.insert(1, str(PORTALE))
 
 
+# `installa`: the user drops the zip the maintainer sent into their PTOF folder; the skill unzips it,
+# so nobody unzips by hand into the wrong place. Only a zip laid out as build.py writes it: every
+# name under scuola/, no absolute path, no «..», no link, scuola/scuola.json with a codice.
+ZIP = "scuola.zip"
+MARCA = ".da-zip"                 # in scuola/: the sha256 of the zip it came from (the same zip twice: nothing)
+PRECEDENTE = "scuola-precedente"  # the folder an update replaced, kept once
+TETTO = 200 * 1024 * 1024         # bytes once unzipped
+
+
+# scuola.zip as sent or as a browser renames a second copy: «scuola (1).zip», «scuola-2.zip»; any case
+NOME_ZIP = re.compile(r"scuola(\s*\(\d+\)|[ _-]\d+)?\.zip", re.I)
+
+
+def zip_qui(qui):
+    """The zip to install: the newest of those named as NOME_ZIP says (an update saved beside the old
+    scuola.zip wins over it); a «scuola-foto.zip» is not one."""
+    tutti = sorted((p for p in qui.iterdir() if p.is_file() and NOME_ZIP.fullmatch(p.name)),
+                   key=lambda p: (p.stat().st_mtime, p.name))
+    return tutti[-1] if tutti else None
+
+
+def controlla_zip(z):
+    """The zip's scuola.json, or raise ValueError saying what is wrong."""
+    try:
+        zf = zipfile.ZipFile(z)
+    except (zipfile.BadZipFile, OSError) as e:
+        raise ValueError(f"not a zip ({e})")
+    with zf:
+        nomi, totale = zf.infolist(), 0
+        for i in nomi:
+            n = i.filename
+            if n.startswith(("/", "\\")) or ":" in n or ".." in Path(n).parts or not n.startswith("scuola/"):
+                raise ValueError(f"a name outside scuola/: {n}")
+            if (i.external_attr >> 16) & 0o170000 == 0o120000:
+                raise ValueError(f"a link: {n}")
+            totale += i.file_size
+        if totale > TETTO:
+            raise ValueError("too large")
+        try:
+            rotto = zf.testzip()   # every member read back: a damaged, encrypted or odd zip says so here
+            dati = json.loads(zf.read("scuola/scuola.json"))
+        except KeyError:
+            raise ValueError("no scuola/scuola.json")
+        except (RuntimeError, NotImplementedError, zlib.error, zipfile.BadZipFile, OSError, EOFError) as e:
+            raise ValueError(f"damaged ({e})")
+        except ValueError:
+            raise ValueError("scuola/scuola.json is not JSON")
+        if rotto:
+            raise ValueError(f"damaged ({rotto})")
+    if not isinstance(dati, dict) or not dati.get("codice"):
+        raise ValueError("scuola/scuola.json has no codice")
+    return dati
+
+
+def installa(qui):
+    """("nessuno" | "già" | "installata" | "ignorato" | "rifiutato", what): `scuola.zip` in `qui` becomes
+    `qui/scuola`. An update replaces the folder (the old one kept as scuola-precedente/); the answers and
+    the run record sit beside it, never inside, so they stay. A zip that won't do (damaged, laid out
+    otherwise, another school's): «ignorato» when a school folder is already here (the run goes on with
+    it), else «rifiutato»."""
+    qui = Path(qui)
+    z = zip_qui(qui)
+    if not z:
+        return "nessuno", "no scuola.zip here"
+    sha = hashlib.sha256(z.read_bytes()).hexdigest()
+    dest = qui / "scuola"
+    marca = dest / MARCA
+    if marca.is_file() and marca.read_text().strip() == sha and (dest / "scuola.json").is_file():
+        return "già", f"{z.name} already installed"
+    ce = (dest / "scuola.json").is_file()
+    no = "ignorato" if ce else "rifiutato"
+    try:
+        dati = controlla_zip(z)
+    except ValueError as e:
+        return no, f"{z.name}: {e}"
+    if ce:
+        try:
+            prima = json.loads((dest / "scuola.json").read_text())
+            prima = str(prima.get("codice", "")) if isinstance(prima, dict) else ""
+        except ValueError:
+            prima = ""
+        if prima and prima.upper() != str(dati["codice"]).upper():
+            return no, f"{z.name} is for {dati['codice']}, the folder here for {prima}"
+    nuova = qui / ".scuola-nuova"
+    shutil.rmtree(nuova, ignore_errors=True)
+    try:
+        nuova.mkdir()
+        with zipfile.ZipFile(z) as zf:
+            zf.extractall(nuova)
+        (nuova / "scuola" / MARCA).write_text(sha + "\n")
+    except (OSError, RuntimeError, NotImplementedError, zlib.error, zipfile.BadZipFile, EOFError) as e:
+        shutil.rmtree(nuova, ignore_errors=True)
+        return no, f"{z.name}: not unzipped ({e})"
+    vecchia = qui / PRECEDENTE
+    if dest.exists() or dest.is_symlink():
+        if vecchia.is_dir() and not vecchia.is_symlink():
+            shutil.rmtree(vecchia)
+        elif vecchia.exists() or vecchia.is_symlink():
+            vecchia.unlink()
+        dest.rename(vecchia)
+    (nuova / "scuola").rename(dest)
+    shutil.rmtree(nuova, ignore_errors=True)
+    return "installata", f"{dati.get('nome', '?')} ({dati['codice']}) from {z.name}"
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["installa"]:
+        esito, cosa = installa(Path.cwd())
+        print(f"{esito}: {cosa}")
+        sys.exit(1 if esito == "rifiutato" else 0)
     if not presente():
         print(f"manca: nessuna scuola ({dove()})")
         sys.exit(1)

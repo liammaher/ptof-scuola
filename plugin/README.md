@@ -6,7 +6,8 @@ browser dell'app.
 
 ## Cosa fai tu
 
-1. Apri l'app Claude, scegli la cartella del PTOF e scrivi «Compiliamo il PTOF».
+1. Apri l'app Claude, clicca il progetto PTOF in Cowork (sotto) e scrivi «Compiliamo il PTOF».
+   Parti sempre dal progetto: è così che Claude ritrova le tue risposte.
 2. Rispondi alle domande in chat, a gruppi di otto. Puoi rispondere «non so», e puoi fermarti
    quando vuoi: la volta dopo si riprende da lì.
 3. Quando Claude te lo chiede, entri in SIDI con le tue credenziali, nel browser accanto alla chat.
@@ -24,15 +25,20 @@ non viene pubblicato.
   - data e numero della delibera del Consiglio di istituto;
   - numero e data di protocollo dell'Atto di indirizzo.
   Se una delibera non c'è ancora, Claude compila tutto e pubblica quando gliela dai.
-- Una cartella sul computer per il PTOF, sempre la stessa: lì restano le tue risposte e il
-  punto a cui si è arrivati. Dentro, la cartella `scuola/` con i dati della tua scuola (sotto).
+- Una cartella sul computer per il PTOF, sempre la stessa (`Documenti/PTOF`): lì restano le tue
+  risposte e il punto a cui si è arrivati. Dentro, il file `scuola.zip` con i dati della tua scuola
+  (sotto). In Cowork, un progetto «PTOF» su quella cartella: **Projects** → **+** → **Use an
+  existing folder**. Parti sempre da lì.
 
 ## La cartella della tua scuola
 
 Il plugin è uguale per ogni scuola. I dati della tua stanno in una cartella `scuola/` dentro la
 cartella del PTOF: il codice meccanografico, le pagine del portale come sono per la tua scuola, le
 guide con i testi da scrivere e le domande da farti. Senza quella cartella Claude non compila
-niente, e te lo dice. Per ora la prepara chi ti assiste con il PTOF.
+niente, e te lo dice. Per ora la prepara chi ti assiste con il PTOF, e te la manda come file
+`scuola.zip`: mettilo così com'è nella cartella del PTOF, senza aprirlo. Quando scrivi «Compiliamo
+il PTOF», Claude lo sistema da solo; un file nuovo, messo allo stesso posto, aggiorna i dati e le tue
+risposte restano.
 
 ## Cosa legge Claude, e dove restano i dati
 

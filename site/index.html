@@ -45,13 +45,30 @@
   <section aria-labelledby="installa">
     <h2 id="installa">Installazione</h2>
     <ol>
+      <li><h3>La cartella del PTOF</h3><p>Nella cartella <strong>Documenti</strong> del computer crea una cartella <strong>PTOF</strong>. Lì restano le tue risposte e il punto a cui si è arrivati: non spostarla e non rinominarla.</p></li>
+      <li><h3>Il file della scuola</h3><p>Chi ti assiste ti manda il file <code>scuola.zip</code>, con i dati della tua scuola: mettilo nella cartella <strong>PTOF</strong> così com'è, senza aprirlo (ci pensa Claude). Se il computer l'ha già aperto e vedi una cartella <strong>scuola</strong>, metti lì quella. Se nessuno te l'ha mandato, salta questo passo: Claude ti dirà come prepararla.</p></li>
       <li><h3>Apri Personalizzazione</h3><p>Nell'app Claude per computer: <strong>Personalizzazione</strong> (Customize), scheda <strong>Plugin</strong>.</p></li>
-      <li><h3>Aggiungi il marketplace</h3><p><strong>Aggiungi</strong> (Add) → <strong>Aggiungi marketplace</strong> → <strong>Aggiungi da un repository</strong>. Scrivi <code>liammaher/ptof-scuola</code>, scegli la voce e clicca <strong>Sincronizza</strong> (Sync).</p></li>
+      <li><h3>Aggiungi il marketplace</h3><p><strong>Aggiungi</strong> (Add) → <strong>Aggiungi marketplace</strong> → <strong>Aggiungi da un repository</strong>. Scrivi <code>liammaher/ptof-scuola</code>, scegli la voce e clicca <strong>Sincronizza</strong> (Sync). Un avviso che propone <strong>Concedi accesso</strong> a GitHub puoi chiuderlo.</p></li>
       <li><h3>Aggiungi il plugin</h3><p>Cerca <strong>PTOF su SIDI</strong> e clicca <strong>+</strong>. Se avevi caricato un file <code>ptof.plugin</code>, rimuovi prima quello: fanno la stessa cosa.</p></li>
-      <li><h3>Comincia</h3><p>Nella cartella del PTOF metti la cartella <code>scuola/</code> con i dati della tua scuola (per ora la prepara chi ti assiste). Poi scrivi «Compiliamo il PTOF». Claude ti fa le domande; quando te lo chiede, entri in SIDI. Nel browser non premi niente.</p></li>
+      <li><h3>Il progetto PTOF</h3><p>In Cowork, nel menu a sinistra, apri i progetti (Projects) e clicca <strong>+</strong>. Scegli di usare una cartella che hai già (Use an existing folder), prendi <strong>Documenti/PTOF</strong> e chiama il progetto <strong>PTOF</strong>.</p></li>
+      <li><h3>Comincia</h3><p>Clicca il progetto <strong>PTOF</strong> e scrivi «Compiliamo il PTOF». Parti sempre da lì: è così che Claude ritrova le tue risposte. Claude ti fa le domande in chat (puoi rispondere «non so» e fermarti quando vuoi); quando te lo chiede, entri in SIDI con le tue credenziali. Nel browser non premi niente, e la password non la scrivi mai in chat. Alla fine sfogli l'anteprima: il PTOF si pubblica solo se rispondi «sì».</p></li>
     </ol>
-    <p>Per aggiornarlo: <strong>Aggiungi</strong> → <strong>Gestisci marketplace</strong> → <strong>⋯</strong>
-    accanto a ptof-scuola → <strong>Verifica aggiornamenti</strong>.</p>
+  </section>
+  <section aria-labelledby="problemi">
+    <h2 id="problemi">Se Claude non trova i dati della scuola</h2>
+    <p>Di solito hai aperto un'altra cartella, o <code>scuola.zip</code> non è nella cartella PTOF.
+    Controlla che il file sia lì, chiudi la conversazione, clicca il progetto <strong>PTOF</strong> e
+    scrivi di nuovo «Compiliamo il PTOF». Se ti propone di leggere le pagine della scuola su SIDI per
+    prepararla e chi ti assiste ti ha già mandato il file, rispondi di no.</p>
+  </section>
+  <section aria-labelledby="aggiorna">
+    <h2 id="aggiorna">Aggiornamenti</h2>
+    <p>Il plugin: <strong>Aggiungi</strong> → <strong>Gestisci marketplace</strong> → <strong>⋯</strong>
+    accanto a ptof-scuola → <strong>Verifica aggiornamenti</strong>. I dati della scuola: se ricevi un
+    <code>scuola.zip</code> nuovo, mettilo nella cartella PTOF al posto di quello vecchio; Claude lo
+    sistema da solo e le tue risposte restano.</p>
+    <p>Se qualcosa si ferma, Claude scrive nella cartella una nota (<code>nota-….md</code>): mandala a
+    chi ti assiste.</p>
   </section>
   <footer><a href="https://github.com/liammaher/ptof-scuola">Il repository</a> · Licenza MIT</footer>
 </main>

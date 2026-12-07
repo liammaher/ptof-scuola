@@ -21,10 +21,13 @@ never gives it while any other entry is not verificata.
     python3 portale/corsa.py nota PIANO CORSA "COSA" [--fase N] < OUTPUT
                                                      the note for the maintainer when the run stops (impresa's
                                                      problem report): nota-<date>.md in their folder
+    python3 portale/corsa.py cartella                is this their PTOF folder? «cartella: ok …», or
+                                                     «cartella: vuota …» (the wrong-folder guard)
 
 CORSA is a JSON file in their working folder (it names pages and states, never their answers).
 """
 import json
+import os
 import re
 import sys
 import time
@@ -185,8 +188,46 @@ def cmd_nota(argv):
     print(f.name)
 
 
+# The wrong-folder guard. With the school built into the plugin, `scuola.py` finds it whatever folder the
+# app is working in, so a session opened outside their PTOF project (Cowork doesn't remember the last
+# folder) would start the questions over, with their answers sitting in another folder. Their answers and
+# the run record are the folder's own: any of these files says the run is here.
+FILE_CORSA = ("risposte.json", "piano.json", "corsa.json")
+
+
+def cartella(qui, scuola_nel_plugin):
+    """("ok" | "vuota", why). «vuota» only when the school is built into the plugin and this folder has
+    none of the run's files: another folder, or their very first time (the skill asks them which). A school
+    found in this folder (`scuola/`, the plugin for every school) or by $PTOF_SCUOLA makes the folder
+    the right one; no school at all is phase 0's, never this guard's."""
+    qui = Path(qui)
+    trovati = [f for f in FILE_CORSA if (qui / f).exists()]
+    if trovati:
+        return "ok", "la corsa è qui: " + ", ".join(trovati)
+    if scuola_nel_plugin is None:
+        return "ok", "nessuna scuola: fase 0"
+    if not scuola_nel_plugin:
+        return "ok", "la scuola non è nel plugin: scuola/ qui, o $PTOF_SCUOLA"
+    return "vuota", f"nessuno di {', '.join(FILE_CORSA)} qui"
+
+
+def scuola_nel_plugin():
+    """True: the school was found beside the engine (built into the plugin); False: in the working
+    folder or by $PTOF_SCUOLA; None: no school found."""
+    import scuola   # here, not at the top: it reads $PTOF_SCUOLA and the folder when imported
+    if not scuola.presente():
+        return None
+    return not os.environ.get("PTOF_SCUOLA") and scuola.RADICE == scuola.MOTORE.parent
+
+
+def cmd_cartella(argv):
+    stato, perche = cartella(Path.cwd(), scuola_nel_plugin())
+    print(f"cartella: {stato} ({perche})")
+
+
 def main(argv):
-    cmds = {"prossima": cmd_prossima, "segna": cmd_segna, "stato": cmd_stato, "nota": cmd_nota}
+    cmds = {"prossima": cmd_prossima, "segna": cmd_segna, "stato": cmd_stato, "nota": cmd_nota,
+            "cartella": cmd_cartella}
     if not argv or argv[0] not in cmds:
         sys.exit(__doc__)
     cmds[argv[0]](argv[1:])

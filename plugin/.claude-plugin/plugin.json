@@ -1,7 +1,7 @@
 {
   "name": "ptof",
   "displayName": "PTOF su SIDI",
-  "version": "0.6.7",
+  "version": "0.6.9",
   "description": "Compila il PTOF della tua scuola su SIDI: chi dirige la scuola entra in SIDI e risponde alle domande, Claude fa il resto nel browser integrato. I dati della scuola stanno nella cartella scuola/ del PTOF.",
   "author": {
     "name": "the ptof-scuola authors"
