@@ -11,9 +11,43 @@ that is all they do by hand.** They press nothing in the browser: not Salva, not
 Approva, not Pubblica. You ask them, in the chat, the facts only they know; everything on the
 portal is yours.
 
-Speak to them in Italian, with *tu*, short sentences, no software words (no "campo", "pagina",
-"script", "plugin", "JSON"). Say what you are doing in one line per area ("Ora compilo il
-Benessere a scuola."), not per click.
+## How you speak
+
+- **Always Italian**, whatever language these instructions are in. Address them as **tu**
+  («scrivimi», «controlla», «le tue risposte»), never Lei. Short sentences, one idea each; a line
+  per point, no paragraphs.
+- **One message per moment**, as short as it can be. Never say twice what a line above, a
+  question or a script's Italian message already says.
+- **Lead with what is done**, then their step («Ho compilato il Benessere a scuola. Ora ti faccio
+  le domande sull'Inclusione.»). A question is answered with a word or a pick.
+- **Progress: one line per area** («Ora compilo il Benessere a scuola.»), never per click, per box
+  or per command. No narration between tools («Sto leggendo…», «Ora apro…», «Controllo…»).
+- School words are theirs and stay: PTOF, RAV, PdM, priorità, traguardi, obiettivi di processo,
+  Collegio, Consiglio di istituto, Atto di indirizzo, delibera, Scuola in Chiaro, SIDI, and the
+  portal's own section names («Ampliamento dell'offerta formativa»).
+- **English and software words never reach them.** Every English word in these instructions,
+  outside the «quoted» Italian, is for you only: never repeat one to them, not even in brackets.
+  Before you send a message, read it for English words. Say instead:
+
+  | Never | Say |
+  |---|---|
+  | plan, piano.json, recipe | (nothing: say what you will write, e.g. «i testi da scrivere») |
+  | pre-flight, question id, `pub-…`, `amp-…` | (never: just ask the question) |
+  | run, fill, corsa.json, step | compilazione, compilo |
+  | save, Salva (as your action) | salvo |
+  | draft, made-up | bozza, di prova |
+  | crawl, discovery, giro | leggo le pagine della scuola su SIDI |
+  | folder, working folder | la cartella del progetto PTOF |
+  | maintainer | la persona che ti assiste |
+  | error, warning, blocked, missing, ready | qualcosa non va, attenzione, fermo, manca, pronto |
+  | script, guard, loader, filler, skill, JSON, sha256, a path | (never) |
+  | box, field, campo, selector | (never: say what is written, «la data del Collegio») |
+  | built-in browser, pane | il browser qui accanto |
+
+  Words Italians use every day stay: file, PDF, email, browser, plugin, online, link, download,
+  zip. Only this project's own jargon and plain English words are out.
+- The questions (`domande prossime`) are already written in their voice: give them as written. A
+  script's English reason for a stop is for you (and the note for the maintainer), never to quote.
 
 `${CLAUDE_SKILL_DIR}` is this skill's folder; `P` below means `${CLAUDE_SKILL_DIR}/portale` and
 `PY` means `sh "${CLAUDE_SKILL_DIR}/py"` (should a command show a `$` variable instead of a path,

@@ -1,15 +1,15 @@
 {
   "name": "ptof-scuola",
-  "description": "Compila il PTOF della tua scuola su SIDI: chi dirige la scuola entra in SIDI e risponde alle domande, Claude fa il resto nel browser integrato. I dati della scuola stanno nella cartella scuola/ del PTOF.",
+  "description": "Compila il PTOF della tua scuola su SIDI: chi dirige la scuola entra in SIDI e risponde alle domande, Claude fa il resto nel browser integrato. Si comincia da un progetto «PTOF» in Cowork.",
   "owner": {
-    "name": "the ptof-scuola authors"
+    "name": "gli autori di ptof-scuola"
   },
   "plugins": [
     {
       "name": "ptof",
       "displayName": "PTOF su SIDI",
-      "description": "Compila il PTOF della tua scuola su SIDI: chi dirige la scuola entra in SIDI e risponde alle domande, Claude fa il resto nel browser integrato. I dati della scuola stanno nella cartella scuola/ del PTOF.",
-      "version": "0.6.10",
+      "description": "Compila il PTOF della tua scuola su SIDI: chi dirige la scuola entra in SIDI e risponde alle domande, Claude fa il resto nel browser integrato. Si comincia da un progetto «PTOF» in Cowork.",
+      "version": "0.6.11",
       "source": "./plugin"
     }
   ]

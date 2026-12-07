@@ -28,8 +28,9 @@ Nell'app Claude per computer, senza terminale:
 Se prima avevi caricato un file `ptof.plugin` (**Carica plugin**), rimuovi quel plugin dalla stessa
 scheda prima di aggiungere questo: fanno la stessa cosa.
 
-Non caricare uno zip e non usare **Code › Download ZIP** di GitHub: scarica il codice, non il
-plugin. Si installa solo dal marketplace. Tra parentesi i nomi dell'app in inglese.
+Il plugin si installa solo dal marketplace: non usare **Code › Download ZIP** di GitHub, che scarica
+il codice e non il plugin. Il file `scuola.zip` con i dati della scuola è un'altra cosa: lo trascini
+nella chat del progetto PTOF. Tra parentesi i nomi dell'app in inglese.
 
 In Claude Code: `/plugin marketplace add liammaher/ptof-scuola`, poi
 `/plugin install ptof@ptof-scuola`.
@@ -39,8 +40,8 @@ Poi: [plugin/README.md](plugin/README.md) (cosa fai tu, cosa serve, dove restano
 ## Cosa c'è qui
 
     .claude-plugin/marketplace.json   il marketplace: un plugin, `ptof`
-    plugin/                           il plugin (114 file): la skill, gli script della pagina,
-                                      i motori delle domande, del piano e della corsa
+    plugin/                           il plugin (114 file): le istruzioni per Claude, i programmi
+                                      che lavorano sulla pagina, le domande, il piano
     site/                             la pagina di installazione (GitHub Pages)
 
 ## I dati della scuola: la cartella `scuola/`
@@ -50,7 +51,7 @@ cartella del PTOF: il codice meccanografico, le pagine del portale come sono per
 guide con i testi da scrivere e le domande da farti. Senza quella cartella Claude non compila
 niente, e te lo dice. Per ora la prepara chi ti assiste con il PTOF, e te la manda come file
 `scuola.zip`: trascinalo nella chat del progetto PTOF, senza aprirlo, e Claude lo mette al posto
-giusto (o mettilo tu nella cartella del PTOF). Un file nuovo, mandato allo stesso modo, aggiorna i
+giusto. Un file nuovo, mandato allo stesso modo, aggiorna i
 dati e le tue risposte restano.
 
 Il motore e il suo catalogo del portale, senza dati di nessuna scuola:
@@ -58,7 +59,7 @@ Il motore e il suo catalogo del portale, senza dati di nessuna scuola:
 
 ## Come nasce
 
-Questo repository è generato: non si modifica a mano. Segnalazioni e domande: le issue.
+Questo repository è generato: non si modifica a mano. Segnalazioni e domande: nella scheda delle segnalazioni (Issues).
 
 ## Licenza
 

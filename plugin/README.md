@@ -25,10 +25,10 @@ non viene pubblicato.
   - data e numero della delibera del Consiglio di istituto;
   - numero e data di protocollo dell'Atto di indirizzo.
   Se una delibera non c'è ancora, Claude compila tutto e pubblica quando gliela dai.
-- Una cartella sul computer per il PTOF, sempre la stessa (`Documenti/PTOF`): lì restano le tue
-  risposte e il punto a cui si è arrivati, e i dati della tua scuola, dal file `scuola.zip`
-  (sotto). In Cowork, un progetto «PTOF» su quella cartella: **Projects** → **+** → **Use an
-  existing folder**. Parti sempre da lì.
+- Un progetto «PTOF» in Cowork, sempre lo stesso: apri i progetti (Projects), clicca **+**, parti
+  da zero (Start from scratch) e chiamalo PTOF. L'app gli prepara una cartella sua: lì restano le tue risposte, il punto a cui si
+  è arrivati e i dati della tua scuola, dal file `scuola.zip` (sotto). Parti sempre da lì: una
+  chat fuori dal progetto non ritrova niente.
 
 ## La cartella della tua scuola
 
@@ -37,7 +37,7 @@ cartella del PTOF: il codice meccanografico, le pagine del portale come sono per
 guide con i testi da scrivere e le domande da farti. Senza quella cartella Claude non compila
 niente, e te lo dice. Per ora la prepara chi ti assiste con il PTOF, e te la manda come file
 `scuola.zip`: trascinalo nella chat del progetto PTOF, senza aprirlo, e Claude lo mette al posto
-giusto (o mettilo tu nella cartella del PTOF). Un file nuovo, mandato allo stesso modo, aggiorna i
+giusto. Un file nuovo, mandato allo stesso modo, aggiorna i
 dati e le tue risposte restano.
 
 ## Cosa legge Claude, e dove restano i dati
@@ -71,8 +71,9 @@ Nell'app Claude per computer, senza terminale:
 Se prima avevi caricato un file `ptof.plugin` (**Carica plugin**), rimuovi quel plugin dalla stessa
 scheda prima di aggiungere questo: fanno la stessa cosa.
 
-Non caricare uno zip e non usare **Code › Download ZIP** di GitHub: scarica il codice, non il
-plugin. Si installa solo dal marketplace. Tra parentesi i nomi dell'app in inglese.
+Il plugin si installa solo dal marketplace: non usare **Code › Download ZIP** di GitHub, che scarica
+il codice e non il plugin. Il file `scuola.zip` con i dati della scuola è un'altra cosa: lo trascini
+nella chat del progetto PTOF. Tra parentesi i nomi dell'app in inglese.
 
 In Claude Code: `/plugin marketplace add liammaher/ptof-scuola`, poi
 `/plugin install ptof@ptof-scuola`.

@@ -1,6 +1,6 @@
 ---
 name: ptof-stesura
-description: For the person who prepares a school for the PTOF plugin (not the head teacher who fills it). After discovery has written the school's folder, drafts what the plan is made of, area by area, each piece checked by the engine - the RAV as data, the guides (in Italian), the pre-flight questions, the plan's recipes and the dictionary. Use when asked to prepare, draft or complete a school's folder ("prepara la cartella della scuola", "scrivi le guide", "stesura"), or when `scopri.py stato` ends with «pronta: no» after discovery.
+description: Per chi prepara i dati di una scuola per il plugin PTOF, non per chi compila il PTOF. Dopo la lettura delle pagine della scuola su SIDI, scrive area per area quello che serve per compilarlo, ogni parte controllata - il RAV, le guide, le domande per la scuola, i testi da scrivere sul portale e il dizionario. Da usare quando si chiede di preparare, scrivere o completare la cartella di una scuola («prepara la cartella della scuola», «scrivi le guide», «stesura»), o quando `scopri.py stato` finisce con «pronta: no» dopo la lettura delle pagine.
 ---
 
 # Stesura: a school's folder, drafted and checked
