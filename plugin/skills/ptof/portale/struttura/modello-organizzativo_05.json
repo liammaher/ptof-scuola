@@ -1,0 +1,110 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "modello-organizzativo//<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "guard": "delete button (btn-del-pfpd)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi attività\"",
+   "t": "Aggiungi attività"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernoteSottosezione"
+  }
+ ],
+ "crawled": "2026-12-05T19:45:48.744Z",
+ "fp": "61a19520a1d67336",
+ "fpScuola": true,
+ "key": "modello-organizzativo/05",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "desTesParLib",
+  "item",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Elenco delle attività di formazione",
+    "Attività di formazione totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

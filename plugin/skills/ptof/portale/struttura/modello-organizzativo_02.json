@@ -1,0 +1,456 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "modello-organizzativo//<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "d": "cod prg ruo fun cop num",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "cod prg",
+   "guard": "delete button (btn-del-riga-fzg)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "cod prg",
+   "guard": "button \"Aggiungi\"",
+   "t": "Aggiungi"
+  },
+  {
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "guard": "delete button (btn-del-classe-concorso)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi classe di concorso\"",
+   "t": "Aggiungi classe di concorso"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "checkbox",
+   "l": "Trimestre",
+   "n": "periodo[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "checkbox",
+   "l": "Quadrimestre",
+   "n": "periodo[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "checkbox",
+   "l": "Pentamestre",
+   "n": "periodo[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "checkbox",
+   "l": "Periodo unico",
+   "n": "periodo[].checked",
+   "req": true,
+   "v": "true"
+  },
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "periodo[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Periodo Didattico",
+   "js": true,
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 256,
+   "n": "periodo[].descr"
+  },
+  {
+   "g": "Funzionigramma",
+   "k": "checkbox",
+   "l": "A – Staff di presidenza",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "g": "Funzionigramma",
+   "k": "checkbox",
+   "l": "B – Funzioni Strumentali",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "g": "Funzionigramma",
+   "k": "checkbox",
+   "l": "C – Gruppi di lavoro e commissioni",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "g": "Funzionigramma",
+   "k": "checkbox",
+   "l": "D – Articolazione del Collegio dei Docenti",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "g": "Funzionigramma",
+   "k": "checkbox",
+   "l": "E – Referenti",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "blk": ".dettaglio-riga-fzg-modal-body",
+   "g": "Funzionigramma",
+   "js": true,
+   "k": "textarea",
+   "l": "Ruoli/organismo",
+   "max": 1000,
+   "n": "desRuo",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-riga-fzg-modal-body",
+   "g": "Funzionigramma",
+   "js": true,
+   "k": "text",
+   "l": "N. unità attive",
+   "max": 4,
+   "n": "numUniAtv",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-riga-fzg-modal-body",
+   "g": "Funzionigramma",
+   "js": true,
+   "k": "textarea",
+   "l": "Funzioni",
+   "max": 1000,
+   "n": "desFun",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-riga-fzg-modal-body",
+   "g": "Funzionigramma",
+   "js": true,
+   "k": "textarea",
+   "l": "Compiti principali",
+   "max": 1000,
+   "n": "desCop",
+   "req": true
+  },
+  {
+   "g": "Modalità di utilizzo organico dell'autonomia",
+   "k": "text",
+   "l": "N. Unità attive",
+   "max": 3,
+   "n": ""
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Modalità di utilizzo organico dell'autonomia",
+   "js": true,
+   "k": "select",
+   "l": "Attività realizzata",
+   "n": "ordineSel",
+   "opt": [
+    "-- Seleziona un'ordine scuola --",
+    "Scuola dell'infanzia",
+    "Scuola primaria",
+    "Scuola secondaria di primo grado",
+    "Scuola secondaria di secondo grado"
+   ]
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Modalità di utilizzo organico dell'autonomia",
+   "js": true,
+   "k": "select",
+   "l": "Attività realizzata",
+   "n": "cdcSel"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Modalità di utilizzo organico dell'autonomia",
+   "js": true,
+   "k": "text",
+   "l": "Attività realizzata",
+   "max": 3,
+   "n": "numUniAtt"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "* Descrizione sintetica dell'attività realizzata",
+   "js": true,
+   "k": "textarea",
+   "l": "Attività realizzata",
+   "n": "descSint"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Insegnamento",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Potenziamento",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Sostegno",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Organizzazione",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progettazione",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Coordinamento",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Attività realizzata",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "text",
+   "l": "Attività realizzata",
+   "max": 256,
+   "n": "attivitaList[].descr"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "select",
+   "l": "Tipologia scuola",
+   "n": "ordineSel",
+   "opt": [
+    "-- Seleziona un'ordine scuola --",
+    "Scuola dell'infanzia",
+    "Scuola primaria",
+    "Scuola secondaria di primo grado",
+    "Scuola secondaria di secondo grado"
+   ],
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "select",
+   "l": "Classe di concorso",
+   "n": "cdcSel",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "text",
+   "l": "N. Unità attive",
+   "max": 3,
+   "n": "numUniAtt",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "* Descrizione sintetica dell'attività realizzata",
+   "js": true,
+   "k": "textarea",
+   "l": "Descrizione sintetica dell'attività realizzata",
+   "n": "descSint",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "checkbox",
+   "l": "Impiegato in attività di",
+   "n": "attivitaList[].checked",
+   "v": "true"
+  },
+  {
+   "blk": ".dettaglio-classe-concorso-modal-body",
+   "g": "Impiegato in attività di",
+   "js": true,
+   "k": "text",
+   "l": "Impiegato in attività di",
+   "max": 256,
+   "n": "attivitaList[].descr"
+  }
+ ],
+ "crawled": "2026-12-05T20:57:10.780Z",
+ "fp": "931544e8650b752d",
+ "fpScuola": true,
+ "key": "modello-organizzativo/02",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "attivitaList[].codTip",
+  "attivitaList[].descr",
+  "attivitaList[].groupCod",
+  "attivitaList[].groupDesc",
+  "attivitaList[].progrCustom",
+  "codGrpFzg",
+  "periodo[].codTip",
+  "periodo[].descr",
+  "periodo[].groupCod",
+  "periodo[].groupDesc",
+  "periodo[].progrCustom",
+  "prgRigFzg",
+  "statoRecord",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Ruoli/organismo",
+    "Funzioni",
+    "Compiti principali",
+    "N. unità attive",
+    "",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Ruoli/organismo",
+    "Funzioni",
+    "Compiti principali",
+    "N. unità attive",
+    "",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Ruoli/organismo",
+    "Funzioni",
+    "Compiti principali",
+    "N. unità attive",
+    "",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Ruoli/organismo",
+    "Funzioni",
+    "Compiti principali",
+    "N. unità attive",
+    "",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Ruoli/organismo",
+    "Funzioni",
+    "Compiti principali",
+    "N. unità attive",
+    "",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Classe di concorso assegnata",
+    "N. Unità attive",
+    "Attività realizzata",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Modello organizzativo",
+ "url": "/PTOF/index"
+}

@@ -1,0 +1,236 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Percorsi curricolari caratterizzati da innovazioni metodolog"
+  },
+  {
+   "d": "dettaglio-percorso codpercorso progpercorso",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "t": "Percorsi extracurricolari caratterizzati da innovazioni meto"
+  },
+  {
+   "d": "dettaglio-percorsoxc progpercorsoxc",
+   "guard": "button \"Aggiungi percorso extracurricolare\"",
+   "t": "Aggiungi percorso extracurricolare"
+  },
+  {
+   "t": "Sperimentazioni"
+  },
+  {
+   "guard": "button \"Aggiungi iniziativa\"",
+   "t": "Aggiungi iniziativa"
+  },
+  {
+   "t": "Percorsi formativi di potenziamento/ampliamento dell'offerta"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo",
+   "id": "desTitolo",
+   "js": true,
+   "k": "text",
+   "l": "Titolo",
+   "max": 200,
+   "n": "desTitolo",
+   "req": true
+  },
+  {
+   "blk": "#collapse-SP",
+   "g": "Sperimentazioni",
+   "k": "checkbox",
+   "l": "Scelte di sperimentazione didattica attraverso progetti di ricerca e innovazione realizzati all'interno della flessibilità curricolare previ",
+   "n": "flagFlessibilitaDefinizioneCurricoli",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-SP",
+   "g": "Sperimentazioni",
+   "id": "chkInnovative",
+   "js": true,
+   "k": "checkbox",
+   "l": "Iniziative innovative (art. 11 dPR 275/1999)",
+   "n": "iniz",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-PFP",
+   "g": "Percorsi formativi di potenziamento/ampliamento dell'offerta formativa",
+   "id": "flagPrimoCiclo",
+   "js": true,
+   "k": "checkbox",
+   "l": "I ciclo di istruzione ( secondaria I grado) - Caratterizzazione indirizzo",
+   "n": "flagPrimoCiclo",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-PFP",
+   "g": "Denominazione",
+   "id": "denomCurv",
+   "js": true,
+   "k": "text",
+   "l": "Denominazione",
+   "max": 256,
+   "n": "denominazioneCurvatura"
+  },
+  {
+   "blk": "#collapse-PFP",
+   "g": "Descrizione",
+   "id": "flagSecondoCiclo",
+   "js": true,
+   "k": "checkbox",
+   "l": "II ciclo di istruzione - Curvatura",
+   "n": "flagSecondoCiclo",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-PFP",
+   "g": "Denominazione",
+   "id": "denomCurvDue",
+   "js": true,
+   "k": "text",
+   "l": "Denominazione",
+   "max": 256,
+   "n": "denominazioneCurvaturaDue"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione sintetica delle attività innovative che si intendono realizzare",
+   "n": "summernoteTesto",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione",
+   "n": "summernoteCurvature"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione",
+   "n": "summernoteCurvatureDue"
+  }
+ ],
+ "crawled": "2026-12-05T19:42:35.291Z",
+ "fp": "8300d0da6c3e26c0",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-05",
+ "limiti": [
+  "maxlength=\"256"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codTipoArea",
+  "codiceTipo",
+  "desAreaScuola",
+  "desTitoloAreaAltro",
+  "descrizioneCurvature.testo",
+  "descrizioneCurvatureDue.testo",
+  "prgArea",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#",
+    "* Denominazione iniziativa innovativa",
+    "* Decreto ministeriale di autorizzazione (numero e data)",
+    ""
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/05/0"
+}

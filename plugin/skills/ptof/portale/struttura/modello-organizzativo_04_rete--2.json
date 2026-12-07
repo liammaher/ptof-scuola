@@ -1,0 +1,378 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Denominazione della rete",
+   "js": true,
+   "k": "text",
+   "l": "Denominazione della rete",
+   "max": 256,
+   "n": "desTitoloRete",
+   "req": true
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-01",
+   "k": "checkbox",
+   "l": "Formazione del personale",
+   "n": "checkBoxAzio-01",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-02",
+   "k": "checkbox",
+   "l": "Attività didattiche",
+   "n": "checkBoxAzio-02",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-03",
+   "k": "checkbox",
+   "l": "Attività amministrative",
+   "n": "checkBoxAzio-03",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-04",
+   "k": "checkbox",
+   "l": "Attività di orientamento",
+   "n": "checkBoxAzio-04",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-05",
+   "k": "checkbox",
+   "l": "Ampliamento dell’offerta formativa- attività sportiva",
+   "n": "checkBoxAzio-05",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-06",
+   "k": "checkbox",
+   "l": "Ampliamento dell’offerta formativa- steam",
+   "n": "checkBoxAzio-06",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-07",
+   "k": "checkbox",
+   "l": "Promozione dell’insegnamento trasversale di educazione civica",
+   "n": "checkBoxAzio-07",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-08",
+   "k": "checkbox",
+   "l": "Attività di contrasto alla dispersione scolastica",
+   "n": "checkBoxAzio-08",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-09",
+   "k": "checkbox",
+   "l": "Attività di cittadinanza attiva",
+   "n": "checkBoxAzio-09",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxAzio-99",
+   "js": true,
+   "k": "checkbox",
+   "l": "Azioni da realizzare",
+   "n": "checkBoxAzio-99",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "textBoxAzio-99",
+   "js": true,
+   "k": "text",
+   "l": "Azioni da realizzare",
+   "max": 256,
+   "n": "textBoxAzio-99"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxRiso-01",
+   "k": "checkbox",
+   "l": "Risorse professionali",
+   "n": "checkBoxRiso-01",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxRiso-02",
+   "k": "checkbox",
+   "l": "Risorse strutturali",
+   "n": "checkBoxRiso-02",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxRiso-03",
+   "k": "checkbox",
+   "l": "Risorse materiali",
+   "n": "checkBoxRiso-03",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "checkBoxRiso-99",
+   "js": true,
+   "k": "checkbox",
+   "l": "Specificare le eventuali risorse condivise",
+   "n": "checkBoxRiso-99",
+   "v": "on"
+  },
+  {
+   "g": "* Finalità del protocollo/dell'accordo di rete/della convenzione prevista",
+   "id": "textBoxRiso-99",
+   "js": true,
+   "k": "text",
+   "l": "Specificare le eventuali risorse condivise",
+   "max": 256,
+   "n": "textBoxRiso-99"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-01",
+   "k": "checkbox",
+   "l": "Altre scuole",
+   "n": "checkBoxSogg-01",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-02",
+   "k": "checkbox",
+   "l": "Università",
+   "n": "checkBoxSogg-02",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-03",
+   "k": "checkbox",
+   "l": "Enti di ricerca",
+   "n": "checkBoxSogg-03",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-04",
+   "k": "checkbox",
+   "l": "Enti di formazione accreditati",
+   "n": "checkBoxSogg-04",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-05",
+   "k": "checkbox",
+   "l": "Soggetti privati (banche, fonadazioni, aziende private, ecc.)",
+   "n": "checkBoxSogg-05",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-06",
+   "k": "checkbox",
+   "l": "Associazioni sportive",
+   "n": "checkBoxSogg-06",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-07",
+   "k": "checkbox",
+   "l": "Altre associazioni o cooperative ( culturali, di volontariato, di genitori, di categoria, religiose, ecc.)",
+   "n": "checkBoxSogg-07",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-08",
+   "k": "checkbox",
+   "l": "Autonomie locali (Regione, Provincia, Comune, ecc.)",
+   "n": "checkBoxSogg-08",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-09",
+   "k": "checkbox",
+   "l": "Associazioni delle imprese, di categoria professionale, organizzazioni sindacali",
+   "n": "checkBoxSogg-09",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-10",
+   "k": "checkbox",
+   "l": "ASL",
+   "n": "checkBoxSogg-10",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-12",
+   "k": "checkbox",
+   "l": "Enti del terzo settore",
+   "n": "checkBoxSogg-12",
+   "v": "on"
+  },
+  {
+   "g": "* Soggetti coinvolti",
+   "id": "checkBoxSogg-11",
+   "k": "checkbox",
+   "l": "Altri soggetti",
+   "n": "checkBoxSogg-11",
+   "v": "on"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "radio",
+   "l": "Capofila rete di ambito",
+   "n": "codRuolo",
+   "v": "01"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "radio",
+   "l": "Capofila rete di scopo",
+   "n": "codRuolo",
+   "v": "02"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "radio",
+   "l": "Partner rete di ambito",
+   "n": "codRuolo",
+   "v": "03"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "radio",
+   "l": "Partner rete di scopo",
+   "n": "codRuolo",
+   "v": "04"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "radio",
+   "l": "Ruolo assunto dalla scuola",
+   "n": "codRuolo",
+   "req": true,
+   "v": "99"
+  },
+  {
+   "g": "* Ruolo assunto dalla scuola",
+   "js": true,
+   "k": "text",
+   "l": "Ruolo assunto dalla scuola",
+   "max": 256,
+   "n": "desRuoloAltro",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernote"
+  }
+ ],
+ "crawled": "2026-12-05T19:45:36.668Z",
+ "fp": "911071b34b717ef3",
+ "fpScuola": true,
+ "key": "modello-organizzativo/04/rete#2",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "desReteConv",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/modello-organizzativo/dettaglio/reti/2"
+}

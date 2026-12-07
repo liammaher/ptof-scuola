@@ -1,0 +1,290 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo",
+   "id": "titolo",
+   "js": true,
+   "k": "text",
+   "l": "Titolo",
+   "max": 256,
+   "n": "titolo",
+   "req": true
+  },
+  {
+   "g": "* Descrizione dell'attività di formazione",
+   "id": "ambitoSelected",
+   "js": true,
+   "k": "select",
+   "l": "Descrizione dell'attività di formazione",
+   "n": "ambitoSelected",
+   "opt": [
+    "-- Seleziona un'opzione --",
+    "Gli obiettivi, gli strumenti e le funzioni dell’autonomia scolastica",
+    "L’accoglienza e la vigilanza",
+    "L’assistenza agli alunni con diverso grado di abilità",
+    "La partecipazione alla gestione dell’emergenza e del primo soccorso",
+    "I contratti, le procedure amministrativo-contabili e i controlli",
+    "La gestione delle relazioni interne ed esterne",
+    "Il coordinamento del personale",
+    "La funzionalità e la sicurezza dei laboratori",
+    "La gestione dei beni nei laboratori dell’istituzione scolastica",
+    "Il supporto tecnico all’attività didattica per la propria area di competenza",
+    "La collaborazione nell’attuazione dei processi di innovazione dell’istituzione s",
+    "La collaborazione con l’ufficio tecnico e l’area amministrativa",
+    "Il proprio ruolo nell’organizzazione scolastica",
+    "La qualità del servizio",
+    "Il supporto tecnico e la gestione dei beni",
+    "La rilevazione dei rischi e delle condizioni igienico- ambientali",
+    "Altro: specificare"
+   ],
+   "req": true
+  },
+  {
+   "blk": "#altroComboAltro",
+   "g": "* Descrizione dell'attività di formazione",
+   "js": true,
+   "k": "text",
+   "l": "Descrizione dell'attività di formazione",
+   "max": 250,
+   "n": "ambitoFormazioneAlternativo",
+   "req": true
+  },
+  {
+   "g": "Tematica dell'attività di formazione",
+   "id": "tematica",
+   "js": true,
+   "k": "select",
+   "l": "Tematica dell'attività di formazione",
+   "n": "tematica",
+   "opt": [
+    "-- Seleziona un'opzione --",
+    "Accoglienza, vigilanza e comunicazione",
+    "Assistenza agli alunni con disabilità",
+    "Autonomia scolastica",
+    "Contratti e procedure amministrativo-contabili",
+    "Disciplina dell'accesso agli atti amministrativi alla luce della normativa vigen",
+    "Funzionalità e sicurezza dei laboratori",
+    "Gestione amministrativa del personale",
+    "Gestione dei beni nei laboratori",
+    "Gestione dei conflitti e dei gruppi di lavoro",
+    "Gestione del bilancio e delle rendicontazioni",
+    "Gestione delle attività di rendicontazione contabile dei progetti PON e PNRR",
+    "Gestione delle procedure di acquisto con il mercato elettronico",
+    "Gestione delle relazioni interne ed esterne",
+    "Gestione dell'emergenza e del primo soccorso",
+    "Gestione dello stato giuridico del personale",
+    "Gestione di gare ad evidenza pubblica per l’affidamento di beni e servizi, con p",
+    "Gestione documentale",
+    "Gestione tecnica del sito web della scuola",
+    "Inclusione e disabilità",
+    "Normativa sulla protezione dei dati personali, della trasparenza e anticorruzion",
+    "Procedure sul SIDI",
+    "Relazioni sindacali",
+    "Ricostruzioni di carriera e rapporti con le ragionerie territoriali",
+    "Supporto nei processi di innovazione",
+    "Tematiche relative all’infanzia",
+    "Altra tematica:specificare"
+   ]
+  },
+  {
+   "blk": "#tematicaAltro",
+   "g": "Tematica dell'attività di formazione",
+   "js": true,
+   "k": "text",
+   "l": "Tematica dell'attività di formazione",
+   "max": 255,
+   "n": "tematicaAltro"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "checkbox",
+   "l": "DSGA",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "checkbox",
+   "l": "Personale Amministrativo",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "checkbox",
+   "l": "Personale Collaboratore scolastico",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "checkbox",
+   "l": "Personale tecnico",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "checkbox",
+   "l": "Destinatari",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "js": true,
+   "k": "text",
+   "l": "Destinatari",
+   "max": 256,
+   "n": "destinatari[].descr"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Attività in presenza",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Formazione on line",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Laboratori",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 256,
+   "n": "modalitaLavoro[].descr"
+  },
+  {
+   "g": "Eventuali Agenzie formative/Università/Altro coinvolte",
+   "id": "altroCoinvolto",
+   "k": "textarea",
+   "l": "Eventuali Agenzie formative/Università/Altro coinvolte",
+   "n": "altroCoinvolto"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla singola scuola",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla rete di ambito",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla rete di scopo",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Formazione di scuola/di rete",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "text",
+   "l": "Formazione di scuola/di rete",
+   "max": 256,
+   "n": "scuolaRete[].descr"
+  }
+ ],
+ "crawled": "2026-12-05T19:49:11.648Z",
+ "fp": "5f2dba5a4c23c69e",
+ "fpScuola": true,
+ "key": "modello-organizzativo/06/attivita#2",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "destinatari[].codTip",
+  "destinatari[].descr",
+  "destinatari[].groupCod",
+  "destinatari[].groupDesc",
+  "destinatari[].progrCustom",
+  "modalitaLavoro[].codTip",
+  "modalitaLavoro[].descr",
+  "modalitaLavoro[].groupCod",
+  "modalitaLavoro[].groupDesc",
+  "modalitaLavoro[].progrCustom",
+  "prgAttFor",
+  "scuolaRete[].codTip",
+  "scuolaRete[].descr",
+  "scuolaRete[].groupCod",
+  "scuolaRete[].groupDesc",
+  "scuolaRete[].progrCustom",
+  "statoRecord",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/modello-organizzativo/dettaglio/formazione-ata"
+}

@@ -1,0 +1,116 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "curricolo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "d": "attivita",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "idatt-elimina",
+   "guard": "delete button (elimina)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:46:48.122Z",
+ "fp": "8c73c9f44517efb3",
+ "fpScuola": true,
+ "key": "curricolo/06",
+ "menu": "curricolo",
+ "nascosti": [
+  "prgAttivita",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Elenco Attività",
+    "Attività totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

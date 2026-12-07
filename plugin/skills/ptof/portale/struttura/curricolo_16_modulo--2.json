@@ -1,0 +1,260 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Classe",
+   "js": true,
+   "k": "radio",
+   "l": "Classe I",
+   "n": "numAnnCor",
+   "v": "1"
+  },
+  {
+   "g": "* Classe",
+   "js": true,
+   "k": "radio",
+   "l": "Classe II",
+   "n": "numAnnCor",
+   "v": "2"
+  },
+  {
+   "g": "* Classe",
+   "js": true,
+   "k": "radio",
+   "l": "Classe III",
+   "n": "numAnnCor",
+   "v": "3"
+  },
+  {
+   "g": "* Classe",
+   "js": true,
+   "k": "radio",
+   "l": "Classe IV",
+   "n": "numAnnCor",
+   "v": "4"
+  },
+  {
+   "g": "* Classe",
+   "js": true,
+   "k": "radio",
+   "l": "Classe V",
+   "n": "numAnnCor",
+   "v": "5"
+  },
+  {
+   "g": "Titolo modulo di orientamento formativo",
+   "js": true,
+   "k": "text",
+   "l": "Titolo modulo di orientamento formativo",
+   "n": "titolo"
+  },
+  {
+   "g": "* Numero di ore complessive",
+   "id": "numeroOreCurriculari",
+   "js": true,
+   "k": "text",
+   "l": "N° ore curriculari",
+   "max": 4,
+   "n": "numeroOreCurriculari"
+  },
+  {
+   "g": "* Numero di ore complessive",
+   "id": "numeroOreExtraCurriculari",
+   "js": true,
+   "k": "text",
+   "l": "N° ore extracurriculari",
+   "max": 4,
+   "n": "numeroOreExtraCurriculari"
+  },
+  {
+   "g": "* Numero di ore complessive",
+   "id": "numeroOreTotali",
+   "js": true,
+   "k": "text",
+   "l": "Totale",
+   "max": 3,
+   "n": ""
+  },
+  {
+   "g": "Modalità di attuazione del modulo di orientamento formativo",
+   "k": "checkbox",
+   "l": "PCTO",
+   "n": "listaModalitaAttuazione[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di attuazione del modulo di orientamento formativo",
+   "k": "checkbox",
+   "l": "Nuove competenze e nuovi linguaggi",
+   "n": "listaModalitaAttuazione[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di attuazione del modulo di orientamento formativo",
+   "k": "checkbox",
+   "l": "Percorsi di orientamento delle università nelle scuole",
+   "n": "listaModalitaAttuazione[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di attuazione del modulo di orientamento formativo",
+   "k": "checkbox",
+   "l": "Modalità di attuazione del modulo di orientamento formativo",
+   "n": "listaModalitaAttuazione[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di attuazione del modulo di orientamento formativo",
+   "id": "textBoxModAtt-99",
+   "js": true,
+   "k": "text",
+   "l": "Modalità di attuazione del modulo di orientamento formativo",
+   "max": 256,
+   "n": "listaModalitaAttuazione[].descrizioneAltro"
+  },
+  {
+   "k": "richtext",
+   "l": "Attività previste all'interno del modulo di orientamento formativo",
+   "n": "summernoteDescrizione",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T19:48:18.543Z",
+ "fp": "b5b303953d0435e9",
+ "fpScuola": true,
+ "key": "curricolo/16/modulo#2",
+ "menu": "curricolo",
+ "nascosti": [
+  "codOrdScu",
+  "codOrdScuAppo",
+  "descrizione",
+  "listaAnniCorso[].codOrdScu",
+  "listaAnniCorso[].numAnnCor",
+  "listaModalitaAttuazione[].codice",
+  "listaModalitaAttuazione[].descrizione",
+  "numAnnCor",
+  "prgModulo",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "* Classe",
+    "N° ore curriculari",
+    "N° ore extracurriculari",
+    "Totale"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglioprincipale/moduli-orientamento/CODICE/ordine/-M/modulo/2"
+}

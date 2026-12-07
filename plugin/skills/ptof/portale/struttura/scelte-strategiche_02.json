@@ -1,0 +1,160 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "monitoraggio/<n>",
+   "t": ""
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Risultati di sviluppo e apprendimento nella scuola dell’infa"
+  },
+  {
+   "d": "area anno",
+   "t": "Anno Scolastico #/#"
+  },
+  {
+   "d": "area anno",
+   "t": "Anno Scolastico #/#"
+  },
+  {
+   "d": "area anno",
+   "t": "Anno Scolastico #/#"
+  },
+  {
+   "d": "id anno",
+   "guard": "button \"Importa priorità e traguardi dal rav\"",
+   "t": "Importa priorità e traguardi dal rav"
+  },
+  {
+   "t": "Risultati scolastici RAV"
+  },
+  {
+   "t": "Risultati nelle prove standardizzate nazionali RAV"
+  },
+  {
+   "t": "Competenze chiave europee RAV"
+  },
+  {
+   "t": "Risultati a distanza RAV"
+  },
+  {
+   "t": "Esiti in termini di benessere a scuola RAV"
+  },
+  {
+   "guard": "delete button ()",
+   "t": "fa fa-trash"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "path scelte-strategiche/eliminaSottosezione/02",
+   "mod": 1,
+   "path": "scelte-strategiche/eliminaSottosezione/<n>",
+   "t": "Prosegui"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  },
+  {
+   "t": "SU"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#coppiaPT-X-X",
+   "g": "Priorità",
+   "id": "textAreaPriorita",
+   "js": true,
+   "k": "textarea",
+   "l": "Esiti in termini di benessere a scuola RAV",
+   "max": 9500,
+   "n": "textAreaPriorita"
+  },
+  {
+   "blk": "#coppiaPT-X-X",
+   "g": "Traguardo",
+   "id": "textAreaTraguardi",
+   "js": true,
+   "k": "textarea",
+   "l": "Esiti in termini di benessere a scuola RAV",
+   "max": 9500,
+   "n": "textAreaTraguardi"
+  }
+ ],
+ "crawled": "2026-12-05T19:42:48.609Z",
+ "fp": "92c646d216cb9418",
+ "fpScuola": true,
+ "key": "scelte-strategiche/02",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "path",
+  "textAreaPriorita-20-36",
+  "textAreaPriorita-20-37",
+  "textAreaPriorita-21-32",
+  "textAreaPriorita-22-38",
+  "textAreaPriorita-24-39",
+  "textAreaPriorita-25-35",
+  "textAreaTraguardi-20-36",
+  "textAreaTraguardi-20-37",
+  "textAreaTraguardi-21-32",
+  "textAreaTraguardi-22-38",
+  "textAreaTraguardi-24-39",
+  "textAreaTraguardi-25-35",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

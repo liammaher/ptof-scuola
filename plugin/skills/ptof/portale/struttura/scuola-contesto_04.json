@@ -1,0 +1,623 @@
+{
+ "azioni": [
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Anagrafica scuola"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Analisi del contesto e dei bisogni del territorio"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Ricognizione attrezzature e infrastrutture materiali"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Risorse professionali"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scuola-contesto/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Attrezzature, servizi e infrastrutture totali considerando t"
+  },
+  {
+   "guard": "delete button (eliminaRiga)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi altro\"",
+   "t": "Aggiungi altro"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Laboratori",
+   "max": 2,
+   "n": "textBox-01-101-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Laboratori",
+   "max": 2,
+   "n": "textBox-01-102-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Laboratori",
+   "max": 2,
+   "n": "textBox-01-103-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Laboratori",
+   "max": 2,
+   "n": "textBox-01-104-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-105-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-106-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-107-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-108-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-109-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-110-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-111-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-112-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-113-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-114-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-115-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-116-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-2"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-2"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-3"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-3"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-4"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-4"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-5"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-5"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 50,
+   "n": "textBoxDescAltro-01-199-6"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Laboratori",
+   "k": "text",
+   "l": "",
+   "max": 2,
+   "n": "textBox-01-199-6"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Biblioteche",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 2,
+   "n": "textBox-02-201-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Biblioteche",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 2,
+   "n": "textBox-02-202-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Biblioteche",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 50,
+   "n": "textBoxDescAltro-02-299-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Biblioteche",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 2,
+   "n": "textBox-02-299-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-03-301-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-03-302-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-03-303-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-03-304-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 50,
+   "n": "textBoxDescAltro-03-399-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Aule",
+   "k": "text",
+   "l": "Biblioteche",
+   "max": 2,
+   "n": "textBox-03-399-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Strutture sportive",
+   "max": 2,
+   "n": "textBox-04-401-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Strutture sportive",
+   "max": 2,
+   "n": "textBox-04-402-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Strutture sportive",
+   "max": 2,
+   "n": "textBox-04-403-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Strutture sportive",
+   "max": 2,
+   "n": "textBox-04-404-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-04-405-0"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Aule",
+   "max": 50,
+   "n": "textBoxDescAltro-04-499-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Aule",
+   "max": 2,
+   "n": "textBox-04-499-1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Servizi",
+   "k": "checkbox",
+   "l": "Mensa",
+   "n": "checkBox-05-501-0",
+   "v": "on"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Servizi",
+   "k": "checkbox",
+   "l": "Scuolabus",
+   "n": "checkBox-05-502-0",
+   "v": "on"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Servizi",
+   "k": "checkbox",
+   "l": "Servizio trasporto alunni disabili",
+   "n": "checkBox-05-503-0",
+   "v": "on"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-01--1",
+   "k": "text",
+   "l": "Attrezzature multimediali",
+   "max": 4,
+   "n": "textBox-MM-01--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-02--1",
+   "k": "text",
+   "l": "Attrezzature multimediali",
+   "max": 4,
+   "n": "textBox-MM-02--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-03--1",
+   "k": "text",
+   "l": "Attrezzature multimediali",
+   "max": 4,
+   "n": "textBox-MM-03--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-04--1",
+   "k": "text",
+   "l": "Attrezzature multimediali",
+   "max": 4,
+   "n": "textBox-MM-04--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-05--1",
+   "k": "text",
+   "l": "Servizi",
+   "max": 4,
+   "n": "textBox-MM-05--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBoxDescAltro-MM-99--1",
+   "k": "text",
+   "l": "Servizi",
+   "max": 50,
+   "n": "textBoxDescAltro-MM-99--1"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Attrezzature multimediali",
+   "id": "textBox-MM-99--1",
+   "k": "text",
+   "l": "Servizi",
+   "max": 4,
+   "n": "textBox-MM-99--1"
+  },
+  {
+   "blk": "#divAltro-X",
+   "g": "Eventuale approfondimento",
+   "id": "textBoxDescAltro",
+   "js": true,
+   "k": "text",
+   "l": "Ricognizione attrezzature e infrastrutture materiali",
+   "max": 50,
+   "n": "textBoxDescAltro"
+  },
+  {
+   "blk": "#divAltro-X",
+   "g": "Eventuale approfondimento",
+   "id": "textBoxNumeroAltro",
+   "js": true,
+   "k": "text",
+   "l": "Ricognizione attrezzature e infrastrutture materiali",
+   "max": 2,
+   "n": "textBoxNumeroAltro"
+  },
+  {
+   "blk": "#divAltroCpia-X",
+   "g": "Eventuale approfondimento",
+   "id": "textBoxNumeroUsoEsclusivoAltro",
+   "js": true,
+   "k": "text",
+   "l": "Ricognizione attrezzature e infrastrutture materiali",
+   "max": 2,
+   "n": "textBoxNumeroUsoEsclusivoAltro"
+  },
+  {
+   "blk": "#divAltroServizi-X",
+   "g": "Eventuale approfondimento",
+   "k": "checkbox",
+   "l": "Ricognizione attrezzature e infrastrutture materiali",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "k": "richtext",
+   "l": "Tabella riassuntiva risorse strutturali e infrastrutturali dei Plessi d’Istituto",
+   "n": "summernoteSottosezione"
+  }
+ ],
+ "crawled": "2026-12-05T19:44:52.614Z",
+ "fp": "ddbf84ce5b20aafa",
+ "fpScuola": true,
+ "key": "scuola-contesto/04",
+ "menu": "scuola-contesto",
+ "nascosti": [
+  "checkBoxAltro",
+  "desTesParLib",
+  "textBoxNumeroUsoEsclusivoAltro",
+  "textBoxUsoEsclusivo-01-101-0",
+  "textBoxUsoEsclusivo-01-102-0",
+  "textBoxUsoEsclusivo-01-103-0",
+  "textBoxUsoEsclusivo-01-104-0",
+  "textBoxUsoEsclusivo-01-105-0",
+  "textBoxUsoEsclusivo-01-106-0",
+  "textBoxUsoEsclusivo-01-107-0",
+  "textBoxUsoEsclusivo-01-108-0",
+  "textBoxUsoEsclusivo-01-109-0",
+  "textBoxUsoEsclusivo-01-110-0",
+  "textBoxUsoEsclusivo-01-111-0",
+  "textBoxUsoEsclusivo-01-112-0",
+  "textBoxUsoEsclusivo-01-113-0",
+  "textBoxUsoEsclusivo-01-114-0",
+  "textBoxUsoEsclusivo-01-115-0",
+  "textBoxUsoEsclusivo-01-116-0",
+  "textBoxUsoEsclusivo-02-201-0",
+  "textBoxUsoEsclusivo-02-202-0",
+  "textBoxUsoEsclusivo-03-301-0",
+  "textBoxUsoEsclusivo-03-302-0",
+  "textBoxUsoEsclusivo-03-303-0",
+  "textBoxUsoEsclusivo-03-304-0",
+  "textBoxUsoEsclusivo-04-401-0",
+  "textBoxUsoEsclusivo-04-402-0",
+  "textBoxUsoEsclusivo-04-403-0",
+  "textBoxUsoEsclusivo-04-404-0",
+  "textBoxUsoEsclusivo-04-405-0",
+  "textBoxUsoEsclusivo-MM-01--1",
+  "textBoxUsoEsclusivo-MM-02--1",
+  "textBoxUsoEsclusivo-MM-03--1",
+  "textBoxUsoEsclusivo-MM-04--1",
+  "textBoxUsoEsclusivo-MM-05--1",
+  "textBoxUsoEsclusivo-MM-99--1",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

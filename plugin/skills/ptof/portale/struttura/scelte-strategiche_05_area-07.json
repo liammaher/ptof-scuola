@@ -1,0 +1,2908 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|1|1",
+   "righe": [
+    "1 · Aule flessibili con arredi modulari e riconfigurabili"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|1|1",
+   "righe": [
+    "1 · Aule flessibili con arredi modulari e riconfigurabili"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|1|1",
+   "righe": [
+    "1 · Aule flessibili con arredi modulari e riconfigurabili"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|1|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|2|1",
+   "righe": [
+    "2 · Next generation classroom / spazi flessibili"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|2|1",
+   "righe": [
+    "2 · Next generation classroom / spazi flessibili"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|2|1",
+   "righe": [
+    "2 · Next generation classroom / spazi flessibili"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|2|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|3|1",
+   "righe": [
+    "3 · Aule aumentate dalla tecnologia (monitor interattivi, proiezione)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|3|1",
+   "righe": [
+    "3 · Aule aumentate dalla tecnologia (monitor interattivi, proiezione)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|3|1",
+   "righe": [
+    "3 · Aule aumentate dalla tecnologia (monitor interattivi, proiezione)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|3|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|4|1",
+   "righe": [
+    "4 · Aule tematiche / didattica per ambienti di apprendimento (DADA)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|4|1",
+   "righe": [
+    "4 · Aule tematiche / didattica per ambienti di apprendimento (DADA)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|4|1",
+   "righe": [
+    "4 · Aule tematiche / didattica per ambienti di apprendimento (DADA)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|4|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|5|1",
+   "righe": [
+    "5 · Spazi informali e agorà per il lavoro cooperativo"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|5|1",
+   "righe": [
+    "5 · Spazi informali e agorà per il lavoro cooperativo"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|5|1",
+   "righe": [
+    "5 · Spazi informali e agorà per il lavoro cooperativo"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|5|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|6|1",
+   "righe": [
+    "6 · Spazi per il debate e la presentazione pubblica"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|6|1",
+   "righe": [
+    "6 · Spazi per il debate e la presentazione pubblica"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|6|1",
+   "righe": [
+    "6 · Spazi per il debate e la presentazione pubblica"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|6|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|7|1",
+   "righe": [
+    "7 · Aula magna o auditorium attrezzato per streaming ed eventi"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|7|1",
+   "righe": [
+    "7 · Aula magna o auditorium attrezzato per streaming ed eventi"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|7|1",
+   "righe": [
+    "7 · Aula magna o auditorium attrezzato per streaming ed eventi"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|7|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|8|1",
+   "righe": [
+    "8 · Biblioteca innovativa / media library e sale lettura digitali"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|8|1",
+   "righe": [
+    "8 · Biblioteca innovativa / media library e sale lettura digitali"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|8|1",
+   "righe": [
+    "8 · Biblioteca innovativa / media library e sale lettura digitali"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|8|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|9|1",
+   "righe": [
+    "9 · Atelier creativi e spazi maker"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|9|1",
+   "righe": [
+    "9 · Atelier creativi e spazi maker"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|9|1",
+   "righe": [
+    "9 · Atelier creativi e spazi maker"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|9|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|10|1",
+   "righe": [
+    "10 · Coworking studentesco e spazi per il project work"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|10|1",
+   "righe": [
+    "10 · Coworking studentesco e spazi per il project work"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|10|1",
+   "righe": [
+    "10 · Coworking studentesco e spazi per il project work"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|10|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|11|1",
+   "righe": [
+    "11 · Spazi per la peer education e il tutoring tra pari"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|11|1",
+   "righe": [
+    "11 · Spazi per la peer education e il tutoring tra pari"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|11|1",
+   "righe": [
+    "11 · Spazi per la peer education e il tutoring tra pari"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|11|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|12|1",
+   "righe": [
+    "12 · Aula silenziosa / spazio per la concentrazione individuale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|12|1",
+   "righe": [
+    "12 · Aula silenziosa / spazio per la concentrazione individuale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|12|1",
+   "righe": [
+    "12 · Aula silenziosa / spazio per la concentrazione individuale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|12|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|13|1",
+   "righe": [
+    "13 · Ambienti per l'inclusione e la regolazione emotiva (aula sensoriale)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|13|1",
+   "righe": [
+    "13 · Ambienti per l'inclusione e la regolazione emotiva (aula sensoriale)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|13|1",
+   "righe": [
+    "13 · Ambienti per l'inclusione e la regolazione emotiva (aula sensoriale)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|13|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|14|1",
+   "righe": [
+    "14 · Outdoor education e spazi esterni attrezzati"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|14|1",
+   "righe": [
+    "14 · Outdoor education e spazi esterni attrezzati"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|14|1",
+   "righe": [
+    "14 · Outdoor education e spazi esterni attrezzati"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|14|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|15|1",
+   "righe": [
+    "15 · Orto didattico, serra o laboratorio ambientale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|15|1",
+   "righe": [
+    "15 · Orto didattico, serra o laboratorio ambientale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|15|1",
+   "righe": [
+    "15 · Orto didattico, serra o laboratorio ambientale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|15|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|16|1",
+   "righe": [
+    "16 · Spazi ibridi scuola-territorio aperti anche al pomeriggio"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|16|1",
+   "righe": [
+    "16 · Spazi ibridi scuola-territorio aperti anche al pomeriggio"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|16|1",
+   "righe": [
+    "16 · Spazi ibridi scuola-territorio aperti anche al pomeriggio"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|16|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|17|1",
+   "righe": [
+    "17 · Segnaletica, luce, acustica e comfort ambientale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|17|1",
+   "righe": [
+    "17 · Segnaletica, luce, acustica e comfort ambientale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|17|1",
+   "righe": [
+    "17 · Segnaletica, luce, acustica e comfort ambientale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|17|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|18|1",
+   "righe": [
+    "18 · Arredi accessibili e postazioni ergonomiche"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|18|1",
+   "righe": [
+    "18 · Arredi accessibili e postazioni ergonomiche"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|18|1",
+   "righe": [
+    "18 · Arredi accessibili e postazioni ergonomiche"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|18|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|19|1",
+   "righe": [
+    "19 · Ricarica dispositivi e prese distribuite negli ambienti"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|19|1",
+   "righe": [
+    "19 · Ricarica dispositivi e prese distribuite negli ambienti"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|19|1",
+   "righe": [
+    "19 · Ricarica dispositivi e prese distribuite negli ambienti"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|19|1"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|001|20|1",
+   "righe": [
+    "20 · Digital board e display informativi negli spazi comuni"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|001|20|1",
+   "righe": [
+    "20 · Digital board e display informativi negli spazi comuni"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|001|20|1",
+   "righe": [
+    "20 · Digital board e display informativi negli spazi comuni"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Spazi fisici e setting d'aula",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|001|20|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|1|1",
+   "righe": [
+    "1 · Laboratori STEM e next generation labs"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|1|1",
+   "righe": [
+    "1 · Laboratori STEM e next generation labs"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|1|1",
+   "righe": [
+    "1 · Laboratori STEM e next generation labs"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|1|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|2|1",
+   "righe": [
+    "2 · Laboratori di robotica, coding ed elettronica"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|2|1",
+   "righe": [
+    "2 · Laboratori di robotica, coding ed elettronica"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|2|1",
+   "righe": [
+    "2 · Laboratori di robotica, coding ed elettronica"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|2|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|3|1",
+   "righe": [
+    "3 · Laboratorio di intelligenza artificiale e data science"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|3|1",
+   "righe": [
+    "3 · Laboratorio di intelligenza artificiale e data science"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|3|1",
+   "righe": [
+    "3 · Laboratorio di intelligenza artificiale e data science"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|3|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|4|1",
+   "righe": [
+    "4 · Fab lab: stampa 3D, taglio laser, prototipazione"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|4|1",
+   "righe": [
+    "4 · Fab lab: stampa 3D, taglio laser, prototipazione"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|4|1",
+   "righe": [
+    "4 · Fab lab: stampa 3D, taglio laser, prototipazione"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|4|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|5|1",
+   "righe": [
+    "5 · Laboratorio di digital humanities (testi digitali, archivi, edizioni critiche)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|5|1",
+   "righe": [
+    "5 · Laboratorio di digital humanities (testi digitali, archivi, edizioni critiche)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|5|1",
+   "righe": [
+    "5 · Laboratorio di digital humanities (testi digitali, archivi, edizioni critiche)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|5|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|6|1",
+   "righe": [
+    "6 · Laboratorio di digitalizzazione del patrimonio (scanner, fotogrammetria, 3D)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|6|1",
+   "righe": [
+    "6 · Laboratorio di digitalizzazione del patrimonio (scanner, fotogrammetria, 3D)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|6|1",
+   "righe": [
+    "6 · Laboratorio di digitalizzazione del patrimonio (scanner, fotogrammetria, 3D)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|6|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|7|1",
+   "righe": [
+    "7 · Laboratorio di storytelling digitale e scrittura per il web"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|7|1",
+   "righe": [
+    "7 · Laboratorio di storytelling digitale e scrittura per il web"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|7|1",
+   "righe": [
+    "7 · Laboratorio di storytelling digitale e scrittura per il web"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|7|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|8|1",
+   "righe": [
+    "8 · Sala di registrazione insonorizzata e regia audio"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|8|1",
+   "righe": [
+    "8 · Sala di registrazione insonorizzata e regia audio"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|8|1",
+   "righe": [
+    "8 · Sala di registrazione insonorizzata e regia audio"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|8|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|9|1",
+   "righe": [
+    "9 · Studio podcast: microfoni, mixer, cuffie, software di editing"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|9|1",
+   "righe": [
+    "9 · Studio podcast: microfoni, mixer, cuffie, software di editing"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|9|1",
+   "righe": [
+    "9 · Studio podcast: microfoni, mixer, cuffie, software di editing"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|9|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|10|1",
+   "righe": [
+    "10 · Studio video e green screen per riprese e montaggio"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|10|1",
+   "righe": [
+    "10 · Studio video e green screen per riprese e montaggio"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|10|1",
+   "righe": [
+    "10 · Studio video e green screen per riprese e montaggio"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|10|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|11|1",
+   "righe": [
+    "11 · Laboratorio di fotografia e postproduzione digitale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|11|1",
+   "righe": [
+    "11 · Laboratorio di fotografia e postproduzione digitale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|11|1",
+   "righe": [
+    "11 · Laboratorio di fotografia e postproduzione digitale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|11|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|12|1",
+   "righe": [
+    "12 · Laboratorio di grafica, UX/UI e comunicazione visiva"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|12|1",
+   "righe": [
+    "12 · Laboratorio di grafica, UX/UI e comunicazione visiva"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|12|1",
+   "righe": [
+    "12 · Laboratorio di grafica, UX/UI e comunicazione visiva"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|12|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|13|1",
+   "righe": [
+    "13 · Laboratorio di game design e sviluppo interattivo"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|13|1",
+   "righe": [
+    "13 · Laboratorio di game design e sviluppo interattivo"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|13|1",
+   "righe": [
+    "13 · Laboratorio di game design e sviluppo interattivo"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|13|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|14|1",
+   "righe": [
+    "14 · Set per VR/AR, visori e ambienti immersivi"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|14|1",
+   "righe": [
+    "14 · Set per VR/AR, visori e ambienti immersivi"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|14|1",
+   "righe": [
+    "14 · Set per VR/AR, visori e ambienti immersivi"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|14|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|15|1",
+   "righe": [
+    "15 · Laboratori linguistici e multimediali"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|15|1",
+   "righe": [
+    "15 · Laboratori linguistici e multimediali"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|15|1",
+   "righe": [
+    "15 · Laboratori linguistici e multimediali"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|15|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|16|1",
+   "righe": [
+    "16 · Laboratorio di web design, e-commerce e social media management"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|16|1",
+   "righe": [
+    "16 · Laboratorio di web design, e-commerce e social media management"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|16|1",
+   "righe": [
+    "16 · Laboratorio di web design, e-commerce e social media management"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|16|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|17|1",
+   "righe": [
+    "17 · Laboratorio di GIS, cartografia e archivi digitali"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|17|1",
+   "righe": [
+    "17 · Laboratorio di GIS, cartografia e archivi digitali"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|17|1",
+   "righe": [
+    "17 · Laboratorio di GIS, cartografia e archivi digitali"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|17|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|18|1",
+   "righe": [
+    "18 · Laboratorio musicale digitale (MIDI, DAW, sound design)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|18|1",
+   "righe": [
+    "18 · Laboratorio musicale digitale (MIDI, DAW, sound design)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|18|1",
+   "righe": [
+    "18 · Laboratorio musicale digitale (MIDI, DAW, sound design)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|18|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|19|1",
+   "righe": [
+    "19 · Laboratori professionali: meccatronica, automazione e industria 4.0"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|19|1",
+   "righe": [
+    "19 · Laboratori professionali: meccatronica, automazione e industria 4.0"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|19|1",
+   "righe": [
+    "19 · Laboratori professionali: meccatronica, automazione e industria 4.0"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|19|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|20|1",
+   "righe": [
+    "20 · Laboratori professionali: elettrico, elettronico e domotica"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|20|1",
+   "righe": [
+    "20 · Laboratori professionali: elettrico, elettronico e domotica"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|20|1",
+   "righe": [
+    "20 · Laboratori professionali: elettrico, elettronico e domotica"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|20|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|21|1",
+   "righe": [
+    "21 · Laboratori professionali: moda, tessile e design digitale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|21|1",
+   "righe": [
+    "21 · Laboratori professionali: moda, tessile e design digitale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|21|1",
+   "righe": [
+    "21 · Laboratori professionali: moda, tessile e design digitale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|21|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|22|1",
+   "righe": [
+    "22 · Laboratori professionali: enogastronomia e sala con gestionali digitali"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|22|1",
+   "righe": [
+    "22 · Laboratori professionali: enogastronomia e sala con gestionali digitali"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|22|1",
+   "righe": [
+    "22 · Laboratori professionali: enogastronomia e sala con gestionali digitali"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|22|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|23|1",
+   "righe": [
+    "23 · Laboratori professionali: manutenzione, assistenza tecnica e diagnostica"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|23|1",
+   "righe": [
+    "23 · Laboratori professionali: manutenzione, assistenza tecnica e diagnostica"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|23|1",
+   "righe": [
+    "23 · Laboratori professionali: manutenzione, assistenza tecnica e diagnostica"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|23|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|24|1",
+   "righe": [
+    "24 · Laboratori professionali: agrario, agricoltura di precisione e droni"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|24|1",
+   "righe": [
+    "24 · Laboratori professionali: agrario, agricoltura di precisione e droni"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|24|1",
+   "righe": [
+    "24 · Laboratori professionali: agrario, agricoltura di precisione e droni"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|24|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|25|1",
+   "righe": [
+    "25 · Laboratori professionali: socio-sanitario e simulazione assistenziale"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|25|1",
+   "righe": [
+    "25 · Laboratori professionali: socio-sanitario e simulazione assistenziale"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|25|1",
+   "righe": [
+    "25 · Laboratori professionali: socio-sanitario e simulazione assistenziale"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|25|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|26|1",
+   "righe": [
+    "26 · Laboratori professionali: grafica, stampa e comunicazione"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|26|1",
+   "righe": [
+    "26 · Laboratori professionali: grafica, stampa e comunicazione"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|26|1",
+   "righe": [
+    "26 · Laboratori professionali: grafica, stampa e comunicazione"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|26|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|27|1",
+   "righe": [
+    "27 · Impresa formativa simulata e simulatori di processo"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|27|1",
+   "righe": [
+    "27 · Impresa formativa simulata e simulatori di processo"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|27|1",
+   "righe": [
+    "27 · Impresa formativa simulata e simulatori di processo"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|27|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|28|1",
+   "righe": [
+    "28 · Dispositivi 1:1, carrelli notebook o tablet"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|28|1",
+   "righe": [
+    "28 · Dispositivi 1:1, carrelli notebook o tablet"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|28|1",
+   "righe": [
+    "28 · Dispositivi 1:1, carrelli notebook o tablet"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|28|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|29|1",
+   "righe": [
+    "29 · Workstation ad alte prestazioni per rendering ed editing"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|29|1",
+   "righe": [
+    "29 · Workstation ad alte prestazioni per rendering ed editing"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|29|1",
+   "righe": [
+    "29 · Workstation ad alte prestazioni per rendering ed editing"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|29|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|30|1",
+   "righe": [
+    "30 · Kit e strumenti per la didattica inclusiva e le tecnologie assistive"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|30|1",
+   "righe": [
+    "30 · Kit e strumenti per la didattica inclusiva e le tecnologie assistive"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|30|1",
+   "righe": [
+    "30 · Kit e strumenti per la didattica inclusiva e le tecnologie assistive"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|30|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|31|1",
+   "righe": [
+    "31 · Software professionali con licenze aggiornate"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|31|1",
+   "righe": [
+    "31 · Software professionali con licenze aggiornate"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|31|1",
+   "righe": [
+    "31 · Software professionali con licenze aggiornate"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|31|1"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|002|32|1",
+   "righe": [
+    "32 · Sistema di prenotazione e inventario dei laboratori"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|002|32|1",
+   "righe": [
+    "32 · Sistema di prenotazione e inventario dei laboratori"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|002|32|1",
+   "righe": [
+    "32 · Sistema di prenotazione e inventario dei laboratori"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Laboratori e dotazioni",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|002|32|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|1|1",
+   "righe": [
+    "1 · Cablaggio strutturato e fibra (Piano scuola connessa)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|1|1",
+   "righe": [
+    "1 · Cablaggio strutturato e fibra (Piano scuola connessa)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|1|1",
+   "righe": [
+    "1 · Cablaggio strutturato e fibra (Piano scuola connessa)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|1|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|2|1",
+   "righe": [
+    "2 · Wi-Fi ad alta densità in tutti gli ambienti"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|2|1",
+   "righe": [
+    "2 · Wi-Fi ad alta densità in tutti gli ambienti"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|2|1",
+   "righe": [
+    "2 · Wi-Fi ad alta densità in tutti gli ambienti"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|2|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|3|1",
+   "righe": [
+    "3 · Banda e QoS adeguati alla didattica in streaming"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|3|1",
+   "righe": [
+    "3 · Banda e QoS adeguati alla didattica in streaming"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|3|1",
+   "righe": [
+    "3 · Banda e QoS adeguati alla didattica in streaming"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|3|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|4|1",
+   "righe": [
+    "4 · Gruppi di continuità e alimentazione dedicata"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|4|1",
+   "righe": [
+    "4 · Gruppi di continuità e alimentazione dedicata"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|4|1",
+   "righe": [
+    "4 · Gruppi di continuità e alimentazione dedicata"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|4|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|5|1",
+   "righe": [
+    "5 · Segmentazione della rete e VLAN didattica/amministrativa"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|5|1",
+   "righe": [
+    "5 · Segmentazione della rete e VLAN didattica/amministrativa"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|5|1",
+   "righe": [
+    "5 · Segmentazione della rete e VLAN didattica/amministrativa"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|5|1"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|003|6|1",
+   "righe": [
+    "6 · Copertura di palestre, laboratori e spazi esterni"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|003|6|1",
+   "righe": [
+    "6 · Copertura di palestre, laboratori e spazi esterni"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|003|6|1",
+   "righe": [
+    "6 · Copertura di palestre, laboratori e spazi esterni"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Connettività e infrastruttura di rete",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|003|6|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|1|1",
+   "righe": [
+    "1 · Piattaforma cloud per la didattica (LMS)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|1|1",
+   "righe": [
+    "1 · Piattaforma cloud per la didattica (LMS)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|1|1",
+   "righe": [
+    "1 · Piattaforma cloud per la didattica (LMS)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|1|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|2|1",
+   "righe": [
+    "2 · Registro elettronico integrato"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|2|1",
+   "righe": [
+    "2 · Registro elettronico integrato"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|2|1",
+   "righe": [
+    "2 · Registro elettronico integrato"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|2|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|3|1",
+   "righe": [
+    "3 · Repository di contenuti e risorse didattiche aperte (OER)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|3|1",
+   "righe": [
+    "3 · Repository di contenuti e risorse didattiche aperte (OER)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|3|1",
+   "righe": [
+    "3 · Repository di contenuti e risorse didattiche aperte (OER)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|3|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|4|1",
+   "righe": [
+    "4 · Identità digitale unica e SSO"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|4|1",
+   "righe": [
+    "4 · Identità digitale unica e SSO"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|4|1",
+   "righe": [
+    "4 · Identità digitale unica e SSO"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|4|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|5|1",
+   "righe": [
+    "5 · Strumenti di collaborazione e videoconferenza"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|5|1",
+   "righe": [
+    "5 · Strumenti di collaborazione e videoconferenza"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|5|1",
+   "righe": [
+    "5 · Strumenti di collaborazione e videoconferenza"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|5|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|6|1",
+   "righe": [
+    "6 · Servizi di IA integrati nelle piattaforme d'istituto"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|6|1",
+   "righe": [
+    "6 · Servizi di IA integrati nelle piattaforme d'istituto"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|6|1",
+   "righe": [
+    "6 · Servizi di IA integrati nelle piattaforme d'istituto"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|6|1"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|004|7|1",
+   "righe": [
+    "7 · Segreteria digitale e dematerializzazione (SPID, pagoPA)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|004|7|1",
+   "righe": [
+    "7 · Segreteria digitale e dematerializzazione (SPID, pagoPA)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|004|7|1",
+   "righe": [
+    "7 · Segreteria digitale e dematerializzazione (SPID, pagoPA)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Piattaforme e servizi digitali",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|004|7|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|1|1",
+   "righe": [
+    "1 · Backup, disaster recovery e continuità operativa"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|1|1",
+   "righe": [
+    "1 · Backup, disaster recovery e continuità operativa"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|1|1",
+   "righe": [
+    "1 · Backup, disaster recovery e continuità operativa"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|1|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|2|1",
+   "righe": [
+    "2 · Cybersecurity e protezione degli accessi"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|2|1",
+   "righe": [
+    "2 · Cybersecurity e protezione degli accessi"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|2|1",
+   "righe": [
+    "2 · Cybersecurity e protezione degli accessi"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|2|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|3|1",
+   "righe": [
+    "3 · Privacy, GDPR e nomine dei responsabili"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|3|1",
+   "righe": [
+    "3 · Privacy, GDPR e nomine dei responsabili"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|3|1",
+   "righe": [
+    "3 · Privacy, GDPR e nomine dei responsabili"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|3|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|4|1",
+   "righe": [
+    "4 · Accessibilità e conformità AgID"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|4|1",
+   "righe": [
+    "4 · Accessibilità e conformità AgID"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|4|1",
+   "righe": [
+    "4 · Accessibilità e conformità AgID"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|4|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|5|1",
+   "righe": [
+    "5 · Manutenzione, assistenza tecnica e ciclo di vita dei dispositivi"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|5|1",
+   "righe": [
+    "5 · Manutenzione, assistenza tecnica e ciclo di vita dei dispositivi"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|5|1",
+   "righe": [
+    "5 · Manutenzione, assistenza tecnica e ciclo di vita dei dispositivi"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|5|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|6|1",
+   "righe": [
+    "6 · Efficienza energetica e riuso/smaltimento (GPP)"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|6|1",
+   "righe": [
+    "6 · Efficienza energetica e riuso/smaltimento (GPP)"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|6|1",
+   "righe": [
+    "6 · Efficienza energetica e riuso/smaltimento (GPP)"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|6|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|7|1",
+   "righe": [
+    "7 · Animatore digitale e team per l'innovazione"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|7|1",
+   "righe": [
+    "7 · Animatore digitale e team per l'innovazione"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|7|1",
+   "righe": [
+    "7 · Animatore digitale e team per l'innovazione"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|7|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|8|1",
+   "righe": [
+    "8 · Formazione del personale sugli ambienti e sugli strumenti"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|8|1",
+   "righe": [
+    "8 · Formazione del personale sugli ambienti e sugli strumenti"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|8|1",
+   "righe": [
+    "8 · Formazione del personale sugli ambienti e sugli strumenti"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|8|1"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Presente",
+   "n": "rsp_AMB|005|9|1",
+   "righe": [
+    "9 · Monitoraggio dell'uso effettivo degli spazi e delle dotazioni"
+   ],
+   "v": "PR"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Non presente",
+   "n": "rsp_AMB|005|9|1",
+   "righe": [
+    "9 · Monitoraggio dell'uso effettivo degli spazi e delle dotazioni"
+   ],
+   "v": "NP"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "radio",
+   "l": "Da attivare",
+   "n": "rsp_AMB|005|9|1",
+   "righe": [
+    "9 · Monitoraggio dell'uso effettivo degli spazi e delle dotazioni"
+   ],
+   "v": "DA"
+  },
+  {
+   "g": "* Sicurezza, gestione e sostenibilità",
+   "k": "text",
+   "l": "Note",
+   "max": 1000,
+   "n": "not_AMB|005|9|1"
+  },
+  {
+   "k": "richtext",
+   "l": "Breve sintesi delle attività innovative",
+   "n": "summernoteTesto"
+  }
+ ],
+ "crawled": "2026-12-05T20:55:06.809Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "e91e9e3543abfe3b",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-07",
+ "limiti": [
+  "maxlength=\"256"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codTipoArea",
+  "codiceTipo",
+  "desAreaScuola",
+  "desTitoloAreaAltro",
+  "prgArea",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    "Presente",
+    "Non presente",
+    "Da attivare",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    "Presente",
+    "Non presente",
+    "Da attivare",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    "Presente",
+    "Non presente",
+    "Da attivare",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    "Presente",
+    "Non presente",
+    "Da attivare",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    "Presente",
+    "Non presente",
+    "Da attivare",
+    "(dato della scuola)"
+   ]
+  }
+ ],
+ "titolo": "Principali elementi di innovazione",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/07/0"
+}

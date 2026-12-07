@@ -1,0 +1,640 @@
+{
+ "curricolo/01": {
+  "dove": [
+   "curricolo/07/attivita"
+  ],
+  "t": "Introduzione"
+ },
+ "curricolo/02": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Traguardi attesi in uscita"
+ },
+ "curricolo/03": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Insegnamenti e quadri orario"
+ },
+ "curricolo/04": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Curricolo di Istituto"
+ },
+ "curricolo/06": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Ampliamento dell'offerta formativa"
+ },
+ "curricolo/07": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Attività previste in relazione al PNSD"
+ },
+ "curricolo/08": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Valutazione degli apprendimenti"
+ },
+ "curricolo/09": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Inclusione"
+ },
+ "curricolo/11": {
+  "dove": [
+   "curricolo/07/attivita"
+  ],
+  "t": "Aspetti generali"
+ },
+ "curricolo/15": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "STEM/STEAM"
+ },
+ "curricolo/16": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Continuità/Orientamento"
+ },
+ "curricolo/17": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/07/attivita",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Internazionalizzazione"
+ },
+ "curricolo/18": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Percorsi connessi con la filiera formativa tecnologico-professionale"
+ },
+ "curricolo/19": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Benessere a scuola e prevenzione disagio e fragilità"
+ },
+ "curricolo/20": {
+  "dove": [
+   "curricolo/02",
+   "curricolo/03",
+   "curricolo/04",
+   "curricolo/04/iniziativa",
+   "curricolo/04/obiettivo-mm",
+   "curricolo/04/obiettivo",
+   "curricolo/06",
+   "curricolo/06/ampliamento",
+   "curricolo/07",
+   "curricolo/08",
+   "curricolo/08/valutazioni",
+   "curricolo/09",
+   "curricolo/09/risorse-esterne",
+   "curricolo/09/risorse-interne",
+   "curricolo/15",
+   "curricolo/15/azione",
+   "curricolo/16",
+   "curricolo/16/modulo",
+   "curricolo/17",
+   "curricolo/18",
+   "curricolo/19",
+   "curricolo/20",
+   "curricolo/scheda-attivita"
+  ],
+  "t": "Progetti in raccordo con il territorio"
+ },
+ "modello-organizzativo/02": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Modello organizzativo"
+ },
+ "modello-organizzativo/03": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+ },
+ "modello-organizzativo/04": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Reti e Convenzioni attivate"
+ },
+ "modello-organizzativo/05": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Piano di formazione del personale docente"
+ },
+ "modello-organizzativo/06": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Piano di formazione del personale ATA"
+ },
+ "modello-organizzativo/07": {
+  "dove": [
+   "modello-organizzativo/02",
+   "modello-organizzativo/03",
+   "modello-organizzativo/04",
+   "modello-organizzativo/04/rete",
+   "modello-organizzativo/05",
+   "modello-organizzativo/05/attivita",
+   "modello-organizzativo/06",
+   "modello-organizzativo/06/attivita",
+   "modello-organizzativo/07"
+  ],
+  "t": "Aspetti generali"
+ },
+ "monitoraggio/01": {
+  "dove": [
+   "monitoraggio/01"
+  ],
+  "t": "Introduzione"
+ },
+ "monitoraggio/02": {
+  "dove": [
+   "scelte-strategiche/02"
+  ],
+  "t": ""
+ },
+ "scelte-strategiche/02": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Priorità desunte dal RAV"
+ },
+ "scelte-strategiche/03": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+ },
+ "scelte-strategiche/04": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Piano di miglioramento"
+ },
+ "scelte-strategiche/05": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Principali elementi di innovazione"
+ },
+ "scelte-strategiche/07": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istruzione» del PNRR"
+ },
+ "scelte-strategiche/08": {
+  "dove": [
+   "scelte-strategiche/02",
+   "scelte-strategiche/03",
+   "scelte-strategiche/04",
+   "scelte-strategiche/04/attivita",
+   "scelte-strategiche/04/percorso",
+   "scelte-strategiche/05",
+   "scelte-strategiche/05/area-01",
+   "scelte-strategiche/05/area-02",
+   "scelte-strategiche/05/area-03",
+   "scelte-strategiche/05/area-05",
+   "scelte-strategiche/05/area-07",
+   "scelte-strategiche/05/area-09",
+   "scelte-strategiche/07",
+   "scelte-strategiche/07/progetto",
+   "scelte-strategiche/08"
+  ],
+  "t": "Mission e Vision"
+ },
+ "scuola-contesto/02": {
+  "dove": [
+   "scuola-contesto/02",
+   "scuola-contesto/03",
+   "scuola-contesto/04",
+   "scuola-contesto/05"
+  ],
+  "t": "Analisi del contesto e dei bisogni del territorio"
+ },
+ "scuola-contesto/03": {
+  "dove": [
+   "scuola-contesto/02",
+   "scuola-contesto/03",
+   "scuola-contesto/04",
+   "scuola-contesto/05"
+  ],
+  "t": "Anagrafica scuola"
+ },
+ "scuola-contesto/04": {
+  "dove": [
+   "scuola-contesto/02",
+   "scuola-contesto/03",
+   "scuola-contesto/04",
+   "scuola-contesto/05"
+  ],
+  "t": "Ricognizione attrezzature e infrastrutture materiali"
+ },
+ "scuola-contesto/05": {
+  "dove": [
+   "scuola-contesto/02",
+   "scuola-contesto/03",
+   "scuola-contesto/04",
+   "scuola-contesto/05"
+  ],
+  "t": "Risorse professionali"
+ }
+}

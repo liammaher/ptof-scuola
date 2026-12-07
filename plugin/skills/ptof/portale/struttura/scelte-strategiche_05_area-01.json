@@ -1,0 +1,368 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Breve sintesi delle attività innovative",
+   "n": "summernoteTesto"
+  }
+ ],
+ "crawled": "2026-12-05T19:43:38.715Z",
+ "fp": "9b98d1a23255d305",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-01",
+ "limiti": [
+  "maxlength=\"256"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codTipoArea",
+  "codiceTipo",
+  "desAreaScuola",
+  "desTitoloAreaAltro",
+  "prgArea",
+  "progressivo",
+  "sel_LEA",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/01/0",
+ "voci": [
+  {
+   "k": "LEA|001|1|1",
+   "l": "Analisi del contesto: dati di apprendimento, esiti INVALSI, dispersione, bisogni del territorio",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|001|2|1",
+   "l": "Costruzione partecipata della visione con docenti, studenti, famiglie e stakeholder",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|001|3|1",
+   "l": "Formalizzazione della visione in un documento sintetico e leggibile",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|001|4|1",
+   "l": "Traduzione della visione in obiettivi misurabili (indicatori, target, scadenze) nel PTOF",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|001|5|1",
+   "l": "Comunicazione periodica della visione nei collegi, nei consigli, verso l'esterno",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|001|6|1",
+   "l": "Verifica della coerenza tra visione dichiarata e decisioni operative assunte",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|1|1",
+   "l": "Rilevazione dei fabbisogni formativi (questionari, colloqui, osservazione delle pratiche)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|2|1",
+   "l": "Progettazione di un piano di formazione pluriennale coerente con le priorità della scuola",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|3|1",
+   "l": "Attivazione di dispositivi tra pari: peer observation, mentoring, tutoraggio dei neoassunti",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|4|1",
+   "l": "Costituzione di comunità di pratica su temi specifici (valutazione, digitale, inclusione)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|5|1",
+   "l": "Mappatura delle competenze interne e loro impiego come risorsa formativa",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|002|6|1",
+   "l": "Valutazione del transfer della formazione sulle pratiche d'aula, non della sola partecipazione",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|1|1",
+   "l": "Individuazione dei ruoli di middle management necessari (funzioni strumentali, coordinatori, animatore digitale)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|2|1",
+   "l": "Attribuzione degli incarichi sulla base di competenze, non di anzianità o disponibilità",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|3|1",
+   "l": "Definizione di mandati scritti: obiettivi, perimetro decisionale, risorse, tempi",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|4|1",
+   "l": "Delega di reale potere decisionale, con assunzione di responsabilità sugli esiti",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|5|1",
+   "l": "Istituzione di uno staff di direzione con incontri calendarizzati",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|6|1",
+   "l": "Formazione specifica per chi ricopre ruoli intermedi",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|003|7|1",
+   "l": "Rendicontazione periodica dei gruppi di lavoro al collegio",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|1|1",
+   "l": "Legittimazione della sperimentazione: spazi protetti in cui provare senza penalizzazione",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|2|1",
+   "l": "Distinzione esplicita tra errore di processo (accettabile) ed errore di negligenza",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|3|1",
+   "l": "Analisi collettiva degli insuccessi come momento di apprendimento organizzativo",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|4|1",
+   "l": "Documentazione e archiviazione delle pratiche innovative",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|5|1",
+   "l": "Disseminazione interna: momenti di condivisione tra docenti e tra plessi",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|6|1",
+   "l": "Riconoscimento pubblico delle iniziative dei docenti (valorizzazione, non solo premialità economica)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|004|7|1",
+   "l": "Gestione esplicita delle resistenze: ascolto, coinvolgimento graduale, individuazione di alleati",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|1|1",
+   "l": "Costruzione di un sistema di raccolta dati sostenibile (chi raccoglie, cosa, quando)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|2|1",
+   "l": "Analisi degli esiti di apprendimento per classe, per disciplina, per fascia di livello",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|3|1",
+   "l": "Lettura dei dati INVALSI: effetto scuola, varianza tra classi, background socio-economico",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|4|1",
+   "l": "Monitoraggio della dispersione esplicita e implicita, delle assenze, dei trasferimenti",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|5|1",
+   "l": "Restituzione dei dati al collegio in forma leggibile e discussa, non solo depositata",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|6|1",
+   "l": "Definizione di indicatori di impatto per ciascuna innovazione avviata",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|7|1",
+   "l": "Revisione delle scelte sulla base delle evidenze raccolte (rimodulare o interrompere)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|8|1",
+   "l": "Apertura all'esterno",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|9|1",
+   "l": "Mappatura degli attori del territorio (enti locali, imprese, terzo settore, università)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|10|1",
+   "l": "Adesione o costituzione di reti di scopo tra scuole",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|11|1",
+   "l": "Formalizzazione delle collaborazioni in accordi con obiettivi e reciprocità chiare",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|12|1",
+   "l": "Progettazione congiunta con partner esterni (PCTO, orientamento, ricerca-azione)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|13|1",
+   "l": "Coinvolgimento strutturato di famiglie e studenti negli organi e nei processi decisionali",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|14|1",
+   "l": "Partecipazione a bandi e progetti nazionali ed europei coerenti con le priorità",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|005|15|1",
+   "l": "Comunicazione esterna dell'identità e dei risultati della scuola",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|1|1",
+   "l": "Verifica della coerenza tra allocazione del budget e priorità del PTOF",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|2|1",
+   "l": "Impiego mirato dell'organico dell'autonomia (potenziamento, recupero, progetti)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|3|1",
+   "l": "Revisione dell'orario scolastico: unità flessibili, compresenze, tempi distesi",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|4|1",
+   "l": "Riprogettazione degli spazi come ambienti di apprendimento (aule flessibili, laboratori, spazi informali)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|5|1",
+   "l": "Pianificazione degli investimenti tecnologici in funzione della didattica, non dell'acquisto in sé",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|6|1",
+   "l": "Tutela di tempi collegiali dedicati alla progettazione, non solo agli adempimenti",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|7|1",
+   "l": "Reperimento di risorse aggiuntive (bandi, PNRR, sponsorizzazioni, fundraising)",
+   "tipo": "A"
+  },
+  {
+   "k": "LEA|007|8|1",
+   "l": "Rendicontazione trasparente dell'uso delle risorse",
+   "tipo": "A"
+  }
+ ]
+}

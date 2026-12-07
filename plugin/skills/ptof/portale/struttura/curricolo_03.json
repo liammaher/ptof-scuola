@@ -1,0 +1,316 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Monte ore previsto per anno di corso per l'insegnamento tras"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Quadro Orario",
+   "k": "checkbox",
+   "l": "25 ore settimanali",
+   "n": "checkBox-01",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario",
+   "k": "checkbox",
+   "l": "40 ore settimanali",
+   "n": "checkBox-02",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario",
+   "k": "checkbox",
+   "l": "50 ore settimanali",
+   "n": "checkBox-03",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "24 ORE SETTIMANALI",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "27 ORE SETTIMANALI",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "DA 28 A 30 ORE SETTIMANALI",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "TEMPO PIENO PER 40 ORE SETTIMANALI",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "k": "text",
+   "l": "Quadro Orario — Dato estratto a dicembre 2018 dall'anagrafe alunni 2026/27",
+   "max": 2,
+   "n": "txtNumeroOre"
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "Tempo Ordinario",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "checkbox",
+   "l": "Tempo Prolungato",
+   "n": "",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "radio",
+   "l": "SI",
+   "n": "radioOrdinario_CODICE",
+   "v": ""
+  },
+  {
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "radio",
+   "l": "NO",
+   "n": "radioOrdinario_CODICE",
+   "v": ""
+  },
+  {
+   "blk": "#tempoProlungato_CODICE",
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "radio",
+   "l": "SI",
+   "n": "radioProlungato_CODICE",
+   "v": ""
+  },
+  {
+   "blk": "#tempoProlungato_CODICE",
+   "g": "Quadro Orario — Dato estratto a novembre 2026 dall'anagrafe alunni 2026/27",
+   "k": "radio",
+   "l": "NO",
+   "n": "radioProlungato_CODICE",
+   "v": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Monte ore previsto per anno di corso per l'insegnamento trasversale di educazione civica",
+   "n": "summernoteEducazioneCivica"
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernoteSottosezione"
+  }
+ ],
+ "crawled": "2026-12-05T19:46:35.200Z",
+ "fp": "ca413caee25dc3b6",
+ "fpScuola": false,
+ "key": "curricolo/03",
+ "menu": "curricolo",
+ "nascosti": [
+  "desEduCiv",
+  "desTesParLib",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "Ordine di Scuola",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "Ordine di Scuola",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "Ordine di Scuola",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)",
+    "(dato della scuola)"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

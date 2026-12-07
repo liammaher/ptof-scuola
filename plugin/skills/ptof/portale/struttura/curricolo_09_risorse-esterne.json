@@ -1,0 +1,249 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Rapporti con soggetti esterni"
+  },
+  {
+   "guard": "button \"Aggiungi rapporto con soggetti esterni\"",
+   "t": "Aggiungi rapporto con soggetti esterni"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-4",
+   "g": "Unità di valutazione multidisciplinare",
+   "js": true,
+   "k": "checkbox",
+   "l": "Analisi del profilo di funzionamento per la definizione del Progetto individuale",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Unità di valutazione multidisciplinare",
+   "js": true,
+   "k": "checkbox",
+   "l": "Procedure condivise di intervento sulla disabilità",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Unità di valutazione multidisciplinare",
+   "js": true,
+   "k": "checkbox",
+   "l": "Procedure condivise di intervento su disagio e simili",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Unità di valutazione multidisciplinare",
+   "js": true,
+   "k": "checkbox",
+   "l": "Unità di valutazione multidisciplinare",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Unità di valutazione multidisciplinare",
+   "js": true,
+   "k": "text",
+   "l": "Unità di valutazione multidisciplinare",
+   "max": 60,
+   "n": "risorseEsterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Associazioni di riferimento",
+   "js": true,
+   "k": "checkbox",
+   "l": "Procedure condivise di intervento per il Progetto individuale",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Associazioni di riferimento",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progetti territoriali integrati",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Associazioni di riferimento",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progetti integrati a livello di singola scuola",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Associazioni di riferimento",
+   "js": true,
+   "k": "checkbox",
+   "l": "Associazioni di riferimento",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Associazioni di riferimento",
+   "js": true,
+   "k": "text",
+   "l": "Associazioni di riferimento",
+   "max": 60,
+   "n": "risorseEsterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "js": true,
+   "k": "checkbox",
+   "l": "Accordi di programma/protocolli di intesa formalizzati sulla disabilità",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "js": true,
+   "k": "checkbox",
+   "l": "Accordi di programma/protocolli di intesa formalizzati su disagio e simili",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "js": true,
+   "k": "checkbox",
+   "l": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "js": true,
+   "k": "text",
+   "l": "Rapporti con GLIR/GIT/Scuole polo per l’inclusione territoriale",
+   "max": 60,
+   "n": "risorseEsterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con privato sociale e volontariato",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progetti a livello di reti di scuole",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con privato sociale e volontariato",
+   "js": true,
+   "k": "checkbox",
+   "l": "Rapporti con privato sociale e volontariato",
+   "n": "risorseEsterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Rapporti con privato sociale e volontariato",
+   "js": true,
+   "k": "text",
+   "l": "Rapporti con privato sociale e volontariato",
+   "max": 60,
+   "n": "risorseEsterne.lista[].descr"
+  }
+ ],
+ "crawled": "2026-12-05T19:47:40.174Z",
+ "fp": "ef82b05ae08b0a38",
+ "fpScuola": true,
+ "key": "curricolo/09/risorse-esterne",
+ "limiti": [
+  "maxlength=\"60"
+ ],
+ "menu": "curricolo",
+ "nascosti": [
+  "risorseEsterne.lista[].codTip",
+  "risorseEsterne.lista[].descr",
+  "risorseEsterne.lista[].groupCod",
+  "risorseEsterne.lista[].groupDesc",
+  "risorseEsterne.lista[].progrCustom",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglio/09/risorseEsterne"
+}

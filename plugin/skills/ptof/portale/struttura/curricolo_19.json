@@ -1,0 +1,509 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "curricolo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:48:34.023Z",
+ "fp": "4f821b0f96fd9e0b",
+ "fpScuola": true,
+ "key": "curricolo/19",
+ "menu": "curricolo",
+ "nascosti": [
+  "prgPercorso",
+  "sel_BEN",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index",
+ "voci": [
+  {
+   "k": "BEN|001|1|1",
+   "l": "Nomina del referente d'istituto per il bullismo e il cyberbullismo (L. 71/2017, come modificata dalla L. 70/2024)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|2|1",
+   "l": "Costituzione del team antibullismo e del team per l'emergenza",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|3|1",
+   "l": "Adozione e pubblicazione della e-Policy d'istituto",
+   "tipo": "B"
+  },
+  {
+   "k": "BEN|001|4|1",
+   "l": "Adozione e pubblicazione del Codice interno ai sensi della legge 70/2024",
+   "tipo": "B"
+  },
+  {
+   "k": "BEN|001|5|1",
+   "l": "Aggiornamento del Regolamento d'Istituto con sanzioni disciplinari a carattere riparativo",
+   "tipo": "B"
+  },
+  {
+   "k": "BEN|001|6|1",
+   "l": "Aggiornamento del Patto educativo di corresponsabilità con clausole su bullismo, cyberbullismo e uso dei device",
+   "tipo": "B"
+  },
+  {
+   "k": "BEN|001|7|1",
+   "l": "Patto di corresponsabilità esteso alla scuola primaria/infanzia (L. 70/2024)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|8|1",
+   "l": "Procedura d'istituto per la segnalazione, anche anonima, e per la gestione dei casi (flow chart, tempistiche, registro)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|9|1",
+   "l": "Modulistica per la segnalazione da parte di studenti, famiglie, personale",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|10|1",
+   "l": "Attivazione di canali di ascolto dedicati (cassetta, casella mail, sportello, form online)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|11|1",
+   "l": "Procedura per la richiesta di oscuramento/rimozione dei contenuti al Garante Privacy",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|12|1",
+   "l": "Raccordo con la procedura di ammonimento del Questore",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|13|1",
+   "l": "Protocolli d'intesa con Polizia Postale, Carabinieri, Enti locali, Servizi sociali, ASL/consultorio, Neuropsichiatria infantile, Tribunale p",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|14|1",
+   "l": "Rilevazione e monitoraggio annuale dei casi (dati per la Rendicontazione sociale)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|15|1",
+   "l": "Somministrazione di questionari sul clima scolastico e sul benessere",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|16|1",
+   "l": "Formazione obbligatoria dei docenti sul tema (art. 4 L. 71/2017)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|17|1",
+   "l": "Formazione dei genitori sulla mediazione parentale e sull'uso dei device",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|18|1",
+   "l": "Regolamento sul divieto di fumo e sul possesso di sostanze; procedure in caso di flagranza",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|19|1",
+   "l": "Sensibilizzazione sull'uso responsabile dell'intelligenza artificiale generativa",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|20|1",
+   "l": "Monitoraggio sistematico di assenze, ritardi, uscite anticipate; early warning system sulla dispersione",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|21|1",
+   "l": "Anagrafe degli studenti e verifica dell'assolvimento dell'obbligo di istruzione",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|001|22|1",
+   "l": "Interventi di contrasto della dispersione scolastica esplicita e implicita (fragilità negli apprendimenti rilevate da INVALSI)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|1|1",
+   "l": "Educazione alle emozioni, alla relazione e alle regole del gruppo (circle time, albi illustrati)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|2|1",
+   "l": "Percorsi di alfabetizzazione emotiva e di gestione del conflitto",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|3|1",
+   "l": "Programmi strutturati di sviluppo delle life skills (OMS) e delle competenze socio-emotive",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|4|1",
+   "l": "Educazione civica: nucleo Cittadinanza digitale con moduli su bullismo e cyberbullismo",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|5|1",
+   "l": "Percorsi di educazione alla legalità e alla giustizia",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|6|1",
+   "l": "Educazione all'affettività, alla relazione e al rispetto nelle relazioni di genere",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|7|1",
+   "l": "Prevenzione della violenza di genere, del sessismo online, del sexting, del revenge porn, del grooming",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|8|1",
+   "l": "Prevenzione dei discorsi d'odio (hate speech), del razzismo, dell'omotransfobia, dell'abilismo",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|9|1",
+   "l": "Educazione all'uso consapevole dei social network, della reputazione digitale e delle impronte digitali",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|10|1",
+   "l": "Media education, riconoscimento di fake news, disinformazione, teorie del complotto",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|11|1",
+   "l": "Percorsi sui rischi degli ambienti online: challenge pericolose, adescamento, deep fake, IA generativa",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|12|1",
+   "l": "Peer education e figure di studenti student advisor / ambasciatori del rispetto",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|002|13|1",
+   "l": "Sportello di ascolto tra pari",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|14|1",
+   "l": "Pratiche di giustizia riparativa e di mediazione dei conflitti",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|15|1",
+   "l": "Metodo del \"gruppo di supporto\" / approccio non punitivo ai casi di bullismo",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|16|1",
+   "l": "Cooperative learning e attività di team building come prevenzione strutturale",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|17|1",
+   "l": "Assemblee di classe e d'istituto dedicate al clima relazionale",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|18|1",
+   "l": "Partecipazione alla Giornata nazionale contro bullismo e cyberbullismo (7 febbraio) e al Safer Internet Day",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|19|1",
+   "l": "Partecipazione alla Giornata internazionale contro la violenza sulle donne (25 novembre)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|20|1",
+   "l": "Concorsi, campagne, prodotti multimediali realizzati dagli studenti",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|002|21|1",
+   "l": "FSL su temi di cittadinanza digitale e legalità",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|1|1",
+   "l": "Educazione alla salute e ai corretti stili di vita (alimentazione, movimento, sonno, igiene)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|003|2|1",
+   "l": "Prevenzione del consumo di tabacco, prodotti da inalazione (svapo/e-cig), alcol",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|3|1",
+   "l": "Prevenzione dell'uso di sostanze stupefacenti e delle nuove sostanze psicoattive",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|4|1",
+   "l": "Prevenzione delle dipendenze comportamentali: gioco d'azzardo patologico (GAP), dipendenza da internet, IAD, gaming disorder, dipendenza da ",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|5|1",
+   "l": "Prevenzione del ritiro sociale (hikikomori) e dell'isolamento",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|6|1",
+   "l": "Interventi di esperti ASL/SerD/consultorio in classe",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|7|1",
+   "l": "Progetti di peer education sulla prevenzione delle dipendenze",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|003|8|1",
+   "l": "Modello \"Unplugged\" o programmi evidence-based analoghi",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|1|1",
+   "l": "Sportello di ascolto psicologico d'istituto (psicologo scolastico)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|2|1",
+   "l": "Sportello di consulenza per genitori e per il personale",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|3|1",
+   "l": "Protocollo per la prevenzione del rischio suicidario e per la gestione delle emergenze psicologiche",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|4|1",
+   "l": "Prevenzione dei disturbi della nutrizione e dell'alimentazione (DNA/DCA)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|5|1",
+   "l": "Prevenzione dell'autolesionismo; procedure di segnalazione ai servizi",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|6|1",
+   "l": "Attenzione al disagio post-pandemico e alla regolazione emotiva",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|7|1",
+   "l": "Screening precoce delle difficoltà di letto-scrittura e di calcolo (L. 170/2010, ultimo anno infanzia e prime classi primaria)",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|8|1",
+   "l": "Protocollo per la rilevazione precoce dei segnali di maltrattamento e abuso; obblighi di segnalazione",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|9|1",
+   "l": "Percorsi di mentoring e orientamento individualizzato",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|10|1",
+   "l": "Attivazione di Agenda Sud / Agenda Nord ove previsto",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|11|1",
+   "l": "Interventi di potenziamento delle competenze di base per studenti in fascia di rischio",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|004|12|1",
+   "l": "Progetti di scuola aperta pomeridiana ed estiva (Piano Estate)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|004|13|1",
+   "l": "Patti educativi di comunità e reti con terzo settore, oratori, associazioni sportive",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|004|14|1",
+   "l": "Supporto a studenti in condizione di fragilità socio-economica (comodato d'uso libri e device, contributi mensa/trasporti, borse di studio)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "BEN|004|15|1",
+   "l": "Interventi per studenti caregiver o con carichi familiari",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|16|1",
+   "l": "Percorsi di ri-orientamento e passerelle per studenti a rischio abbandono",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|17|1",
+   "l": "Raccordo con i CPIA e i percorsi di IeFP",
+   "tipo": "A"
+  },
+  {
+   "k": "BEN|004|18|1",
+   "l": "Attenzione al benessere del personale (stress lavoro-correlato, formazione sul burnout)",
+   "tipo": "A"
+  }
+ ]
+}

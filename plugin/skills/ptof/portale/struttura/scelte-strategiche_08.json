@@ -1,0 +1,113 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "path scelte-strategiche/eliminaSottosezione/08",
+   "mod": 1,
+   "path": "scelte-strategiche/eliminaSottosezione/<n>",
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Mission e Vision",
+   "n": "summernoteSottosezione"
+  }
+ ],
+ "crawled": "2026-12-05T19:44:30.117Z",
+ "fp": "9e317cc4f68e05e9",
+ "fpScuola": true,
+ "key": "scelte-strategiche/08",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "desTesParLib",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

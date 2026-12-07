@@ -1,0 +1,251 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Istituto proponente",
+   "id": "codiceIstitutoProponente",
+   "js": true,
+   "k": "select",
+   "l": "Denominazione istituto",
+   "n": "codiceIstitutoProponente",
+   "opt": [
+    "Specificare l'istituto",
+    "(nome della scuola)"
+   ],
+   "req": true
+  },
+  {
+   "g": "* Istituto proponente",
+   "js": true,
+   "k": "radio",
+   "l": "Istituto tecnico",
+   "n": "codiceTipoIstitutoProponente",
+   "v": "IT"
+  },
+  {
+   "g": "* Istituto proponente",
+   "js": true,
+   "k": "radio",
+   "l": "Istituto professionale",
+   "n": "codiceTipoIstitutoProponente",
+   "v": "IP"
+  },
+  {
+   "g": "* Istituto proponente",
+   "id": "indirizzoSceltoProponente",
+   "js": true,
+   "k": "select",
+   "l": "Percorso sperimentale quadriennale di Istituto professionale: indirizzo",
+   "n": "indirizzoScelto",
+   "opt": [
+    "Specificare il percorso",
+    "ALTRO",
+    "IP22 - ENOGASTRONOMIA E OSPITALITA' ALBERGHIERA QUADRIENNALE",
+    "IP23 - MANUTENZIONE E ASSISTENZA TECNICA QUADRIENNALE",
+    "IP24 - SERVIZI PER LA SANITA' E L'ASSISTENZA SOCIALE QUADRIENNALE",
+    "IP26 - AGRICOLTURA, SVILUPPO RURALE, VALORIZZAZIONE DEI PRODOTTI DEL TERRITORIO ",
+    "IP28 - INDUSTRIA E ARTIGIANATO PER IL MADE IN ITALY QUADRIENNALE",
+    "IP30 - PESCA COMMERCIALE E PRODUZIONI ITTICHE QUADRIENNALE",
+    "IP31 - SERVIZI COMMERCIALI QUADRIENNALE",
+    "IP32 - SERVIZI CULTURALI E DELLO SPETTACOLO QUADRIENNALE",
+    "IP33 - GESTIONE DELLE ACQUE E RISANAMENTO AMBIENTALE QUADRIENNALE",
+    "IP34 - ARTI AUSILIARIE DELLE PROFESSIONI SANITARIE: ODONTOTECNICO QUADRIENNALE",
+    "IP35 - ARTI AUSILIARIE DELLE PROFESSIONI SANITARIE: OTTICO QUADRIENNALE",
+    "IT25 - AMMINISTRAZIONE FINANZA E MARKETING QUADRIENNALE",
+    "IT26 - TURISMO QUADRIENNALE",
+    "IT27 - MECCANICA MECCATRONICA ED ENERGIA ART. ENERGIA QUADRIENNALE",
+    "IT29 - GRAFICA E COMUNICAZIONE QUADRIENNALE",
+    "IT31 - COSTRUZIONI AMBIENTE E TERRITORIO QUADRIENNALE",
+    "IT32 - INFORMATICA E TELECOMUNICAZIONI ART. INFORMATICA QUADRIENNALE",
+    "IT33 - TRASPORTI E LOGISTICA ART. CONDUZIONE DEL MEZZO OP. CONDUZIONE DEL MEZZO ",
+    "IT40 - ELETTRONICA ED ELETTROTECNICA ART. ELETTROTECNICA QUADRIENNALE",
+    "IT45 - AGRARIA, AGROALIMENTARE E AGROINDUSTRIA ART. GESTIONE AMBIENTE E TERRITOR",
+    "IT46 - AGRARIA, AGROALIMENTARE E AGROINDUSTRIA ART. PRODUZIONI E TRASFORMAZIONI ",
+    "IT47 - AGRARIA, AGROALIMENTARE E AGROINDUSTRIA ART. VITICOLTURA ED ENOLOGIA QUAD",
+    "IT48 - AMMINISTRAZIONE, FINANZA E MARKETING ART. SISTEMI INFORMATIVI AZIENDALI Q",
+    "IT49 - AMMINISTRAZIONE FINANZA E MARKETING ART. RELAZIONI INTERNAZIONALI PER IL ",
+    "IT51 - CHIMICA, MATERIALI E BIOTECNOLOGIE - ART. BIOTECNOLOGIE SANITARIE QUADRIE",
+    "IT53 - ELETTRONICA E ELETTROTECNICA ART. AUTOMAZIONE QUADRIENNALE",
+    "IT54 - ELETTRONICA E ELETTROTECNICA ART. ELETTRONICA QUADRIENNALE",
+    "IT55 - MECCANICA, MECCATRONICA ED ENERGIA ART. MECCANICA E MECCATRONICA QUADRIEN",
+    "IT56 - SISTEMA MODA ART. TESSILE ABBIGLIAMENTO E MODA QUADRIENNALE",
+    "IT60 - TRASPORTI E LOGISTICA ART.LOGISTICA QUADRIENNALE",
+    "IT61 - COSTRUZIONI AMBIENTE E TERRITORIO ART. GEOTECNICO QUADRIENNALE",
+    "IT64 - INFORMATICA E TELECOMUNICAZIONI ART. TELECOMUNICAZIONI QUADRIENNALE",
+    "IT65 - TRASPORTI E LOGISTICA - ART. COSTRUZIONE DEL MEZZO - OP. COSTRUZIONI AERO",
+    "IT66 - CHIMICA MATERIALI E BIOTECNOLOGIE ART. BIOTECNOLOGIE AMBIENTALI QUADRIENN",
+    "IT67 - CHIMICA MATERIALI E BIOTECNOLOGIE ART. CHIMICA E MATERIALI QUADRIENNALE",
+    "IT68 - MECCANICA E MECCATRONICA ED ENERGIA - ART. MECCANICA E MECCATRONICA - TEC",
+    "IT69 - MECCANICA E MECCATRONICA ED ENERGIA - ART. MECCANICA E MECCATRONICA - TEC",
+    "IT70 - MECCANICA E MECCATRONICA ED ENERGIA - ART. MECCANICA E MECCATRONICA - TEC",
+    "IT71 - TRASPORTI E LOGISTICA - ART. COSTRUZIONE DEL MEZZO - OP. COSTRUZIONI NAVA",
+    "IT72 - GRAFICA E COMUNICAZIONE - OPZIONE TECNOLOGIE CARTARIE QUADRIENNALE",
+    "IT73 - CHIMICA MATERIALI E BIOTECNOLOGIE ART. CHIMICA E MATERIALI - OPZIONE TECN",
+    "IT74 - SISTEMA MODA - ART. CALZATURE E MODA QUADRIENNALE",
+    "IT75 - COSTRUZIONI AMBIENTE E TERRITORIO - OPZIONE TECNOLOGIE DEL LEGNO NELLE CO"
+   ],
+   "req": true
+  },
+  {
+   "blk": "#divProponenteIndirizzoAltro",
+   "g": "* Istituto proponente",
+   "js": true,
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 256,
+   "n": "indirizzoAltro",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-06T12:40:11.480Z",
+ "fp": "7821add62f73d0a1",
+ "fpScuola": false,
+ "key": "curricolo/18/percorso",
+ "menu": "curricolo",
+ "menuVoci": [
+  {
+   "p": "curricolo/02",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "p": "curricolo/04",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "p": "curricolo/03",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "p": "curricolo/08",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "p": "curricolo/06",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "p": "curricolo/07",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "p": "curricolo/09",
+   "t": "Inclusione"
+  },
+  {
+   "p": "curricolo/17",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "p": "curricolo/15",
+   "t": "STEM/STEAM"
+  },
+  {
+   "p": "curricolo/16",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "p": "curricolo/18",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-professionale"
+  },
+  {
+   "p": "curricolo/19",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "p": "curricolo/20",
+   "t": "Progetti in raccordo con il territorio"
+  }
+ ],
+ "nascosti": [
+  "prgPercorso",
+  "progressivo",
+  "progressivoPercorso",
+  "progressivoTemplate",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Percorsi connessi con la filiera formativa tecnologico-professionale",
+ "url": "/PTOF/curricolo/dettaglio/percorsiFiliera/0"
+}

@@ -1,0 +1,313 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo",
+   "id": "titolo",
+   "js": true,
+   "k": "text",
+   "l": "Titolo",
+   "max": 256,
+   "n": "titolo",
+   "req": true
+  },
+  {
+   "g": "* Descrizione dell'attività di formazione",
+   "id": "attivitaFormazione",
+   "js": true,
+   "k": "textarea",
+   "l": "Descrizione dell'attività di formazione",
+   "n": "attivitaFormazione",
+   "req": true
+  },
+  {
+   "g": "Tematica dell'attività di formazione",
+   "id": "tematica",
+   "js": true,
+   "k": "select",
+   "l": "Tematica dell'attività di formazione",
+   "n": "tematica",
+   "opt": [
+    "-- Seleziona un'opzione --",
+    "Autonomia didattica e organizzativa",
+    "Coesione sociale e prevenzione del disagio giovanile",
+    "Competenze digitali e nuovi ambienti per l'apprendimento",
+    "Competenze linguistiche",
+    "Curricolo, Indicazioni Nazionali, discipline e campi di esperienza (solo I ciclo",
+    "Didattica orientativa e orientamento",
+    "Didattica per competenze",
+    "Discipline artistiche",
+    "Discipline scientifiche",
+    "Discipline umanistiche",
+    "Formazione congiunta sul sistema zerosei per docenti di scuola dell'infanzia ed ",
+    "Inclusione e disabilità",
+    "Insegnamento dell’educazione civica",
+    "Integrazione, competenze di cittadinanza e Cittadinanza globale",
+    "Interventi strategici per la realizzazione del sistema Integrato zerosei",
+    "Metodologia CLIL",
+    "Metodologie didattiche innovative",
+    "Nuovi approcci metodologici nell’ambito delle Discipline STEM",
+    "Promozione delle pratiche sportive",
+    "Valorizzazione del multilinguismo",
+    "Valutazione degli apprendimenti",
+    "Valutazione e miglioramento",
+    "Altra tematica legata al Piano Scuola 4.0 del PNRR",
+    "Altra tematica: specificare"
+   ]
+  },
+  {
+   "blk": "#tematicaAltro",
+   "g": "Tematica dell'attività di formazione",
+   "js": true,
+   "k": "text",
+   "l": "Tematica dell'attività di formazione",
+   "max": 255,
+   "n": "tematicaAltro"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Docenti neo-assunti",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Gruppi di miglioramento",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Docenti impegnati nella realizzazione delle innovazioni",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Tutti i docenti",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Docenti di specifiche discipline",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Destinatari",
+   "n": "destinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "text",
+   "l": "Destinatari",
+   "max": 256,
+   "n": "destinatari[].descr"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Laboratori",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Ricerca-azione",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Peer review",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Social networking",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Workshop",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Mappatura delle competenze",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "Comunità di pratiche",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "checkbox",
+   "l": "",
+   "n": "modalitaLavoro[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Modalità di lavoro",
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 256,
+   "n": "modalitaLavoro[].descr"
+  },
+  {
+   "g": "Eventuali Agenzie formative/Università/Altro coinvolte",
+   "id": "altroCoinvolto",
+   "k": "textarea",
+   "l": "Eventuali Agenzie formative/Università/Altro coinvolte",
+   "n": "altroCoinvolto"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla singola scuola",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla rete di ambito",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Attività proposta dalla rete di scopo",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "checkbox",
+   "l": "Formazione di scuola/di rete",
+   "n": "scuolaRete[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Formazione di scuola/di rete",
+   "k": "text",
+   "l": "Formazione di scuola/di rete",
+   "max": 256,
+   "n": "scuolaRete[].descr"
+  }
+ ],
+ "crawled": "2026-12-06T14:16:00.509Z",
+ "fp": "c3efbb44ef4c6a98",
+ "fpScuola": true,
+ "key": "modello-organizzativo/05/attivita#nuovo",
+ "menu": "modello-organizzativo",
+ "menuVoci": [
+  {
+   "p": "modello-organizzativo/07",
+   "t": "Aspetti generali"
+  },
+  {
+   "p": "modello-organizzativo/02",
+   "t": "Modello organizzativo"
+  },
+  {
+   "p": "modello-organizzativo/03",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "p": "modello-organizzativo/04",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "p": "modello-organizzativo/05",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "p": "modello-organizzativo/06",
+   "t": "Piano di formazione del personale ATA"
+  }
+ ],
+ "nascosti": [
+  "destinatari[].codTip",
+  "destinatari[].descr",
+  "destinatari[].groupCod",
+  "destinatari[].groupDesc",
+  "destinatari[].progrCustom",
+  "modalitaLavoro[].codTip",
+  "modalitaLavoro[].descr",
+  "modalitaLavoro[].groupCod",
+  "modalitaLavoro[].groupDesc",
+  "modalitaLavoro[].progrCustom",
+  "prgAttFor",
+  "scuolaRete[].codTip",
+  "scuolaRete[].descr",
+  "scuolaRete[].groupCod",
+  "scuolaRete[].groupDesc",
+  "scuolaRete[].progrCustom",
+  "statoRecord",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Piano di formazione del personale docente",
+ "url": "/PTOF/modello-organizzativo/dettaglio/formazione-personale"
+}

@@ -1,0 +1,97 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Lista obiettivi"
+  },
+  {
+   "t": "inserisci obiettivo formativo"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-1",
+   "g": "Lista obiettivi",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "lista[].checked",
+   "v": "true"
+  }
+ ],
+ "crawled": "2026-12-05T20:55:00.991Z",
+ "fp": "7a0d80dc5d0e0eca",
+ "fpScuola": true,
+ "key": "scelte-strategiche/03",
+ "limiti": [
+  "maxlength=\"1000"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "desTesParLib",
+  "lista[].description",
+  "lista[].prg",
+  "lista[].value",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)",
+ "url": "/PTOF/index"
+}

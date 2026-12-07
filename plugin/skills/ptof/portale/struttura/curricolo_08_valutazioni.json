@@ -1,0 +1,166 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi sezione\"",
+   "t": "Aggiungi sezione"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista0.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri di osservazione/valutazione del team docente (per la scuola dell'infanzia)",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista1.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri di valutazione dell'insegnamento trasversale di educazione civica",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista2.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri di valutazione delle capacità relazionali (per la scuola dell'infanzia)",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista3.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri di valutazione comuni (per la primaria e la secondaria di I grado)",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista4.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri di valutazione del comportamento (per la primaria e la secondaria di I grado)",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista5.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri per l’ammissione/non ammissione alla classe successiva (per la primaria e la secondaria di I grado)",
+   "n": "downList.lista[].desTesParLib"
+  },
+  {
+   "g": "Valutazione degli apprendimenti",
+   "id": "downList.lista6.desTesParLib",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri per l’ammissione/non ammissione all’esame di Stato (per la secondaria di I grado)",
+   "n": "downList.lista[].desTesParLib"
+  }
+ ],
+ "crawled": "2026-12-05T19:46:40.459Z",
+ "fp": "87d3169cb3eafaf2",
+ "fpScuola": true,
+ "key": "curricolo/08/valutazioni",
+ "limiti": [
+  "maxlength=\"60"
+ ],
+ "menu": "curricolo",
+ "nascosti": [
+  "downList.lista[].codKeyPag",
+  "downList.lista[].codSez",
+  "downList.lista[].codSezPag",
+  "downList.lista[].codSotSez",
+  "downList.lista[].custom",
+  "downList.lista[].desTitSez",
+  "downList.lista[].keyCode",
+  "downList.lista[].perAnnScoPle",
+  "downList.lista[].prgSezPag",
+  "downList.lista[].statoRecord",
+  "downList.lista[].tableCode",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglio/valutazioni/IP"
+}

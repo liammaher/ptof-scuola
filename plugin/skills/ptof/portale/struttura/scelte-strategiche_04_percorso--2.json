@@ -1,0 +1,343 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "* Aggiornamento del percorso"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Risultati di sviluppo e apprendimento nella scuola dell’infa"
+  },
+  {
+   "t": "Risultati scolastici"
+  },
+  {
+   "t": "Risultati nelle prove standardizzate nazionali"
+  },
+  {
+   "t": "Risultati a distanza"
+  },
+  {
+   "t": "Esiti in termini di benessere a scuola"
+  },
+  {
+   "d": "areaindex obiettiviravindex flaghasscuola perrifrav codsezrav codarearav numobiettivo islavorabile",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "islavorabile areaindex obiettiviravindex flaghasscuola perrifrav codsezrav codarearav numobiettivo idobj-elimina",
+   "guard": "delete button (eliminaObiettivo)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "islavorabile areaindex obiettiviravindex flaghasscuola perrifrav codsezrav codarearav numobiettivo",
+   "guard": "button \"Aggiungi nuovo obiettivo di processo\"",
+   "t": "Aggiungi nuovo obiettivo di processo"
+  },
+  {
+   "t": "Continuita' e orientamento #"
+  },
+  {
+   "guard": "button \"Importa obiettivi dal rav\"",
+   "t": "Importa obiettivi dal rav"
+  },
+  {
+   "d": "dettaglio prgattivita",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "idatt-elimina",
+   "guard": "delete button (openDialogDeleteAttivita)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "dettaglio prgattivita",
+   "guard": "button \"Aggiungi Attività\"",
+   "t": "Aggiungi Attività"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "button \"Prosegui\"",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Aggiornamento del percorso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagAggiornamento",
+   "v": "S"
+  },
+  {
+   "g": "* Aggiornamento del percorso",
+   "k": "radio",
+   "l": "No",
+   "n": "flagAggiornamento",
+   "v": "N"
+  },
+  {
+   "g": "* Titolo del Percorso di miglioramento",
+   "js": true,
+   "k": "text",
+   "l": "Titolo del Percorso di miglioramento",
+   "max": 256,
+   "n": "titoloPercorso",
+   "req": true
+  },
+  {
+   "blk": ".row",
+   "g": "* Titolo del Percorso di miglioramento",
+   "id": "codLivTagI",
+   "js": true,
+   "k": "select",
+   "l": "Titolo del Percorso di miglioramento",
+   "n": "codLivTagI",
+   "opt": [
+    "Selezionare il livello Tag 1",
+    "TAG01",
+    "TAG02"
+   ],
+   "req": true
+  },
+  {
+   "blk": ".row",
+   "g": "* Titolo del Percorso di miglioramento",
+   "id": "codLivTagII",
+   "js": true,
+   "k": "select",
+   "l": "Titolo del Percorso di miglioramento",
+   "n": "codLivTagII",
+   "opt": [
+    "Selezionare il livello Tag 2"
+   ],
+   "req": true
+  },
+  {
+   "blk": ".row",
+   "g": "* Titolo del Percorso di miglioramento",
+   "id": "codLivTagIII",
+   "js": true,
+   "k": "select",
+   "l": "Titolo del Percorso di miglioramento",
+   "n": "codLivTagIII",
+   "opt": [
+    "Selezionare il livello Tag 3"
+   ],
+   "req": true
+  },
+  {
+   "blk": "#collapse-0",
+   "g": "Prioritàa.s. 2026/27",
+   "k": "textarea",
+   "l": "",
+   "n": ""
+  },
+  {
+   "blk": "#collapse-0",
+   "g": "Traguardoa.s. 2026/27",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "listaAreePriorita[].prioritaRows[].flagHasPercorso",
+   "v": "true"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "listaAree[].obiettiviRav[].flgChecked"
+  },
+  {
+   "k": "richtext",
+   "l": "Modalità di monitoraggio",
+   "n": "editor-monitoraggio",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Esiti",
+   "n": "editor-esiti",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Riprogettazione",
+   "n": "editor-riprogettazione",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Breve descrizione del percorso",
+   "n": "summernote",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T20:54:52.469Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "f5b43d5ecf55fe2c",
+ "fpScuola": true,
+ "key": "scelte-strategiche/04/percorso#2",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "aggiornamentoProposto",
+  "codAreRav",
+  "codSezRav",
+  "codiceObiettivo",
+  "desEsitiAggiornamento",
+  "desMonitoraggioAggiornamento",
+  "desPercorso",
+  "desRiprogettazioneAggiornamento",
+  "listaAreePriorita[].codAreRav",
+  "listaAreePriorita[].codSezRav",
+  "listaAreePriorita[].perRifRav",
+  "listaAreePriorita[].prioritaRows[].codAreEsiRav",
+  "listaAreePriorita[].prioritaRows[].codSezEsiRav",
+  "listaAreePriorita[].prioritaRows[].codSezPriRav",
+  "listaAreePriorita[].prioritaRows[].numPriorita",
+  "listaAree[].codAreaRav",
+  "listaAree[].codSezRav",
+  "listaAree[].obiettiviRav[].desObiUtente",
+  "listaAree[].obiettiviRav[].desObiettivoOrig",
+  "listaAree[].obiettiviRav[].flagIsEliminato",
+  "listaAree[].obiettiviRav[].flagIsOrig",
+  "listaAree[].obiettiviRav[].flgChecked",
+  "listaAree[].obiettiviRav[].numObiettivo",
+  "listaAree[].perRifRav",
+  "numObiettivo",
+  "perRifRav",
+  "prgAttivita",
+  "prgPercorso",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Attività previste per il percorso",
+    "Attività totali: #"
+   ]
+  },
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Piano di miglioramento",
+ "url": "/PTOF/scelte-strategiche/dettaglio/percorsopdm/04/2"
+}

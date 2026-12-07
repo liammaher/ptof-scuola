@@ -1,0 +1,275 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Introduzione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Iniziative di ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni della Scuola per l'inclusione scolastica"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni per lo sviluppo dei processi di internazionalizzazion"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni per lo sviluppo delle competenze STEM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Moduli di orientamento formativo"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo attività",
+   "js": true,
+   "k": "text",
+   "l": "Titolo attività",
+   "max": 256,
+   "n": "titoloAttivita",
+   "req": true
+  },
+  {
+   "g": "FORMAZIONE DEL PERSONALE",
+   "js": true,
+   "k": "radio",
+   "l": "#25 - Alta formazione digitale",
+   "n": "radioAzione",
+   "v": "03-01-01"
+  },
+  {
+   "g": "FORMAZIONE DEL PERSONALE",
+   "js": true,
+   "k": "radio",
+   "l": "#26 - Rafforzare la formazione iniziale sull’innovazione didattica",
+   "n": "radioAzione",
+   "v": "03-01-02"
+  },
+  {
+   "g": "FORMAZIONE DEL PERSONALE",
+   "js": true,
+   "k": "radio",
+   "l": "#27 - Assistenza tecnica per le scuole del primo ciclo",
+   "n": "radioAzione",
+   "v": "03-01-03"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#28 - Un animatore digitale in ogni scuola",
+   "n": "radioAzione",
+   "v": "03-02-01"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#29 - Accordi territoriali",
+   "n": "radioAzione",
+   "v": "03-02-02"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#30 - Stakeholders’ Club per la scuola digitale",
+   "n": "radioAzione",
+   "v": "03-02-03"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#31 - Un galleria per la raccolta di pratiche",
+   "n": "radioAzione",
+   "v": "03-02-04"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#32 - Dare alle reti innovative un ascolto permanente",
+   "n": "radioAzione",
+   "v": "03-02-05"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#33 - Osservatorio per la Scuola Digitale",
+   "n": "radioAzione",
+   "v": "03-02-06"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#34 - Un comitato Scientifico che allinei il Piano alle pratiche internazionali",
+   "n": "radioAzione",
+   "v": "03-02-07"
+  },
+  {
+   "g": "ACCOMPAGNAMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#35 - Il monitoraggio dell’ intero Piano (Sinergie - Legame con il Piano Triennale per l’Offerta Formativa)",
+   "n": "radioAzione",
+   "v": "03-02-08"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_01",
+   "js": true,
+   "k": "radio",
+   "l": "Docenti",
+   "n": "radioTipoDestinatario",
+   "v": "01"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_02",
+   "js": true,
+   "k": "radio",
+   "l": "ATA",
+   "n": "radioTipoDestinatario",
+   "v": "02"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_03",
+   "js": true,
+   "k": "radio",
+   "l": "Studenti",
+   "n": "radioTipoDestinatario",
+   "v": "03"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_04",
+   "js": true,
+   "k": "radio",
+   "l": "Famiglie",
+   "n": "radioTipoDestinatario",
+   "v": "04"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_99",
+   "js": true,
+   "k": "radio",
+   "l": "Altro (specificare)",
+   "n": "radioTipoDestinatario",
+   "v": "99"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "desDestinatarioAltro",
+   "js": true,
+   "k": "text",
+   "l": "Destinatari",
+   "max": 256,
+   "n": "desDestinatarioAltro",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione sintetica attività",
+   "n": "summernoteDesSintetica",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Risultati attesi",
+   "n": "summernotePnsd",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T19:47:28.127Z",
+ "fp": "cfbe4babdf168e13",
+ "fpScuola": true,
+ "key": "curricolo/07/attivita#2",
+ "menu": "curricolo",
+ "nascosti": [
+  "desAttivita",
+  "desSinteticaAttivita",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglioprecedente/pnsd/03/1/6/202223"
+}

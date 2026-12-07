@@ -1,0 +1,1516 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Sviluppo professionale"
+  },
+  {
+   "guard": "button \"azzera\"",
+   "t": "azzera"
+  },
+  {
+   "t": "Middle management"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|1|1",
+   "righe": [
+    "1 · Lo sviluppo professionale è un obiettivo esplicito del PTOF, non un adempimento · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|1|1",
+   "righe": [
+    "1 · Lo sviluppo professionale è un obiettivo esplicito del PTOF, non un adempimento · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|2|1",
+   "righe": [
+    "2 · Esiste una figura o commissione con responsabilità formalizzata sulla formazione · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|2|1",
+   "righe": [
+    "2 · Esiste una figura o commissione con responsabilità formalizzata sulla formazione · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|3|1",
+   "righe": [
+    "3 · Il Collegio delibera un piano organico, non solo singole iniziative · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|3|1",
+   "righe": [
+    "3 · Il Collegio delibera un piano organico, non solo singole iniziative · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|4|1",
+   "righe": [
+    "4 · Il dirigente presidia la formazione come leva di miglioramento, non solo di conformità · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|4|1",
+   "righe": [
+    "4 · Il dirigente presidia la formazione come leva di miglioramento, non solo di conformità · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|5|1",
+   "righe": [
+    "5 · La scuola aderisce in modo attivo alla rete di ambito e ne influenza le scelte · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|5|1",
+   "righe": [
+    "5 · La scuola aderisce in modo attivo alla rete di ambito e ne influenza le scelte · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|6|1",
+   "righe": [
+    "6 · Il personale ATA è incluso nella pianificazione, non trattato a parte · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|6|1",
+   "righe": [
+    "6 · Il personale ATA è incluso nella pianificazione, non trattato a parte · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|7|1",
+   "righe": [
+    "7 · Le decisioni sulla formazione sono tracciate e comunicate a tutto il personale · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|7|1",
+   "righe": [
+    "7 · Le decisioni sulla formazione sono tracciate e comunicate a tutto il personale · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|001|8|1",
+   "righe": [
+    "8 · Esiste un raccordo tra formazione, contrattazione d'istituto e uso del fondo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Governance e responsabilità",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|001|8|1",
+   "righe": [
+    "8 · Esiste un raccordo tra formazione, contrattazione d'istituto e uso del fondo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|1|1",
+   "righe": [
+    "1 · I bisogni sono rilevati con uno strumento strutturato (questionario, colloqui, focus group) · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|1|1",
+   "righe": [
+    "1 · I bisogni sono rilevati con uno strumento strutturato (questionario, colloqui, focus group) · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|2|1",
+   "righe": [
+    "2 · Le priorità nascono dai dati: RAV, PdM, esiti degli studenti, prove standardizzate · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|2|1",
+   "righe": [
+    "2 · Le priorità nascono dai dati: RAV, PdM, esiti degli studenti, prove standardizzate · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|3|1",
+   "righe": [
+    "3 · Si distinguono bisogni individuali, di team e di istituto · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|3|1",
+   "righe": [
+    "3 · Si distinguono bisogni individuali, di team e di istituto · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|4|1",
+   "righe": [
+    "4 · Si tiene conto delle osservazioni in classe e non solo delle preferenze dichiarate · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|4|1",
+   "righe": [
+    "4 · Si tiene conto delle osservazioni in classe e non solo delle preferenze dichiarate · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|5|1",
+   "righe": [
+    "5 · I bisogni emergenti (IA, inclusione, clima, orientamento) sono intercettati in corso d'anno · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|5|1",
+   "righe": [
+    "5 · I bisogni emergenti (IA, inclusione, clima, orientamento) sono intercettati in corso d'anno · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|6|1",
+   "righe": [
+    "6 · Si analizza il divario tra competenze presenti e competenze necessarie nei prossimi 3 anni · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|6|1",
+   "righe": [
+    "6 · Si analizza il divario tra competenze presenti e competenze necessarie nei prossimi 3 anni · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|002|7|1",
+   "righe": [
+    "7 · Sono considerati i bisogni specifici del personale ATA e delle figure di sistema · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Analisi dei bisogni",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|002|7|1",
+   "righe": [
+    "7 · Sono considerati i bisogni specifici del personale ATA e delle figure di sistema · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|1|1",
+   "righe": [
+    "1 · Esiste un piano pluriennale con obiettivi, destinatari e risultati attesi espliciti · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|1|1",
+   "righe": [
+    "1 · Esiste un piano pluriennale con obiettivi, destinatari e risultati attesi espliciti · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|2|1",
+   "righe": [
+    "2 · Le risorse economiche sono allocate in bilancio in modo trasparente e verificabile · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|2|1",
+   "righe": [
+    "2 · Le risorse economiche sono allocate in bilancio in modo trasparente e verificabile · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|3|1",
+   "righe": [
+    "3 · Il calendario è pubblicato per tempo ed è compatibile con l'orario di servizio · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|3|1",
+   "righe": [
+    "3 · Il calendario è pubblicato per tempo ed è compatibile con l'orario di servizio · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|4|1",
+   "righe": [
+    "4 · Sono previste modalità diverse: corsi, ricerca-azione, formazione tra pari, autoformazione · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|4|1",
+   "righe": [
+    "4 · Sono previste modalità diverse: corsi, ricerca-azione, formazione tra pari, autoformazione · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|5|1",
+   "righe": [
+    "5 · L'accesso è equo: nessun gruppo di personale resta sistematicamente escluso · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|5|1",
+   "righe": [
+    "5 · L'accesso è equo: nessun gruppo di personale resta sistematicamente escluso · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|6|1",
+   "righe": [
+    "6 · È definito un monte ore atteso e riconosciuto per ciascun profilo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|6|1",
+   "righe": [
+    "6 · È definito un monte ore atteso e riconosciuto per ciascun profilo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|7|1",
+   "righe": [
+    "7 · L'uso della Carta del docente è orientato da criteri condivisi, non solo individuale · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|7|1",
+   "righe": [
+    "7 · L'uso della Carta del docente è orientato da criteri condivisi, non solo individuale · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|003|8|1",
+   "righe": [
+    "8 · I fondi PNRR ed europei sono integrati nel piano, non gestiti come progetti isolati · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Piano, risorse e accesso",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|003|8|1",
+   "righe": [
+    "8 · I fondi PNRR ed europei sono integrati nel piano, non gestiti come progetti isolati · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|1|1",
+   "righe": [
+    "1 · I neoassunti hanno un tutor formato e un percorso di induction strutturato · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|1|1",
+   "righe": [
+    "1 · I neoassunti hanno un tutor formato e un percorso di induction strutturato · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|2|1",
+   "righe": [
+    "2 · Esiste un sistema di mentoring o peer observation tra colleghi · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|2|1",
+   "righe": [
+    "2 · Esiste un sistema di mentoring o peer observation tra colleghi · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|3|1",
+   "righe": [
+    "3 · Supplenti e personale a tempo determinato ricevono un'accoglienza formativa · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|3|1",
+   "righe": [
+    "3 · Supplenti e personale a tempo determinato ricevono un'accoglienza formativa · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|4|1",
+   "righe": [
+    "4 · Chi assume nuovi incarichi (referenti, funzioni strumentali) viene preparato al ruolo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|4|1",
+   "righe": [
+    "4 · Chi assume nuovi incarichi (referenti, funzioni strumentali) viene preparato al ruolo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|5|1",
+   "righe": [
+    "5 · Sono valorizzate le competenze interne: chi si forma poi forma i colleghi · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|5|1",
+   "righe": [
+    "5 · Sono valorizzate le competenze interne: chi si forma poi forma i colleghi · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|6|1",
+   "righe": [
+    "6 · Il personale in difficoltà riceve supporto mirato, non solo valutazione · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|6|1",
+   "righe": [
+    "6 · Il personale in difficoltà riceve supporto mirato, non solo valutazione · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|7|1",
+   "righe": [
+    "7 · Esistono percorsi di crescita per chi vuole assumere ruoli di middle management · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|7|1",
+   "righe": [
+    "7 · Esistono percorsi di crescita per chi vuole assumere ruoli di middle management · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|004|8|1",
+   "righe": [
+    "8 · L'accompagnamento continua oltre il primo anno, non si esaurisce con la prova · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Accompagnamento delle persone",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|004|8|1",
+   "righe": [
+    "8 · L'accompagnamento continua oltre il primo anno, non si esaurisce con la prova · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|1|1",
+   "righe": [
+    "1 · Il tempo per formazione e confronto è protetto nell'orario, non solo aggiuntivo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|1|1",
+   "righe": [
+    "1 · Il tempo per formazione e confronto è protetto nell'orario, non solo aggiuntivo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|2|1",
+   "righe": [
+    "2 · Esistono spazi stabili di lavoro collaborativo (dipartimenti, team, gruppi di ricerca) · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|2|1",
+   "righe": [
+    "2 · Esistono spazi stabili di lavoro collaborativo (dipartimenti, team, gruppi di ricerca) · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|3|1",
+   "righe": [
+    "3 · La leadership sostiene la sperimentazione e tollera l'errore · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|3|1",
+   "righe": [
+    "3 · La leadership sostiene la sperimentazione e tollera l'errore · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|4|1",
+   "righe": [
+    "4 · Tecnologie, materiali e ambienti necessari sono realmente disponibili · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|4|1",
+   "righe": [
+    "4 · Tecnologie, materiali e ambienti necessari sono realmente disponibili · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|5|1",
+   "righe": [
+    "5 · L'orario e la composizione dei team favoriscono la continuità dei gruppi di lavoro · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|5|1",
+   "righe": [
+    "5 · L'orario e la composizione dei team favoriscono la continuità dei gruppi di lavoro · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|6|1",
+   "righe": [
+    "6 · Il carico burocratico non erode sistematicamente il tempo dedicato allo sviluppo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|6|1",
+   "righe": [
+    "6 · Il carico burocratico non erode sistematicamente il tempo dedicato allo sviluppo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|005|7|1",
+   "righe": [
+    "7 · Il benessere del personale è considerato una precondizione della formazione · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Condizioni organizzative",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|005|7|1",
+   "righe": [
+    "7 · Il benessere del personale è considerato una precondizione della formazione · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|006|1|1",
+   "righe": [
+    "1 · La scuola collabora con università, enti di ricerca o centri di formazione qualificati · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|006|1|1",
+   "righe": [
+    "1 · La scuola collabora con università, enti di ricerca o centri di formazione qualificati · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|006|2|1",
+   "righe": [
+    "2 · Sono attive reti di scopo con altre scuole per formazione condivisa · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|006|2|1",
+   "righe": [
+    "2 · Sono attive reti di scopo con altre scuole per formazione condivisa · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|006|3|1",
+   "righe": [
+    "3 · Si utilizzano opportunità internazionali (Erasmus+, eTwinning, gemellaggi) · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|006|3|1",
+   "righe": [
+    "3 · Si utilizzano opportunità internazionali (Erasmus+, eTwinning, gemellaggi) · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|006|4|1",
+   "righe": [
+    "4 · Il territorio (enti locali, imprese, terzo settore) contribuisce ai percorsi formativi · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|006|4|1",
+   "righe": [
+    "4 · Il territorio (enti locali, imprese, terzo settore) contribuisce ai percorsi formativi · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|006|5|1",
+   "righe": [
+    "5 · La scuola condivide le proprie buone pratiche all'esterno, non solo le riceve · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Apertura all'esterno",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|006|5|1",
+   "righe": [
+    "5 · La scuola condivide le proprie buone pratiche all'esterno, non solo le riceve · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|1|1",
+   "righe": [
+    "1 · Si raccoglie il gradimento ma anche la ricaduta sulla pratica in classe · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|1|1",
+   "righe": [
+    "1 · Si raccoglie il gradimento ma anche la ricaduta sulla pratica in classe · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|2|1",
+   "righe": [
+    "2 · Sono definiti indicatori di impatto prima dell'avvio dei percorsi, non dopo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|2|1",
+   "righe": [
+    "2 · Sono definiti indicatori di impatto prima dell'avvio dei percorsi, non dopo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|3|1",
+   "righe": [
+    "3 · Le competenze acquisite sono documentate in un archivio o portfolio d'istituto · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|3|1",
+   "righe": [
+    "3 · Le competenze acquisite sono documentate in un archivio o portfolio d'istituto · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|4|1",
+   "righe": [
+    "4 · I risultati sono discussi in Collegio e usati per rivedere il piano dell'anno successivo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|4|1",
+   "righe": [
+    "4 · I risultati sono discussi in Collegio e usati per rivedere il piano dell'anno successivo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|5|1",
+   "righe": [
+    "5 · Esiste una memoria d'istituto: i materiali prodotti restano accessibili nel tempo · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|5|1",
+   "righe": [
+    "5 · Esiste una memoria d'istituto: i materiali prodotti restano accessibili nel tempo · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|6|1",
+   "righe": [
+    "6 · Si verifica se la formazione ha inciso sugli esiti e sul clima, non solo sulle ore erogate · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|6|1",
+   "righe": [
+    "6 · Si verifica se la formazione ha inciso sugli esiti e sul clima, non solo sulle ore erogate · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "Sì",
+   "n": "rsp_SVP|007|7|1",
+   "righe": [
+    "7 · I percorsi inefficaci vengono interrotti e non semplicemente ripetuti per abitudine · azzera"
+   ],
+   "v": "SI"
+  },
+  {
+   "blk": "#collapse-els-SVP",
+   "g": "Monitoraggio e impatto",
+   "k": "radio",
+   "l": "In parte",
+   "n": "rsp_SVP|007|7|1",
+   "righe": [
+    "7 · I percorsi inefficaci vengono interrotti e non semplicemente ripetuti per abitudine · azzera"
+   ],
+   "v": "IP"
+  },
+  {
+   "k": "richtext",
+   "l": "Breve sintesi delle attività innovative",
+   "n": "summernoteTesto"
+  }
+ ],
+ "crawled": "2026-12-05T20:56:39.596Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "e15b1edd76b0b9a5",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-03",
+ "limiti": [
+  "maxlength=\"256"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codTipoArea",
+  "codiceTipo",
+  "desAreaScuola",
+  "desTitoloAreaAltro",
+  "prgArea",
+  "progressivo",
+  "sel_MMG",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "",
+    "Evidenza / condizione",
+    "(dato della scuola)",
+    "In parte",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Principali elementi di innovazione",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/03/0",
+ "voci": [
+  {
+   "k": "MMG|001|1|1",
+   "l": "Mappatura delle funzioni chiave necessarie alla scuola prima di definire i ruoli (dalle esigenze, non dall'organigramma dell'anno precedente",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|001|2|1",
+   "l": "Definizione dell'organigramma con relazioni gerarchiche e funzionali esplicitate",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|001|3|1",
+   "l": "Distinzione tra ruoli di coordinamento didattico (dipartimenti, classi), organizzativo (plessi, orario) e di sviluppo (funzioni strumentali,",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|001|4|1",
+   "l": "Verifica che ogni area strategica del PTOF abbia un presidio identificato",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|001|5|1",
+   "l": "Eliminazione di ruoli ridondanti o privi di mandato reale",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|001|6|1",
+   "l": "Dimensionamento sostenibile: numero di incarichi proporzionato all'organico e al monte ore disponibile",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|1|1",
+   "l": "Pubblicazione di criteri trasparenti prima della raccolta delle candidature",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|2|1",
+   "l": "Definizione di profili di ruolo con competenze richieste, non solo titolo dell'incarico",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|3|1",
+   "l": "Selezione basata su competenze ed evidenze, non su anzianità, disponibilità residua o rotazione automatica",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|4|1",
+   "l": "Ricerca attiva di candidature (scouting) tra i docenti con potenziale non ancora emerso",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|5|1",
+   "l": "Attenzione all'equilibrio: nuovi ingressi accanto a figure consolidate, rappresentanza dei plessi e degli ordini",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|002|6|1",
+   "l": "Colloquio individuale prima dell'attribuzione per verificare motivazione e comprensione del mandato",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|1|1",
+   "l": "Lettera di incarico scritta con obiettivi attesi, indicatori di risultato e scadenze",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|2|1",
+   "l": "Esplicitazione del perimetro decisionale: cosa il ruolo decide autonomamente, cosa propone, cosa esegue",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|3|1",
+   "l": "Assegnazione delle risorse collegate (ore, budget, accesso ai dati, supporto amministrativo)",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|4|1",
+   "l": "Definizione dei destinatari e delle modalità di rendicontazione",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|5|1",
+   "l": "Chiarimento delle interfacce con gli altri ruoli, per prevenire sovrapposizioni e conflitti di competenza",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|003|6|1",
+   "l": "Comunicazione pubblica al collegio dei mandati assegnati, così che l'autorità del ruolo sia riconosciuta",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|004|1|1",
+   "l": "Trasferimento effettivo del potere decisionale, senza riappropriazione delle decisioni delegate",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|004|2|1",
+   "l": "Astensione dall'intervento sui dettagli operativi (no micromanagement), presidio degli esiti",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|004|3|1",
+   "l": "Sostegno esplicito del dirigente in caso di conflitto tra middle manager e colleghi",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|004|4|1",
+   "l": "Accessibilità del dirigente come riferimento per le decisioni fuori perimetro",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|004|5|1",
+   "l": "Assunzione condivisa della responsabilità sugli insuccessi, riconoscimento individuale dei successi",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|1|1",
+   "l": "Costituzione di uno staff di direzione come organo di lavoro, non di sola informazione",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|2|1",
+   "l": "Calendarizzazione annuale degli incontri con cadenza regolare",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|3|1",
+   "l": "Ordine del giorno preventivo e verbalizzazione delle decisioni assunte",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|4|1",
+   "l": "Circolazione delle informazioni tra i ruoli, per evitare compartimenti stagni",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|5|1",
+   "l": "Momenti di analisi collettiva dei problemi, non solo di distribuzione dei compiti",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|005|6|1",
+   "l": "Coinvolgimento dello staff nelle decisioni strategiche, non solo nell'esecuzione",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|006|1|1",
+   "l": "Formazione specifica sui ruoli intermedi: gestione dei gruppi, conduzione di riunioni, lettura dei dati, gestione dei conflitti",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|006|2|1",
+   "l": "Affiancamento iniziale per chi assume l'incarico per la prima volta",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|006|3|1",
+   "l": "Peer learning tra middle manager, anche in rete con altre scuole",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|006|4|1",
+   "l": "Costruzione di un percorso di crescita nel tempo, con progressiva assunzione di responsabilità",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|006|5|1",
+   "l": "Documentazione delle procedure, così che il ruolo non dipenda dalla singola persona",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|007|1|1",
+   "l": "Quantificazione realistica dell'impegno richiesto e coerente riconoscimento economico (FIS)",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|007|2|1",
+   "l": "Riconoscimento non solo monetario: visibilità, autonomia, opportunità di crescita",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|007|3|1",
+   "l": "Colloquio di verifica intermedio sull'andamento del mandato",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|007|4|1",
+   "l": "Valutazione finale rispetto agli obiettivi concordati, con restituzione individuale",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|007|5|1",
+   "l": "Feedback bidirezionale: il middle manager valuta anche il supporto ricevuto dalla dirigenza",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|008|1|1",
+   "l": "Prevenzione del sovraccarico: verifica del cumulo di incarichi sulle stesse persone",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|008|2|1",
+   "l": "Pianificazione della successione nei ruoli critici",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|008|3|1",
+   "l": "Passaggio di consegne strutturato in caso di avvicendamento",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|008|4|1",
+   "l": "Archiviazione della documentazione prodotta dal ruolo, accessibile a chi subentra",
+   "tipo": ""
+  },
+  {
+   "k": "MMG|008|5|1",
+   "l": "Revisione annuale della struttura di middle management alla luce dei risultati",
+   "tipo": ""
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Descrizione",
+   "n": "summernoteDescrizione"
+  }
+ ],
+ "crawled": "2026-12-05T19:47:56.530Z",
+ "fp": "99125568041cd0fd",
+ "fpScuola": true,
+ "key": "curricolo/17",
+ "menu": "curricolo",
+ "nascosti": [
+  "descrizioneSottosezione",
+  "sel_ITZ",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index",
+ "voci": [
+  {
+   "k": "ITZ|001|1|1",
+   "l": "Mobilità studentesca internazionale",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|2|1",
+   "l": "Progetti Erasmus+ ed eTwinning",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|3|1",
+   "l": "Certificazioni linguistiche",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|4|1",
+   "l": "CertiLingua",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|5|1",
+   "l": "Metodologia CLIL e insegnamento veicolare",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|6|1",
+   "l": "Gemellaggi e partenariati con scuole estere",
+   "lista": true,
+   "tipo": "A+C"
+  },
+  {
+   "k": "ITZ|001|99|1",
+   "l": "Altro",
+   "lista": true,
+   "max": {
+    "alt": 1000
+   },
+   "tipo": "A+C"
+  }
+ ]
+}

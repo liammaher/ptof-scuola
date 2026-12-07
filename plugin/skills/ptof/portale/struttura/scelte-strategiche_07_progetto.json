@@ -1,0 +1,158 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Titolo del progetto",
+   "k": "text",
+   "l": "Titolo del progetto",
+   "max": 256,
+   "n": ""
+  },
+  {
+   "g": "Titolo avviso/decreto di riferimento",
+   "k": "text",
+   "l": "Titolo avviso/decreto di riferimento",
+   "n": ""
+  },
+  {
+   "g": "Descrizione del progetto",
+   "k": "textarea",
+   "l": "Descrizione del progetto",
+   "n": ""
+  },
+  {
+   "g": "Importo del finanziamento",
+   "k": "text",
+   "l": "Importo del finanziamento",
+   "n": ""
+  },
+  {
+   "g": "Data fine prevista",
+   "k": "text",
+   "l": "Data inizio prevista",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernoteTesto"
+  }
+ ],
+ "crawled": "2026-12-05T19:44:22.723Z",
+ "fp": "3a80292096cff522",
+ "fpScuola": true,
+ "key": "scelte-strategiche/07/progetto",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codLinInvSel",
+  "desEventualeApprofondimento",
+  "lineeInvestimento[].codiceLinea",
+  "lineeInvestimento[].descrizioneLinea",
+  "lineeInvestimento[].listaProgetti[].codLinInv",
+  "lineeInvestimento[].listaProgetti[].codiceTitoloAvviso",
+  "lineeInvestimento[].listaProgetti[].dataFinePrevistaStr",
+  "lineeInvestimento[].listaProgetti[].dataInizioPrevistaStr",
+  "lineeInvestimento[].listaProgetti[].desProgetto",
+  "lineeInvestimento[].listaProgetti[].desRisultatiAttesi",
+  "lineeInvestimento[].listaProgetti[].desRisultatiRaggiunti",
+  "lineeInvestimento[].listaProgetti[].desTitoloAvviso",
+  "lineeInvestimento[].listaProgetti[].desTitoloProgetto",
+  "lineeInvestimento[].listaProgetti[].impFinanziamentoAutorizzato",
+  "lineeInvestimento[].listaProgetti[].impFinanziamentoAutorizzatoStr",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].descrizioneTarget",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].risultatoAtteso",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].risultatoRaggiunto",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].unitaMisura",
+  "lineeInvestimento[].listaProgetti[].numPgtIstSco",
+  "numPgtIstScoSel",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Descrizione target",
+    "Unità di misura",
+    "Risultato atteso",
+    "Risultato raggiunto"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/scelte-strategiche/dettaglio/pnrrProgetto/07"
+}

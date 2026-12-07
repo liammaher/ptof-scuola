@@ -1,0 +1,329 @@
+{
+ "allegati": [
+  ""
+ ],
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": ""
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Descrizione",
+   "k": "textarea",
+   "l": "Descrizione",
+   "n": ""
+  },
+  {
+   "g": "* Indicare l'anno o gli anni di corso in cui l'obiettivo/il risultato inserito viene sviluppato",
+   "js": true,
+   "k": "checkbox",
+   "l": "Classe I",
+   "n": "elencoAnniCorso[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare l'anno o gli anni di corso in cui l'obiettivo/il risultato inserito viene sviluppato",
+   "js": true,
+   "k": "checkbox",
+   "l": "Classe II",
+   "n": "elencoAnniCorso[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare l'anno o gli anni di corso in cui l'obiettivo/il risultato inserito viene sviluppato",
+   "js": true,
+   "k": "checkbox",
+   "l": "Classe III",
+   "n": "elencoAnniCorso[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Arte e Immagine",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Educazione fisica",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Geografia",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Italiano",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Lingua inglese",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Matematica",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Musica",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Religione cattolica o Attività alternative",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Scienze",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Seconda lingua comunitaria",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Storia",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "g": "* Indicare le discipline coinvolte nell'insegnamento trasversale dell'educazione civica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Tecnologia",
+   "n": "elencoDiscipline[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "k": "richtext",
+   "l": "Indicare le tematiche affrontate / attività previste",
+   "n": ""
+  }
+ ],
+ "crawled": "2026-12-06T11:59:07.253Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "7d7309cd56a2ca69",
+ "fpScuola": true,
+ "key": "curricolo/04/obiettivo-mm#2",
+ "menu": "curricolo",
+ "menuVoci": [
+  {
+   "p": "curricolo/02",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "p": "curricolo/04",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "p": "curricolo/03",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "p": "curricolo/08",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "p": "curricolo/06",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "p": "curricolo/07",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "p": "curricolo/09",
+   "t": "Inclusione"
+  },
+  {
+   "p": "curricolo/17",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "p": "curricolo/15",
+   "t": "STEM/STEAM"
+  },
+  {
+   "p": "curricolo/16",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "p": "curricolo/18",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-professionale"
+  },
+  {
+   "p": "curricolo/19",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "p": "curricolo/20",
+   "t": "Progetti in raccordo con il territorio"
+  }
+ ],
+ "nascosti": [
+  "codiceCiclo",
+  "codiceNucleo",
+  "codiceObiettivo",
+  "codiceTraguardo",
+  "descrizioneTematiche",
+  "elencoAnniCorso[].codOrdScu",
+  "elencoAnniCorso[].numAnnCor",
+  "elencoDiscipline[].codTipPle",
+  "elencoDiscipline[].codice",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Obiettivi di apprendimento",
+ "url": "/PTOF/curricolo/dettaglio/curricolo/CODICE/obiettivo/03"
+}

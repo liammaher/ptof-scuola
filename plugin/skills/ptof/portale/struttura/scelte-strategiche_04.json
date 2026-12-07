@@ -1,0 +1,121 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "d": "dettaglio prgpercorso",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "idpercorso-elimina",
+   "guard": "delete button (openDialogDeletePercorso)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "dettaglio prgpercorso",
+   "guard": "button \"Aggiungi nuovo Percorso\"",
+   "t": "Aggiungi nuovo Percorso"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Motivazione percorsi scelti",
+   "n": "summernoteSottosezione",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T19:42:53.503Z",
+ "fp": "5b2966d277d3aa51",
+ "fpScuola": true,
+ "key": "scelte-strategiche/04",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "desTesParLib",
+  "prgPercorso",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Elenco Percorsi (massimo # percorsi)",
+    "Attività collegate",
+    "Percorsi totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

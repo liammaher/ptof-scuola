@@ -1,0 +1,493 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "modello-organizzativo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "t": "Moduli di orientamento formativo"
+  },
+  {
+   "d": "modulo-principale modulo-codordscu",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "codanncor-elimina codordscu-elimina idmod-elimina",
+   "guard": "delete button (elimina)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "modulo-principale modulo-codordscu",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi modulo"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "k": "richtext",
+   "l": "Breve descrizione",
+   "n": "summernoteBreveDescrizione"
+  }
+ ],
+ "crawled": "2026-12-05T19:48:10.000Z",
+ "fp": "37e4ca5a1fb65987",
+ "fpScuola": true,
+ "key": "curricolo/16",
+ "menu": "curricolo",
+ "nascosti": [
+  "breveDescrizione",
+  "codAnnCor",
+  "codOrdScu",
+  "prgModulo",
+  "sel_CON",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Elenco Moduli",
+    "Moduli totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index",
+ "voci": [
+  {
+   "k": "CON|001|1|1",
+   "l": "Funzione strumentale / referente per la continuità e l'orientamento",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|001|2|1",
+   "l": "Commissione continuità e commissione orientamento",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|001|3|1",
+   "l": "Nomina del docente tutor e del docente orientatore (D.M. 328/2022; D.M. 63/2023)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|001|4|1",
+   "l": "Rete di scopo con le scuole del territorio per l'orientamento",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|001|5|1",
+   "l": "Protocollo d'intesa con Comune, aziende, Università, ITS Academy, associazioni di categoria, Centri per l'impiego",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|001|6|1",
+   "l": "Calendario annuale delle azioni di continuità e orientamento pubblicato nel PTOF",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|1|1",
+   "l": "Curricolo verticale per competenze dai 3 ai 14 anni (IC) / raccordo con l'ordine precedente e successivo",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|2|1",
+   "l": "Dipartimenti disciplinari in verticale",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|3|1",
+   "l": "Incontri programmati tra docenti delle classi ponte (infanzia-primaria, primaria-sec. I grado, sec. I-II grado)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|4|1",
+   "l": "Scheda di passaggio / fascicolo personale dell'alunno trasmesso all'ordine successivo",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|5|1",
+   "l": "Passaggio di informazioni sugli alunni con disabilità, DSA e BES (PEI/PDP; GLO di passaggio)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|6|1",
+   "l": "Progetti-ponte e attività laboratoriali condivise tra alunni di ordini diversi (tutoraggio dei \"grandi\" verso i \"piccoli\")",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|7|1",
+   "l": "Lezioni-ponte e giornate di accoglienza presso la scuola di destinazione",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|8|1",
+   "l": "Prove di ingresso concordate e criteri di valutazione condivisi tra ordini",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|9|1",
+   "l": "Criteri trasparenti e condivisi per la formazione delle classi prime",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|002|10|1",
+   "l": "Progetto accoglienza per i nuovi iscritti; inserimento graduale",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|002|11|1",
+   "l": "Attività di accoglienza per le classi prime (settimana dell'accoglienza, tutoraggio delle classi quinte)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|002|12|1",
+   "l": "Monitoraggio degli esiti degli alunni nel primo anno del ciclo successivo (Risultati a distanza, RAV 2.4)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|1|1",
+   "l": "Attività di scoperta di sé, delle proprie preferenze e capacità (identità, autonomia, competenza)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|003|2|1",
+   "l": "Percorsi di conoscenza di sé, delle proprie attitudini e dei propri stili di apprendimento",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|003|3|1",
+   "l": "Attività orientative trasversali integrate nelle discipline (orientamento formativo, non solo informativo)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|003|4|1",
+   "l": "Moduli curricolari di orientamento: almeno 30 ore annue nelle classi prime, seconde e terze (D.M. 328/2022)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|5|1",
+   "l": "Moduli curricolari di orientamento: almeno 30 ore annue nel biennio e nel triennio (curricolari o extracurricolari)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|6|1",
+   "l": "E-Portfolio orientativo personale dello studente: capolavoro, autovalutazione, certificazione delle competenze",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|7|1",
+   "l": "Aggiornamento del Curriculum dello studente e sua valorizzazione all'Esame di Stato",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|8|1",
+   "l": "Colloqui individuali del docente tutor con studente e famiglia",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|9|1",
+   "l": "Consiglio orientativo motivato, condiviso con la famiglia entro i termini delle iscrizioni",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|10|1",
+   "l": "Somministrazione di strumenti/questionari attitudinali e di autovalutazione",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|11|1",
+   "l": "Percorsi di educazione alla scelta e al progetto di vita",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|003|12|1",
+   "l": "Attività di contrasto agli stereotipi di genere nella scelta del percorso (STEM al femminile)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|003|13|1",
+   "l": "Formazione dei docenti sulle competenze orientative e sul ruolo di tutor",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|1|1",
+   "l": "Open day e giornate di scuola aperta",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|2|1",
+   "l": "Materiali informativi: brochure, sito web dedicato, video di presentazione, virtual tour",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|3|1",
+   "l": "Presentazione dell'offerta formativa alle famiglie della scuola di provenienza",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|4|1",
+   "l": "Sportello informativo e supporto alle iscrizioni online",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|5|1",
+   "l": "Laboratori/mini-stage per gli studenti delle classi terminali del ciclo precedente",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|004|6|1",
+   "l": "Partecipazione a saloni e fiere dell'orientamento territoriali",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|7|1",
+   "l": "Presentazione degli indirizzi, delle curvature e delle discipline caratterizzanti",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|004|8|1",
+   "l": "Accoglienza dedicata alle famiglie di alunni con disabilità, DSA e con background migratorio",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|1|1",
+   "l": "Presentazione dei percorsi di istruzione secondaria di II grado, dei licei, dei tecnici, dei professionali e della IeFP",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|2|1",
+   "l": "Visite alle scuole superiori e \"studente per un giorno\"",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|3|1",
+   "l": "Formazione scuola lavoro",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|4|1",
+   "l": "Impresa formativa simulata, project work, business game",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|5|1",
+   "l": "Incontri con ITS Academy e con i percorsi di istruzione terziaria professionalizzante",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|6|1",
+   "l": "Open day universitari, lezioni universitarie aperte, summer school",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|7|1",
+   "l": "Percorsi di orientamento attivo nella transizione scuola-università (PNRR M4C1 I1.6)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|8|1",
+   "l": "Corsi di preparazione ai test di ingresso e simulazioni TOLC",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|9|1",
+   "l": "Incontri con il mondo del lavoro: Centri per l'Impiego, agenzie, associazioni di categoria, camere di commercio",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|10|1",
+   "l": "Incontri con le Forze Armate e con i percorsi post-diploma alternativi (servizio civile, apprendistato)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|11|1",
+   "l": "Attività con il mondo delle professioni, delle filiere produttive e formative",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|005|12|1",
+   "l": "Testimonianze di ex studenti (alumni) e di professionisti",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|13|1",
+   "l": "Laboratori di career management skills: redazione del CV, colloquio di lavoro, personal branding",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|14|1",
+   "l": "Orientamento alla scelta tra biennio e triennio / scelta delle opzioni curricolari",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|15|1",
+   "l": "Attività di ri-orientamento, passerelle, riconoscimento crediti per cambio indirizzo",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|16|1",
+   "l": "Raccordo con CPIA e percorsi di II livello per studenti fuoriusciti",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|005|17|1",
+   "l": "Orientamento specifico per studenti con disabilità (progetto di vita, raccordo con i servizi, L. 68/1999)",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "CON|005|18|1",
+   "l": "Attivazione moduli formativi",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|1|1",
+   "l": "Monitoraggio della coerenza tra consiglio orientativo e scelta effettiva delle famiglie",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|2|1",
+   "l": "Monitoraggio degli esiti a distanza: promozioni al primo anno del ciclo successivo, debiti, abbandoni, ri-orientamenti",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|3|1",
+   "l": "Monitoraggio degli esiti universitari (CFU al primo anno) e dell'inserimento lavorativo (dati Eduscopio / AlmaDiploma / Almalaurea)",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|4|1",
+   "l": "Questionari di soddisfazione a studenti e famiglie sulle attività di orientamento",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|5|1",
+   "l": "Rendicontazione degli esiti nella Rendicontazione sociale e nel PTOF triennale",
+   "tipo": "A"
+  },
+  {
+   "k": "CON|006|6|1",
+   "l": "Aggiornamento del Piano di Miglioramento sulla base dei dati raccolti",
+   "tipo": "A"
+  }
+ ]
+}

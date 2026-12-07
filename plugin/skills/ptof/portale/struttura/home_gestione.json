@@ -1,0 +1,595 @@
+{
+ "azioni": [
+  {
+   "guard": "button \"Nuovo\"",
+   "t": "Nuovo"
+  },
+  {
+   "d": "show",
+   "guard": "button \"aggiorna\"",
+   "t": "aggiorna"
+  },
+  {
+   "d": "show",
+   "guard": "button \"copia\"",
+   "t": "copia"
+  },
+  {
+   "d": "show",
+   "guard": "delete button (text-right)",
+   "t": "cancella"
+  },
+  {
+   "d": "show",
+   "guard": "button \"GENERA PTOF\"",
+   "t": "GENERA PTOF"
+  },
+  {
+   "d": "show",
+   "guard": "button \"APPROVA E PUBBLICA\"",
+   "t": "APPROVA E PUBBLICA"
+  },
+  {
+   "path": "home",
+   "t": "indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Annulla"
+  },
+  {
+   "guard": "button \"Crea il nuovo PTOF\"",
+   "t": "Crea il nuovo PTOF"
+  },
+  {
+   "t": "fa fa-undo"
+  },
+  {
+   "guard": "button \"pubblica\"",
+   "t": "pubblica"
+  },
+  {
+   "guard": "button \"annulla pubblicazione\"",
+   "t": "annulla pubblicazione"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "guard": "button \"approva approva\"",
+   "mod": 1,
+   "t": "approva"
+  },
+  {
+   "guard": "button \"Prosegui annullaApprovazione\"",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "guard": "delete button (btn btn-danger)",
+   "t": "Cancella"
+  },
+  {
+   "guard": "button \"Copia\"",
+   "t": "Copia"
+  },
+  {
+   "guard": "button \"Aggiorna\"",
+   "t": "Aggiorna"
+  },
+  {
+   "t": "Carica copertina personalizzata"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Visualizza copertina standard"
+  },
+  {
+   "t": "Scarica Anteprima"
+  },
+  {
+   "guard": "button \"salva\"",
+   "t": "salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "blk": ".form-group",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "k": "textarea",
+   "l": "Motivazione della Revisione",
+   "n": ""
+  },
+  {
+   "blk": ".form-group",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "motivazioneRevisione",
+   "k": "textarea",
+   "l": "Motivazione della Revisione",
+   "n": "motivazioneRevisione"
+  },
+  {
+   "blk": "#cont-2",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "dataSedutaCollegio",
+   "js": true,
+   "k": "text",
+   "l": "(nome della scuola)",
+   "n": "dataSedutaCollegio"
+  },
+  {
+   "blk": "#cont-2",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "numeroProtocolloDirigente",
+   "js": true,
+   "k": "text",
+   "l": "",
+   "max": 10,
+   "n": "numeroProtocolloDirigente"
+  },
+  {
+   "blk": "#cont-2",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "dataProtocolloDirigente",
+   "js": true,
+   "k": "text",
+   "l": "dd/mm/yyyy",
+   "n": "dataProtocolloDirigente"
+  },
+  {
+   "blk": "#cont-2",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "dataApprovazioneConsiglioIstituto",
+   "js": true,
+   "k": "text",
+   "l": "dd/mm/yyyy",
+   "n": "dataApprovazioneConsiglioIstituto"
+  },
+  {
+   "blk": "#cont-2",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "numeroDeliberaConsiglio",
+   "js": true,
+   "k": "text",
+   "l": "",
+   "max": 10,
+   "n": "numeroDeliberaConsiglio"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "01",
+   "k": "checkbox",
+   "l": "Scuola e contesto",
+   "n": "01",
+   "v": ""
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "01_03",
+   "k": "checkbox",
+   "l": "",
+   "n": "01_03",
+   "righe": [
+    "Anagrafica scuola"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "01_02",
+   "k": "checkbox",
+   "l": "",
+   "n": "01_02",
+   "righe": [
+    "Analisi del contesto e dei bisogni del territorio"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "01_04",
+   "k": "checkbox",
+   "l": "",
+   "n": "01_04",
+   "righe": [
+    "Ricognizione attrezzature e infrastrutture materiali"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "01_05",
+   "k": "checkbox",
+   "l": "",
+   "n": "01_05",
+   "righe": [
+    "Risorse professionali"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02",
+   "k": "checkbox",
+   "l": "Scelte strategiche",
+   "n": "02",
+   "v": ""
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_02",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_02",
+   "righe": [
+    "Priorità desunte dal RAV"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_03",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_03",
+   "righe": [
+    "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_04",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_04",
+   "righe": [
+    "Piano di miglioramento"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_05",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_05",
+   "righe": [
+    "Principali elementi di innovazione"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_07",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_07",
+   "righe": [
+    "Iniziative della scuola in relazione alla «Missione 1.4-Istruzione» del PNRR"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "02_08",
+   "k": "checkbox",
+   "l": "",
+   "n": "02_08",
+   "righe": [
+    "Mission e Vision"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03",
+   "k": "checkbox",
+   "l": "Offerta formativa",
+   "n": "03",
+   "v": ""
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_02",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_02",
+   "righe": [
+    "Traguardi attesi in uscita"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_04",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_04",
+   "righe": [
+    "Curricolo di Istituto"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_03",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_03",
+   "righe": [
+    "Insegnamenti e quadri orario"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_08",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_08",
+   "righe": [
+    "Valutazione degli apprendimenti"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_06",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_06",
+   "righe": [
+    "Ampliamento dell'offerta formativa"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_07",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_07",
+   "righe": [
+    "Attività previste in relazione al PNSD"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_09",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_09",
+   "righe": [
+    "Inclusione"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_17",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_17",
+   "righe": [
+    "Internazionalizzazione"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_15",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_15",
+   "righe": [
+    "STEM/STEAM"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_16",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_16",
+   "righe": [
+    "Continuità/Orientamento"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_18",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_18",
+   "righe": [
+    "Percorsi connessi con la filiera formativa tecnologico-professionale"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_19",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_19",
+   "righe": [
+    "Benessere a scuola e prevenzione disagio e fragilità"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "03_20",
+   "k": "checkbox",
+   "l": "",
+   "n": "03_20",
+   "righe": [
+    "Progetti in raccordo con il territorio"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04",
+   "k": "checkbox",
+   "l": "Organizzazione",
+   "n": "04",
+   "v": ""
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_07",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_07",
+   "righe": [
+    "Aspetti generali"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_02",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_02",
+   "righe": [
+    "Modello organizzativo"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_03",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_03",
+   "righe": [
+    "Organizzazione Uffici e modalità di rapporto con l'utenza"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_04",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_04",
+   "righe": [
+    "Reti e Convenzioni attivate"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_05",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_05",
+   "righe": [
+    "Piano di formazione del personale docente"
+   ],
+   "v": "on"
+  },
+  {
+   "blk": "#cont-6",
+   "g": "Piano Triennale dell'Offerta Formativa - Triennio: 2025 - 2028",
+   "id": "04_06",
+   "k": "checkbox",
+   "l": "",
+   "n": "04_06",
+   "righe": [
+    "Piano di formazione del personale ATA"
+   ],
+   "v": "on"
+  }
+ ],
+ "crawled": "2026-12-05T20:57:21.958Z",
+ "fp": "92e88b7a19a50539",
+ "fpScuola": false,
+ "key": "home/gestione",
+ "nascosti": [
+  "flgIsMonitorato",
+  "numeroVersionePtof",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Scuola e contesto",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Scelte strategiche",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Offerta formativa",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Organizzazione",
+    ""
+   ]
+  }
+ ],
+ "titolo": "PIANO TRIENNALE DELL'OFFERTA FORMATIVA",
+ "url": "/PTOF/index"
+}

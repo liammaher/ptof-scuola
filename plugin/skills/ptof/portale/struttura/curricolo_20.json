@@ -1,0 +1,133 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "curricolo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "guard": "delete button (btn btn-default elimina-occorrenza)",
+   "t": "Elimina questa voce"
+  },
+  {
+   "guard": "button \"Aggiungi un'altra voce\"",
+   "t": "Aggiungi un'altra voce"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:48:31.306Z",
+ "fp": "6dbaa71edb81715b",
+ "fpScuola": true,
+ "key": "curricolo/20",
+ "menu": "curricolo",
+ "nascosti": [
+  "sel_PRT",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index",
+ "voci": [
+  {
+   "k": "PRT|001|1|1",
+   "l": "Agenda SUD/NORD",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "PRT|001|2|1",
+   "l": "Piano estate",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "PRT|001|3|1",
+   "l": "Progetti regionali",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "PRT|001|99|1",
+   "l": "Altro",
+   "lista": true,
+   "max": {
+    "alt": 1000
+   },
+   "ripetibile": true,
+   "tipo": "C"
+  }
+ ]
+}

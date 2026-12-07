@@ -1,0 +1,316 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/percorsopdm/04/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/percorsopdm/04/<n>",
+   "t": "Dettaglio percorso"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "t": "Pulisci"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo Attività",
+   "js": true,
+   "k": "text",
+   "l": "Titolo Attività",
+   "max": 256,
+   "n": "titoloAttivita",
+   "req": true
+  },
+  {
+   "g": "* Titolo Attività",
+   "id": "dataAzione",
+   "js": true,
+   "k": "text",
+   "l": "Titolo Attività",
+   "n": "dataAzione",
+   "req": true
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-01",
+   "k": "checkbox",
+   "l": "Docenti",
+   "n": "checkBoxDest-01",
+   "v": "on"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-02",
+   "k": "checkbox",
+   "l": "ATA",
+   "n": "checkBoxDest-02",
+   "v": "on"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-03",
+   "k": "checkbox",
+   "l": "Studenti",
+   "n": "checkBoxDest-03",
+   "v": "on"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-04",
+   "k": "checkbox",
+   "l": "Genitori",
+   "n": "checkBoxDest-04",
+   "v": "on"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-99",
+   "k": "checkbox",
+   "l": "Destinatari",
+   "n": "checkBoxDest-99",
+   "v": "on"
+  },
+  {
+   "g": "Destinatari",
+   "id": "textBoxDest-99",
+   "k": "text",
+   "l": "Destinatari",
+   "max": 256,
+   "n": "textBoxDest-99"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-01",
+   "k": "checkbox",
+   "l": "Docenti",
+   "n": "checkBoxSogg-01",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-02",
+   "k": "checkbox",
+   "l": "ATA",
+   "n": "checkBoxSogg-02",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-03",
+   "k": "checkbox",
+   "l": "Studenti",
+   "n": "checkBoxSogg-03",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-04",
+   "k": "checkbox",
+   "l": "Genitori",
+   "n": "checkBoxSogg-04",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-05",
+   "k": "checkbox",
+   "l": "Consulenti esterni",
+   "n": "checkBoxSogg-05",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-06",
+   "k": "checkbox",
+   "l": "Associazioni",
+   "n": "checkBoxSogg-06",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "checkBoxSogg-99",
+   "k": "checkbox",
+   "l": "Soggetti interni/esterni coinvolti",
+   "n": "checkBoxSogg-99",
+   "v": "on"
+  },
+  {
+   "g": "Soggetti interni/esterni coinvolti",
+   "id": "textBoxSogg-99",
+   "k": "text",
+   "l": "Soggetti interni/esterni coinvolti",
+   "max": 256,
+   "n": "textBoxSogg-99"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-01",
+   "k": "checkbox",
+   "l": "Piano Nazionale Ripresa Resilienza (PNRR)",
+   "n": "checkBoxIniz-01",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-02",
+   "k": "checkbox",
+   "l": "Fondi PON",
+   "n": "checkBoxIniz-02",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-03",
+   "k": "checkbox",
+   "l": "Scuole 4.0: scuole innovative e laboratori",
+   "n": "checkBoxIniz-03",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-04",
+   "k": "checkbox",
+   "l": "Riduzione dei divari territoriali",
+   "n": "checkBoxIniz-04",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-05",
+   "k": "checkbox",
+   "l": "Didattica digitale integrata e formazione sulla transizione digitale del personale scolastico",
+   "n": "checkBoxIniz-05",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-06",
+   "k": "checkbox",
+   "l": "Nuove competenze e nuovi linguaggi",
+   "n": "checkBoxIniz-06",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-07",
+   "k": "checkbox",
+   "l": "Estensione del tempo pieno",
+   "n": "checkBoxIniz-07",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "checkBoxIniz-99",
+   "k": "checkbox",
+   "l": "Collegamento con iniziative finanziate",
+   "n": "checkBoxIniz-99",
+   "v": "on"
+  },
+  {
+   "g": "Collegamento con iniziative finanziate",
+   "id": "textBoxIniz-99",
+   "k": "text",
+   "l": "Collegamento con iniziative finanziate",
+   "max": 256,
+   "n": "textBoxIniz-99"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione dell'attività",
+   "n": "summernoteDesBreAttivita",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Responsabile dell'attività",
+   "n": "summernoteRespAzione"
+  },
+  {
+   "k": "richtext",
+   "l": "Risultati attesi",
+   "n": "summernoteRisAttesi",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T19:43:18.626Z",
+ "fp": "b248ceffca21ee80",
+ "fpScuola": true,
+ "key": "scelte-strategiche/04/attivita",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "desBreAttivita",
+  "desRespAzione",
+  "desRisAttesi",
+  "hidDataAzione",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/scelte-strategiche/dettaglio/attivitapdm/04/1/1"
+}

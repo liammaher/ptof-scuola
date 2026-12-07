@@ -1,0 +1,1121 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Flessibilità organizzativa"
+  },
+  {
+   "t": "Flessibilità didattica"
+  },
+  {
+   "t": "Flessibilità nell'organizzazione del gruppo classe (art. 4,"
+  },
+  {
+   "t": "Flessibilità nell'organizzazione degli spazi"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "radio",
+   "l": "SI",
+   "n": "radioFlessibilitaTempiScuola",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "radio",
+   "l": "NO",
+   "n": "radioFlessibilitaTempiScuola",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Ore non coincidenti con 60 minuti",
+   "n": "cbOreNonCoincidenti60",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "55'",
+   "n": "listaFlessibilitaTempoScuolaMinutiSelected",
+   "v": "0"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "50'",
+   "n": "listaFlessibilitaTempoScuolaMinutiSelected",
+   "v": "1"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "45'",
+   "n": "listaFlessibilitaTempoScuolaMinutiSelected",
+   "v": "2"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "",
+   "n": "listaFlessibilitaTempoScuolaMinutiSelected",
+   "righe": [
+    "55' 50' 45'"
+   ],
+   "v": "3"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaFlessibilitaTempoScuolaMinuti[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "Tutte le ore",
+   "n": "listaFlessibilitaTempoScuolaOreSelected",
+   "v": "0"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "Solo prime e ultime",
+   "n": "listaFlessibilitaTempoScuolaOreSelected",
+   "v": "1"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "radio",
+   "l": "",
+   "n": "listaFlessibilitaTempoScuolaOreSelected",
+   "righe": [
+    "Tutte le ore Solo prime e ultime"
+   ],
+   "v": "2"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaFlessibilitaTempoScuolaOre[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "checkbox",
+   "l": "Flessibilità necessaria per favorire gli spostamenti scuola-casa",
+   "n": "listaFlessibilitaTempoScuolaFlessibilita[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "checkbox",
+   "l": "Flessibilità per l’ampliamento dell’offerta formativa",
+   "n": "listaFlessibilitaTempoScuolaFlessibilita[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "FLESSIBILITA' NELL'ORGANIZZAZIONE DEL TEMPO SCUOLA (art. 4, comma 2, lettera b) del d.P.R. 275/1999)",
+   "k": "checkbox",
+   "l": "Flessibilità per l’attuazione di innovazioni metodologico-didattiche",
+   "n": "listaFlessibilitaTempoScuolaFlessibilita[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "js": true,
+   "k": "radio",
+   "l": "SI",
+   "n": "radioArticolazioneLezioni",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "js": true,
+   "k": "radio",
+   "l": "NO",
+   "n": "radioArticolazioneLezioni",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "per tutti gli ordini di scuola attivi nell’istituto",
+   "n": "listaArticolazioneLezioniOrdini[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "solo per la scuola Primaria",
+   "n": "listaArticolazioneLezioniOrdini[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "solo per la scuola Secondaria di I grado",
+   "n": "listaArticolazioneLezioniOrdini[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "Secondaria di II grado",
+   "n": "listaArticolazioneLezioniOrdini[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "Aumento di ½ ora per giorno",
+   "n": "listaArticolazioneLezioniTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "Anticipo ingresso quotidiano",
+   "n": "listaArticolazioneLezioniTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "Rientro pomeridiano in alcuni giorni",
+   "n": "listaArticolazioneLezioniTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "Rientro pomeridiano tutti i giorni",
+   "n": "listaArticolazioneLezioniTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaArticolazioneLezioniTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ARTICOLAZIONE DELLE LEZIONI IN CINQUE GIORNI SETTIMANALI",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaArticolazioneLezioniTipo[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ANTICIPO GIORNI DI SCUOLA",
+   "js": true,
+   "k": "radio",
+   "l": "SI",
+   "n": "radioAnticipoGiorniScuola",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ANTICIPO GIORNI DI SCUOLA",
+   "js": true,
+   "k": "radio",
+   "l": "NO",
+   "n": "radioAnticipoGiorniScuola",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ANTICIPO GIORNI DI SCUOLA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Per adattamento del calendario scolastico a specifiche esigenze didattiche",
+   "n": "listaAnticipoGiorniScuola[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ANTICIPO GIORNI DI SCUOLA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Per recuperare giorni settimana corta",
+   "n": "listaAnticipoGiorniScuola[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "ANTICIPO GIORNI DI SCUOLA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Per recuperare giorni sperimentazioni quadrimestrali",
+   "n": "listaAnticipoGiorniScuola[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "js": true,
+   "k": "radio",
+   "l": "SI",
+   "n": "radioRiorganizzazioneTematicaTempo",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "js": true,
+   "k": "radio",
+   "l": "NO",
+   "n": "radioRiorganizzazioneTematicaTempo",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "js": true,
+   "k": "checkbox",
+   "l": "Learning week",
+   "n": "cbRiorganizzazioneTematicaTempoLearningWeek",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Incontri da 1-3",
+   "n": "listaRiorganizzazioneTematicaTempoLearningWeek[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Incontri da 3-7",
+   "n": "listaRiorganizzazioneTematicaTempoLearningWeek[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Incontri da 7-9",
+   "n": "listaRiorganizzazioneTematicaTempoLearningWeek[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaRiorganizzazioneTematicaTempoLearningWeek[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaRiorganizzazioneTematicaTempoLearningWeek[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "js": true,
+   "k": "checkbox",
+   "l": "Summer camp",
+   "n": "cbRiorganizzazioneTematicaTempoSummerCamp",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Sportivi",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Linguistici",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Artistici",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Volontariato",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Orientamento",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaRiorganizzazioneTematicaTempoSummerCamp[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Summer job",
+   "n": "listaRiorganizzazioneTematicaTempoVociAggiuntive[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "Workshop settimanali",
+   "n": "listaRiorganizzazioneTematicaTempoVociAggiuntive[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaRiorganizzazioneTematicaTempoVociAggiuntive[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FO",
+   "g": "RIORGANIZZAZIONE TEMATICA DEL TEMPO",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaRiorganizzazioneTematicaTempoVociAggiuntive[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Utilizzo della flessibilità nell'organizzazione del tempo scuola per l'innovazione metodologica e disciplinare e realizzare le forme di auto",
+   "n": "ckeckBoxUtilizzo",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Organizzazione modulare",
+   "n": "listaFlessibilitaDidatticaOrganizzazione[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Organizzazione tematica",
+   "n": "listaFlessibilitaDidatticaOrganizzazione[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Organizzazione laboratoriale",
+   "n": "listaFlessibilitaDidatticaOrganizzazione[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "radio",
+   "l": "Per tutta la scuola",
+   "n": "listaFlessibilitaDidatticaPerTipoScuolaSelected",
+   "v": "0"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "radio",
+   "l": "Per ordine di scuola",
+   "n": "listaFlessibilitaDidatticaPerTipoScuolaSelected",
+   "v": "1"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "radio",
+   "l": "Per indirizzo di scuola",
+   "n": "listaFlessibilitaDidatticaPerTipoScuolaSelected",
+   "v": "2"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Di Approfondimento disciplinare",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Di Potenziamento/recupero",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Di Personalizzazione dei talenti",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Di orientamento",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Di continuità",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "On boarding (Accoglienza)",
+   "n": "listaFlessibilitaDidatticaDiTipo[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaFlessibilitaDidatticaAltro[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaFlessibilitaDidatticaAltro[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Summer camp",
+   "n": "cbFlessibilitaSummerCamp",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Sportivi",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Linguistici",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Artistici",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Esperienziali",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "Orientamento",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "On boarding",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "listaFlessibilitaSummerCamp[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "js": true,
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaFlessibilitaSummerCamp[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Summer job",
+   "n": "listaFlessibilitaAltreVoci[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Workshop settimanali",
+   "n": "listaFlessibilitaAltreVoci[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Periodo di formazione-lavoro/ studio/volontariato",
+   "n": "listaFlessibilitaAltreVoci[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FD",
+   "g": "Flessibilità didattica",
+   "k": "checkbox",
+   "l": "Stage di lingua",
+   "n": "listaFlessibilitaAltreVoci[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "CLASSI APERTE",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "VERTICALI",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "ORIZZONTALI",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER DISCIPLINA",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER ATTIVITA’ CALENDARIZZATE",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER PROVE PARALLELE",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER ATTIVITA’ DI ORIENTAMENTO",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER ATTIVITA’ DI RECUPERO",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER ATTIVITA’ DI POTENZIAMENTO",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "ORGANIZZAZIONE MODULARE DEGLI STUDENTI NON COINCIDENTE COL GRUPPO CLASSE DI APPARTENENZA",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER LIVELLI DIAPPRENDIMENTO",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "PER SCELTE ELETTIVE (ELETTIVE CURRICULUM)",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOGC",
+   "g": "Flessibilità nell'organizzazione del gruppo classe (art. 4, comma 2, lettera d) del d.P.R. 275/1999)",
+   "js": true,
+   "k": "text",
+   "l": "Specificare altro",
+   "max": 256,
+   "n": "listaFlessibilitaOrganizzazioneGruppi[].descrizioneAltro"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "CLASSI TEMATICHE PER DISCIPLINA",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "AULE LABORATORI PER PIU’ DOCENTI E CLASSI",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "AULE CON AGORÀ/ SPAZIO INDIVIDUALE/ SPAZIO COLLETTIVO/ SPAZIO ESPLORAZIONI",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "AULE TEAL",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "AULE DIGITAL HUMANITES",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "AULE IMMERSIVE",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "LABORATORI 4.0",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "BIBLIOTECHE INNOVATIVE",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "SPAZI FUNZIONALI ALLA CONTEMPORANEITÀ DELLE ATTIVITÀ DIDATTICHE",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "MAKERSPACE SCOLASTICI",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "UTILIZZO PLURIFUNZIONALE DEGLI SPAZI DI \"PASSAGGIO\" (CORRIDOI, ATRI, AREA MENSA ECC)",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "STRUTTURAZIONE AULA OUTDOOR",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "ARREDAMENTO DIDATTICO DEGLI SPAZI VERDI",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "SPAZI DESTRUTTURATI, PRECISI MA FLESSIBILI, FUNZIONALI A DIVERSE ATTIVITÀ",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "checkbox",
+   "l": "Scuola organizzata per",
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-FOSS",
+   "g": "Scuola organizzata per:",
+   "js": true,
+   "k": "text",
+   "l": "Scuola organizzata per",
+   "max": 256,
+   "n": "listaFlessibilitaOrganizzazioneSpazi[].descrizioneAltro"
+  },
+  {
+   "k": "richtext",
+   "l": "Breve sintesi delle attività innovative",
+   "n": "summernoteTesto"
+  }
+ ],
+ "crawled": "2026-12-05T20:56:45.030Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "c243d184f666760b",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-09",
+ "limiti": [
+  "maxlength=\"256"
+ ],
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "codTipoArea",
+  "codiceTipo",
+  "desAreaScuola",
+  "desTitoloAreaAltro",
+  "listaAnticipoGiorniScuola[].codice",
+  "listaAnticipoGiorniScuola[].descrizione",
+  "listaAnticipoGiorniScuola[].tipo",
+  "listaArticolazioneLezioniOrdini[].codice",
+  "listaArticolazioneLezioniOrdini[].descrizione",
+  "listaArticolazioneLezioniOrdini[].tipo",
+  "listaArticolazioneLezioniTipo[].codice",
+  "listaArticolazioneLezioniTipo[].descrizione",
+  "listaArticolazioneLezioniTipo[].tipo",
+  "listaFlessibilitaAltreVoci[].codice",
+  "listaFlessibilitaAltreVoci[].descrizione",
+  "listaFlessibilitaAltreVoci[].tipo",
+  "listaFlessibilitaDidatticaAltro[].codice",
+  "listaFlessibilitaDidatticaAltro[].tipo",
+  "listaFlessibilitaDidatticaDiTipo[].codice",
+  "listaFlessibilitaDidatticaDiTipo[].descrizione",
+  "listaFlessibilitaDidatticaDiTipo[].tipo",
+  "listaFlessibilitaDidatticaOrganizzazione[].codice",
+  "listaFlessibilitaDidatticaOrganizzazione[].descrizione",
+  "listaFlessibilitaDidatticaOrganizzazione[].tipo",
+  "listaFlessibilitaDidatticaPerTipoScuola[].codice",
+  "listaFlessibilitaDidatticaPerTipoScuola[].descrizione",
+  "listaFlessibilitaDidatticaPerTipoScuola[].tipo",
+  "listaFlessibilitaOrganizzazioneGruppi[].codice",
+  "listaFlessibilitaOrganizzazioneGruppi[].descrizione",
+  "listaFlessibilitaOrganizzazioneGruppi[].tipo",
+  "listaFlessibilitaOrganizzazioneSpazi[].codice",
+  "listaFlessibilitaOrganizzazioneSpazi[].descrizione",
+  "listaFlessibilitaOrganizzazioneSpazi[].tipo",
+  "listaFlessibilitaSummerCamp[].codice",
+  "listaFlessibilitaSummerCamp[].descrizione",
+  "listaFlessibilitaSummerCamp[].tipo",
+  "listaFlessibilitaTempoScuolaFlessibilita[].codice",
+  "listaFlessibilitaTempoScuolaFlessibilita[].descrizione",
+  "listaFlessibilitaTempoScuolaFlessibilita[].tipo",
+  "listaFlessibilitaTempoScuolaMinuti[].codice",
+  "listaFlessibilitaTempoScuolaMinuti[].descrizione",
+  "listaFlessibilitaTempoScuolaMinuti[].tipo",
+  "listaFlessibilitaTempoScuolaOre[].codice",
+  "listaFlessibilitaTempoScuolaOre[].descrizione",
+  "listaFlessibilitaTempoScuolaOre[].tipo",
+  "listaRiorganizzazioneTematicaTempoLearningWeek[].codice",
+  "listaRiorganizzazioneTematicaTempoLearningWeek[].descrizione",
+  "listaRiorganizzazioneTematicaTempoLearningWeek[].tipo",
+  "listaRiorganizzazioneTematicaTempoSummerCamp[].codice",
+  "listaRiorganizzazioneTematicaTempoSummerCamp[].descrizione",
+  "listaRiorganizzazioneTematicaTempoSummerCamp[].tipo",
+  "listaRiorganizzazioneTematicaTempoVociAggiuntive[].codice",
+  "listaRiorganizzazioneTematicaTempoVociAggiuntive[].descrizione",
+  "listaRiorganizzazioneTematicaTempoVociAggiuntive[].tipo",
+  "prgArea",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Principali elementi di innovazione",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/09/0"
+}

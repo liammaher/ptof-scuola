@@ -1,0 +1,342 @@
+{
+ "allegati": [
+  ""
+ ],
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/innovazione/05/05/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/innovazione/05/05/<n>",
+   "t": "Area di innovazione"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  },
+  {
+   "t": "SU"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Compiti autentici",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento cooperativo (Cooperative learning)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Dibattito regolamentato (Debate)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Didattica laboratoriale",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Didattica per scenari/sfondi integratori/temi generatori",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Classe capovolta (Flipped classroom)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Gamification",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Lavoro per progetti",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Metodologie specifiche riferibili a un particolare pedagogista",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Educazione all’aperto (Outdoor education)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Educazione tra pari (Peer education)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Problem solving",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Narrazione (Storytelling)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Tinkering",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Coding",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Robotica",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Maker Education",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Pensiero computazionale (Physical computing)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Project Work",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Design Thinking",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Dialogo socratico",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Competenze non cognitive trasversali e Intelligenza emotiva",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Service learning",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Writing and Reading Workshop (WRW)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Tutti i docenti",
+   "n": "listaDestinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Docenti di specifiche discipline",
+   "n": "listaDestinatari[].checked",
+   "v": "true"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione Percorso",
+   "n": "summernoteDescrizione",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-06T12:39:28.639Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "a939170c315e5162",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-05/percorso",
+ "menu": "scelte-strategiche",
+ "menuVoci": [
+  {
+   "p": "scelte-strategiche/02",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "p": "scelte-strategiche/03",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "p": "scelte-strategiche/04",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "p": "scelte-strategiche/05",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "p": "scelte-strategiche/07",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istruzione» del PNRR"
+  },
+  {
+   "p": "scelte-strategiche/08",
+   "t": "Mission e Vision"
+  }
+ ],
+ "nascosti": [
+  "codAreRav",
+  "codSezRav",
+  "codiceObiettivo",
+  "codiceProgressivoArea",
+  "codiceTipo",
+  "codiceTipoArea",
+  "descrizione.testo",
+  "listaDestinatari[].codice",
+  "listaDestinatari[].tipo",
+  "listaMetodologie[].codice",
+  "listaMetodologie[].descrizione",
+  "listaMetodologie[].tipo",
+  "numObiettivo",
+  "path",
+  "perRifRav",
+  "prgAttivita",
+  "prgPercorso",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Percorso per orientare al lavoro e alle scelte di studio",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/05/0/percorso"
+}

@@ -1,0 +1,195 @@
+{
+ "curricolo/04": {
+  "obbligatori": [
+   "Definire il monte ore annuale"
+  ]
+ },
+ "curricolo/04/iniziativa": {
+  "obbligatori": [
+   "Inserire il titolo dell'iniziativa specifico",
+   "Inserire un testo nel campo \"Descrizione\";",
+   "Collegare almeno un campo di esperienza;"
+  ]
+ },
+ "curricolo/04/obiettivo": {
+  "obbligatori": [
+   "Collegare almeno un anno di corso;",
+   "Collegare almeno una disciplina;"
+  ]
+ },
+ "curricolo/04/obiettivo-mm": {
+  "obbligatori": [
+   "Collegare almeno un anno di corso;",
+   "Collegare almeno una disciplina;"
+  ]
+ },
+ "curricolo/06/ampliamento": {
+  "obbligatori": [
+   "Inserire il titolo dell'attività;",
+   "Inserire la descrizione sintetica dell'attività;",
+   "Inserire i risultati attesi;",
+   "Indicare il collegamento dell'iniziativa agli Obiettivi formativi e/o alle Priorita' del RAV;"
+  ]
+ },
+ "curricolo/09": {
+  "obbligatori": [
+   "Nella voce Valutazione, continuità e orientamento il campo \"Criteri e modalità per la valutazione\" è obbligatorio.",
+   "Nella voce Valutazione, continuità e orientamento il campo \"Continuità e strategie di orientamento formativo e lavorativo\" è obbligatorio."
+  ]
+ },
+ "curricolo/15/azione": {
+  "obbligatori": [
+   "Il campo Titolo dell'azione è obbligatorio;",
+   "Il campo Descrizione dell'azione è obbligatorio;",
+   "Collegare almeno una metodologia specifica per l'insegnamento;"
+  ]
+ },
+ "curricolo/16/modulo": {
+  "obbligatori": [
+   "Il campo Attività previste all'interno del modulo di orientamento formativo è obbligatorio;"
+  ]
+ },
+ "curricolo/scheda-attivita": {
+  "obbligatori": [
+   "Inserire il titolo dell'attività;",
+   "Inserire la classe;",
+   "Inserire la descrizione sintetica;",
+   "Inserire i risultati attesi;"
+  ]
+ },
+ "home/gestione @ pannello Approva e pubblica": {
+  "obbligatori": [
+   "Per poter pubblicare il PTOF è necessario compilare tutti i campi previsti"
+  ]
+ },
+ "home/gestione @ pannello Genera PTOF": {
+  "obbligatori": [
+   "E' necessario pubblicare almeno una sottosezione per confermare il formato"
+  ]
+ },
+ "modello-organizzativo/02": {
+  "obbligatori": [
+   "Togliendo la selezione del gruppo vengono cancellate tutte le sue righe. Si conferma?"
+  ]
+ },
+ "modello-organizzativo/02 @ riga del funzionigramma": {
+  "obbligatori": [
+   "Il campo Ruoli/organismo è obbligatorio",
+   "Il campo N. unità attive è obbligatorio",
+   "Il campo Funzioni è obbligatorio",
+   "Il campo Compiti principali è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/02 @ riga dell'organico": {
+  "obbligatori": [
+   "Il campo Classe di concorso è obbligatorio",
+   "Il campo N. Unità attive è obbligatorio",
+   "Il campo Descrizione è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/02 @ riga nuova del funzionigramma": {
+  "obbligatori": [
+   "Il campo Ruoli/organismo è obbligatorio",
+   "Il campo N. unità attive è obbligatorio",
+   "Il campo Funzioni è obbligatorio",
+   "Il campo Compiti principali è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/02 @ riga nuova dell'organico": {
+  "obbligatori": [
+   "Il campo Ordine scuola è obbligatorio",
+   "Il campo Classe di concorso è obbligatorio",
+   "Il campo N. Unità attive è obbligatorio",
+   "Il campo Descrizione è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/03 @ responsabile d'ufficio": {
+  "obbligatori": [
+   "Il campo Funzioni è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/03 @ responsabile d'ufficio nuovo": {
+  "obbligatori": [
+   "Il campo Responsabile/Ufficio è obbligatorio",
+   "Il campo Funzioni è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/03 @ servizio offerto nuovo": {
+  "obbligatori": [
+   "Il campo Servizio offerto è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/04/rete": {
+  "obbligatori": [
+   "Il campo Denominazione della Rete è obbligatorio;",
+   "Selezionare almeno un'elemento nella sezione Finalita' del protocollo/dell'accordo di rete/della convenzione prevista",
+   "Selezionare un Soggetto coinvolto;",
+   "Selezionare un Ruolo assunto dalla scuola;"
+  ]
+ },
+ "modello-organizzativo/04/rete#nuovo": {
+  "obbligatori": [
+   "Il campo Denominazione della Rete è obbligatorio;",
+   "Selezionare almeno un'elemento nella sezione Finalita' del protocollo/dell'accordo di rete/della convenzione prevista",
+   "Selezionare un Soggetto coinvolto;",
+   "Selezionare un Ruolo assunto dalla scuola;"
+  ]
+ },
+ "modello-organizzativo/05/attivita": {
+  "obbligatori": [
+   "Il campo Titolo è obbligatorio",
+   "Il campo Descrizione dell'attività di formazione è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/05/attivita#nuovo": {
+  "obbligatori": [
+   "Il campo Titolo è obbligatorio",
+   "Il campo Descrizione dell'attività di formazione è obbligatorio"
+  ]
+ },
+ "modello-organizzativo/06/attivita": {
+  "obbligatori": [
+   "Il campo Titolo è obbligatorio",
+   "Il campo Descrizione dell'attività di formazione è obbligatorio"
+  ]
+ },
+ "scelte-strategiche/04": {
+  "obbligatori": [
+   "Attenzione, \"Motivazione percorsi scelti\" è un campo obbligatorio."
+  ]
+ },
+ "scelte-strategiche/04/attivita": {
+  "obbligatori": [
+   "Il campo Titolo Attività è obbligatorio;",
+   "Il campo Descrizione Attività è obbligatorio;",
+   "Il campo Risultati attesi è obbligatorio;"
+  ]
+ },
+ "scelte-strategiche/04/attivita#nuovo": {
+  "obbligatori": [
+   "Il campo Titolo Attività è obbligatorio;",
+   "Il campo Descrizione Attività è obbligatorio;",
+   "Il campo Risultati attesi è obbligatorio;"
+  ]
+ },
+ "scelte-strategiche/04/percorso": {
+  "obbligatori": [
+   "Il campo Titolo del percorso è obbligatorio;",
+   "Il percorso deve essere collegato almeno ad una coppia priorità-traguardo;",
+   "Indicare se il percorso è stato aggiornato;"
+  ]
+ },
+ "scelte-strategiche/04/percorso#nuovo": {
+  "obbligatori": [
+   "Il campo Titolo del percorso è obbligatorio;",
+   "Il percorso deve essere collegato almeno ad una coppia priorità-traguardo;",
+   "Il percorso deve essere collegato almeno ad un obiettivo di processo;"
+  ]
+ },
+ "scelte-strategiche/05/area-05": {
+  "obbligatori": [
+   "\"Titolo\" è un campo obbligatorio.",
+   "\"Descrizione sintetica delle attività innovative che si intendono realizzare\" è un campo obbligatorio."
+  ]
+ }
+}

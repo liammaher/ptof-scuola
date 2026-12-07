@@ -1,0 +1,41 @@
+{
+ "azioni": [
+  {
+   "path": "/home",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:45:05.183Z",
+ "fp": "6986762b4bf81d7e",
+ "fpScuola": true,
+ "key": "home/storico-piano",
+ "menu": "home",
+ "nascosti": [
+  "numeroVersionePtof",
+  "periodoAnnoScolasticoScuola",
+  "periodoAnnoScolasticoTriennio"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Triennio di riferimento",
+    "Anno di compilazione",
+    "Anno di riferimento",
+    "Data pubblicazione",
+    "Versione",
+    "Scarica"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

@@ -1,0 +1,267 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Risorse professionali interne coinvolte"
+  },
+  {
+   "guard": "button \"Aggiungi rapporto con soggetti interni\"",
+   "t": "Aggiungi rapporto con soggetti interni"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "checkbox",
+   "l": "Partecipazione a GLI",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "checkbox",
+   "l": "Rapporti con famiglie",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "checkbox",
+   "l": "Attività individualizzate e di piccolo gruppo",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "checkbox",
+   "l": "Attività laboratoriali integrate (classi aperte, laboratori, ecc.)",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "checkbox",
+   "l": "Docenti di sostegno",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti di sostegno",
+   "js": true,
+   "k": "text",
+   "l": "Docenti di sostegno",
+   "max": 60,
+   "n": "risorseInterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti curriculari (Coordinatori di classe e simili)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Tutoraggio alunni",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti curriculari (Coordinatori di classe e simili)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progetti didattico-educativi a prevalente tematica inclusiva",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti curriculari (Coordinatori di classe e simili)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Docenti curriculari (Coordinatori di classe e simili)",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Docenti curriculari (Coordinatori di classe e simili)",
+   "js": true,
+   "k": "text",
+   "l": "Docenti curriculari (Coordinatori di classe e simili)",
+   "max": 60,
+   "n": "risorseInterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Assistente Educativo Culturale (AEC)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Attività laboratoriali integrate (classi aperte, laboratori protetti, ecc.)",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Assistente Educativo Culturale (AEC)",
+   "js": true,
+   "k": "checkbox",
+   "l": "Assistente Educativo Culturale (AEC)",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Assistente Educativo Culturale (AEC)",
+   "js": true,
+   "k": "text",
+   "l": "Assistente Educativo Culturale (AEC)",
+   "max": 60,
+   "n": "risorseInterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Assistenti alla comunicazione",
+   "js": true,
+   "k": "checkbox",
+   "l": "Assistenti alla comunicazione",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Assistenti alla comunicazione",
+   "js": true,
+   "k": "text",
+   "l": "Assistenti alla comunicazione",
+   "max": 60,
+   "n": "risorseInterne.lista[].descr"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Personale ATA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Assistenza alunni disabili",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Personale ATA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Progetti di inclusione/laboratori integrati",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Personale ATA",
+   "js": true,
+   "k": "checkbox",
+   "l": "Personale ATA",
+   "n": "risorseInterne.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Personale ATA",
+   "js": true,
+   "k": "text",
+   "l": "Personale ATA",
+   "max": 60,
+   "n": "risorseInterne.lista[].descr"
+  }
+ ],
+ "crawled": "2026-12-05T19:47:34.643Z",
+ "fp": "2230ef321eb98ddf",
+ "fpScuola": true,
+ "key": "curricolo/09/risorse-interne",
+ "limiti": [
+  "maxlength=\"60"
+ ],
+ "menu": "curricolo",
+ "nascosti": [
+  "risorseInterne.lista[].codTip",
+  "risorseInterne.lista[].descr",
+  "risorseInterne.lista[].groupCod",
+  "risorseInterne.lista[].groupDesc",
+  "risorseInterne.lista[].progrCustom",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglio/09/risorseInterne"
+}

@@ -1,0 +1,88 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "modello-organizzativo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "d": "progrete",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "progrete-elimina",
+   "guard": "delete button (elimina)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "progrete",
+   "guard": "button \"Aggiungi Rete/convenzione\"",
+   "t": "Aggiungi Rete/convenzione"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:45:28.962Z",
+ "fp": "5f72cf1ccdec15e8",
+ "fpScuola": true,
+ "key": "modello-organizzativo/04",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "progRete",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Elenco Reti e convenzioni",
+    "Reti e convenzioni totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

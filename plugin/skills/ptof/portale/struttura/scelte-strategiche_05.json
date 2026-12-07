@@ -1,0 +1,113 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "d": "dettaglio codarea progarea",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "codarea prgarea",
+   "guard": "delete button (openDialogDeleteArea)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "dettaglio codarea progarea",
+   "guard": "button \"Aggiungi un'area di innovazione\"",
+   "t": "Aggiungi un'area di innovazione"
+  },
+  {
+   "d": "bloccocurrent prgid",
+   "guard": "delete button (openDialogDeletePrj)",
+   "t": "fa fa-trash"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "delete button (btn btn-primary btn-elimina-prj)",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#bloccoPrjUte-X",
+   "g": "Possibili aree di innovazione",
+   "k": "checkbox",
+   "l": "Principali elementi di innovazione",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "blk": "#bloccoPrjUte-X",
+   "g": "Possibili aree di innovazione",
+   "id": "textBoxPrj",
+   "js": true,
+   "k": "text",
+   "l": "Principali elementi di innovazione",
+   "max": 60,
+   "n": "textBoxPrj"
+  }
+ ],
+ "crawled": "2026-12-05T19:42:32.594Z",
+ "fp": "599ac2905256b18c",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "checkBoxPrj",
+  "desTesParLib",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "(dato della scuola)",
+    ""
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

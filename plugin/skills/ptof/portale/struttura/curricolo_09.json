@@ -1,0 +1,687 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "curricolo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Analisi del contesto per realizzare l'inclusione scolastica"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "IMPORTA PUNTI DI FORZA E PUNTI DI DEBOLEZZA DAL RAV"
+  },
+  {
+   "t": "Composizione del gruppo di lavoro per l'inclusione (GLI)"
+  },
+  {
+   "guard": "delete button (btn-remove-custom)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi altro\"",
+   "t": "Aggiungi altro"
+  },
+  {
+   "t": "Definizione dei progetti individuali"
+  },
+  {
+   "t": "Modalità di coinvolgimento delle famiglie"
+  },
+  {
+   "t": "Risorse professionali interne coinvolte"
+  },
+  {
+   "d": "action",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "t": "Rapporti con soggetti esterni"
+  },
+  {
+   "t": "Valutazione, continuità e orientamento"
+  },
+  {
+   "t": "Principali interventi di miglioramento della qualità dell'in"
+  },
+  {
+   "d": "attivita",
+   "guard": "opens a new empty item",
+   "t": "Aggiungi attività"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "t": "Piano Annuale per l'Inclusione"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista0.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Dirigente scolastico",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista1.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Docenti curricolari",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista2.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Docenti di sostegno",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista3.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Personale ATA",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista4.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Specialisti ASL",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista5.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Associazioni",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista6.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Famiglie",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "id": "compGruppoLav.lista7.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Studenti",
+   "n": "compGruppoLav.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "k": "checkbox",
+   "l": "Referente per l'inclusione d'Istituto",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "blk": "#collapse-2",
+   "g": "Composizione del gruppo di lavoro per l'inclusione (GLI)",
+   "k": "checkbox",
+   "l": "Funzioni strumentali",
+   "n": "",
+   "v": "on"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Processo di definizione dei Piani Educativi Individualizzati (PEI)",
+   "id": "desPiaEduInd",
+   "js": true,
+   "k": "textarea",
+   "l": "Processo di definizione dei Piani Educativi Individualizzati (PEI)",
+   "n": "desPiaEduInd"
+  },
+  {
+   "blk": "#collapse-3",
+   "g": "Soggetti coinvolti nella definizione dei PEI:",
+   "id": "desSogPei",
+   "js": true,
+   "k": "textarea",
+   "l": "Soggetti coinvolti nella definizione dei PEI",
+   "n": "desSogPei"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Ruolo della famiglia",
+   "id": "desRuoFam",
+   "js": true,
+   "k": "textarea",
+   "l": "Ruolo della famiglia",
+   "n": "desRuoFam"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Modalità di rapporto scuola-famiglia",
+   "id": "rapportoScuolaFamiglia.lista0.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Informazione-formazione su genitorialità e psicopedagogia dell'età evolutiva",
+   "n": "rapportoScuolaFamiglia.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Modalità di rapporto scuola-famiglia",
+   "id": "rapportoScuolaFamiglia.lista1.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Coinvolgimento in progetti di inclusione",
+   "n": "rapportoScuolaFamiglia.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Modalità di rapporto scuola-famiglia",
+   "id": "rapportoScuolaFamiglia.lista2.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Coinvolgimento in attività di promozione della comunità educante",
+   "n": "rapportoScuolaFamiglia.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Modalità di rapporto scuola-famiglia",
+   "id": "rapportoScuolaFamiglia.lista3.checked1",
+   "js": true,
+   "k": "checkbox",
+   "l": "Modalità di rapporto scuola-famiglia",
+   "n": "rapportoScuolaFamiglia.lista[].checked",
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-4",
+   "g": "Modalità di rapporto scuola-famiglia",
+   "id": "rapportoScuolaFamiglia.lista3.descr",
+   "js": true,
+   "k": "text",
+   "l": "Modalità di rapporto scuola-famiglia",
+   "max": 60,
+   "n": "rapportoScuolaFamiglia.lista[].descr"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Criteri e modalità per la valutazione *",
+   "id": "desCriVal",
+   "js": true,
+   "k": "textarea",
+   "l": "Criteri e modalità per la valutazione",
+   "n": "desCriVal",
+   "req": true
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Continuità e strategie di orientamento formativo e lavorativo *",
+   "id": "desStrOriFor",
+   "js": true,
+   "k": "textarea",
+   "l": "Continuità e strategie di orientamento formativo e lavorativo",
+   "n": "desStrOriFor",
+   "req": true
+  },
+  {
+   "blk": "#collapse-pai",
+   "g": "Piano Annuale per l'Inclusione",
+   "id": "pai-si",
+   "js": true,
+   "k": "radio",
+   "l": "Sì",
+   "n": "flgPiaAnnIcl",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-pai",
+   "g": "Piano Annuale per l'Inclusione",
+   "id": "pai-no",
+   "js": true,
+   "k": "radio",
+   "l": "No",
+   "n": "flgPiaAnnIcl",
+   "v": "N"
+  },
+  {
+   "k": "richtext",
+   "l": "Analisi del contesto per realizzare l'inclusione scolastica RAV Estrazione dati: novembre 2026 - RAV 2026/27",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Piano Annuale per l'Inclusione",
+   "n": "summernote-pai"
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": ""
+  }
+ ],
+ "crawled": "2026-12-05T19:47:31.905Z",
+ "fp": "b83e850bf67b821c",
+ "fpScuola": true,
+ "key": "curricolo/09",
+ "menu": "curricolo",
+ "nascosti": [
+  "_compGruppoLav.lista[].checked",
+  "_rapportoScuolaFamiglia.lista[].checked",
+  "compGruppoLav.lista[].checked",
+  "compGruppoLav.lista[].codTip",
+  "compGruppoLav.lista[].descr",
+  "compGruppoLav.lista[].groupCod",
+  "compGruppoLav.lista[].groupDesc",
+  "compGruppoLav.lista[].progrCustom",
+  "desAttInc",
+  "desEveApp",
+  "desPiaAnnIcl",
+  "rapportoScuolaFamiglia.lista[].codTip",
+  "rapportoScuolaFamiglia.lista[].descr",
+  "rapportoScuolaFamiglia.lista[].groupCod",
+  "rapportoScuolaFamiglia.lista[].groupDesc",
+  "rapportoScuolaFamiglia.lista[].progrCustom",
+  "sel_INC",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index",
+ "voci": [
+  {
+   "k": "INC|001|1|1",
+   "l": "Curricolo d'istituto per competenze, ancorato al Profilo dello studente e alle Competenze chiave europee (Racc. UE 2018)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|2|1",
+   "l": "Curricolo verticale d'istituto (dai campi di esperienza alle discipline)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|3|1",
+   "l": "Curricolo di Educazione civica (L. 92/2019 e successive Linee guida) con quota oraria e docente coordinatore",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|4|1",
+   "l": "Curricolo digitale d'istituto (in coerenza con DigComp 2.2 / DigCompEdu)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|5|1",
+   "l": "Rubriche di valutazione condivise per competenze, per dipartimento/interclasse/intersezione",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|6|1",
+   "l": "Prove comuni per classi parallele in ingresso, intermedie e finali",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|7|1",
+   "l": "Adozione di pratiche di valutazione formativa e feedback continuo",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|8|1",
+   "l": "Certificazione delle competenze al termine del primo ciclo / dell'obbligo di istruzione",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|9|1",
+   "l": "Curriculum dello studente e valorizzazione delle esperienze extrascolastiche",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|10|1",
+   "l": "Analisi degli esiti delle prove INVALSI in sede di NIV/dipartimenti e ricaduta sulla progettazione",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|001|11|1",
+   "l": "Monitoraggio della varianza tra classi e dentro le classi",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|1|1",
+   "l": "Piani Educativi Individualizzati (PEI) su modello nazionale, secondo il profilo di funzionamento ICF (D.Lgs. 66/2017)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|2|1",
+   "l": "Piani Didattici Personalizzati (PDP) per DSA (L. 170/2010) e per altri BES (Dir. 27/12/2012 - C.M. 8/2013)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|3|1",
+   "l": "Piano per l'Inclusione (PI) annuale e Gruppo di Lavoro per l'Inclusione (GLI)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|4|1",
+   "l": "GLO per ciascun alunno con disabilità",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|5|1",
+   "l": "Attività per gruppi di livello, gruppi di compito, gruppi elettivi",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|6|1",
+   "l": "Didattica differenziata su compiti a difficoltà graduata / tiering",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|7|1",
+   "l": "Percorsi di recupero, consolidamento e potenziamento in itinere",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|8|1",
+   "l": "Sportello didattico / help desk disciplinare",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|9|1",
+   "l": "Pausa didattica programmata dopo gli scrutini intermedi",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|10|1",
+   "l": "Corsi di recupero estivi e verifiche per il saldo del debito formativo",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|11|1",
+   "l": "Utilizzo dell'organico dell'autonomia (docenti di potenziamento) per attività di personalizzazione",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|12|1",
+   "l": "Compresenze e co-teaching programmati",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|13|1",
+   "l": "Percorsi individualizzati per alunni con frequenza irregolare o rientranti da lunghe assenze",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|14|1",
+   "l": "Istruzione domiciliare e servizio di scuola in ospedale",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|15|1",
+   "l": "Percorsi personalizzati per studenti-atleti di alto livello (D.M. 279/2018)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|002|16|1",
+   "l": "Progetto \"Studente in mobilità internazionale\" (accoglienza/rientro, riconoscimento crediti)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|1|1",
+   "l": "Protocollo di accoglienza per alunni con disabilità, DSA, BES",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|2|1",
+   "l": "Protocollo di accoglienza per alunni con background migratorio e per neoarrivati (NAI)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|3|1",
+   "l": "Protocollo per alunni adottati (Linee di indirizzo MIUR 2014)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|4|1",
+   "l": "Protocollo per alunni in affido, in comunità, con genitori detenuti",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|5|1",
+   "l": "Laboratori di italiano L2 (livelli A1-B1) e mediazione linguistico-culturale",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|6|1",
+   "l": "Classi aperte per Italiano L2",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|7|1",
+   "l": "Attività di cooperative learning a classi aperte/ gruppi elettivi/gruppo classe",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|8|1",
+   "l": "Peer Tutoring per attività strutturate e attività di progetti di istituto",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|9|1",
+   "l": "Attività laboratoriali integrate",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|10|1",
+   "l": "Attività per gruppi di livello, di compito ed elettivi; didattica differenziata su compiti a difficoltà graduata",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|11|1",
+   "l": "Attività di flessibilità organizzativa per consentire azioni didattiche di potenziamento e recupero",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "INC|003|12|1",
+   "l": "Attenzione agli alunni con patologie croniche; somministrazione farmaci a scuola",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|13|1",
+   "l": "Percorsi di educazione al rispetto e alle pari opportunità (L. 107/2015 art. 1 c. 16)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|14|1",
+   "l": "Utilizzo dell'Index for Inclusion / autovalutazione dell'inclusività",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|003|15|1",
+   "l": "Partecipazione degli alunni con disabilità ai viaggi di istruzione e alle attività didattiche senza l'intervento dei genitori",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|1|1",
+   "l": "Protocollo d'istituto per l'individuazione e la presa in carico degli alunni ad alto potenziale cognitivo / plusdotati (gifted)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|2|1",
+   "l": "PDP per plusdotazione (compattazione del curricolo, arricchimento, accelerazione)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|3|1",
+   "l": "Mentoring individuale con docente-referente per gli studenti ad alto potenziale",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|4|1",
+   "l": "Partecipazione a competizioni, gare e olimpiadi disciplinari (matematica, fisica, scienze, informatica, italiano, lingue, filosofia, statist",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|5|1",
+   "l": "Partecipazione a certamina, debate, Model UN, hackathon",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|6|1",
+   "l": "Albo delle eccellenze e valorizzazione dei risultati (D.Lgs. 262/2007)",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|7|1",
+   "l": "Percorsi di eccellenza in raccordo con Università, ITS Academy, enti di ricerca",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|8|1",
+   "l": "Corsi di preparazione ai test di ammissione universitari",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|9|1",
+   "l": "Valorizzazione dei talenti nel Curriculum dello studente / portfolio delle competenze",
+   "tipo": "A"
+  },
+  {
+   "k": "INC|004|10|1",
+   "l": "Attività di flessibilità organizzativa volte alla personalizzazione dell'insegnamento per la valorizzazione dei talenti",
+   "lista": true,
+   "tipo": "C"
+  },
+  {
+   "k": "INC|004|11|1",
+   "l": "Percorsi di preparazione alle certificazioni linguistiche (Cambridge, Trinity, DELF, DELE, Goethe) e informatiche (ICDL/EIPASS)",
+   "tipo": "A"
+  }
+ ]
+}

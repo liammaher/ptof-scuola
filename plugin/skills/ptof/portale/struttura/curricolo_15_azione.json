@@ -1,0 +1,216 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Ordine",
+   "js": true,
+   "k": "radio",
+   "l": "Scuola infanzia",
+   "n": "radioCodOrdScu",
+   "v": "-A"
+  },
+  {
+   "g": "* Ordine",
+   "js": true,
+   "k": "radio",
+   "l": "Scuola Primaria",
+   "n": "radioCodOrdScu",
+   "v": "-E"
+  },
+  {
+   "g": "* Ordine",
+   "js": true,
+   "k": "radio",
+   "l": "Scuola Secondaria I grado",
+   "n": "radioCodOrdScu",
+   "v": "-M"
+  },
+  {
+   "g": "* Titolo dell'azione",
+   "js": true,
+   "k": "text",
+   "l": "Titolo dell'azione",
+   "max": 500,
+   "n": "titolo",
+   "req": true
+  },
+  {
+   "g": "* Indicare il collegamento con una o più metodologie specifiche per l'insegnamento e un apprendiment",
+   "js": true,
+   "k": "checkbox",
+   "l": "",
+   "n": "listaMetodologie[].flagHasScuola",
+   "righe": [
+    "Predisporre un ambiente stimolante e incoraggiante, che consenta ai bambini di effettuare attività di esplorazione via via più articolate, p",
+    "Valorizzare l'innato interesse per il mondo circostante che si sviluppa a partire dal desiderio e dalla curiosità dei bambini di conoscere o",
+    "Organizzare attività di manipolazione, con le quali i bambini esplorano il funzionamento delle cose, ricercano i nessi causa-effetto e speri",
+    "Esplorare in modo olistico, con un coinvolgimento intrecciato dei diversi canali sensoriali e con un interesse aperto e multidimensionale pe",
+    "Creare occasioni per scoprire, toccando, smontando, costruendo, ricostruendo e affinando i propri gesti, funzioni e possibili usi di macchin",
+    "Insegnare attraverso l’esperienza",
+    "Utilizzare la tecnologia in modo critico e creativo",
+    "Favorire la didattica inclusiva",
+    "Promuovere la creatività e la curiosità",
+    "Sviluppare l’autonomia degli alunni",
+    "Utilizzare attività laboratoriali"
+   ],
+   "v": "true"
+  },
+  {
+   "g": "* Indicare il collegamento con una o più metodologie specifiche per l'insegnamento e un apprendiment",
+   "js": true,
+   "k": "text",
+   "l": "Predisporre un ambiente stimolante e incoraggiante, che consenta ai bambini di effettuare attività di esplorazione via via più articolate, p",
+   "max": 256,
+   "n": "listaMetodologie[].descrizioneAltro"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione dell'azione",
+   "n": "summernoteDescrizione",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Obiettivi di apprendimento per la valutazione delle competenze STEM",
+   "n": "summernoteObiettivi"
+  }
+ ],
+ "crawled": "2026-12-05T20:57:59.510Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "d8a9c1b643c83b2f",
+ "fpScuola": true,
+ "key": "curricolo/15/azione",
+ "menu": "curricolo",
+ "nascosti": [
+  "codOrdScu",
+  "descrizione",
+  "listaMetodologie[].codOrdScu",
+  "listaMetodologie[].descrizione",
+  "listaMetodologie[].progressivo",
+  "obiettivi",
+  "ordine[].codice",
+  "ordine[].descrizione",
+  "prgAzione",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Predisporre un ambiente stimolante e incoraggiante, che cons",
+    ""
+   ]
+  }
+ ],
+ "titolo": "STEM/STEAM",
+ "url": "/PTOF/curricolo/dettaglioprincipale/azioni-stem/CODICE/ordine/-A/azione/1"
+}

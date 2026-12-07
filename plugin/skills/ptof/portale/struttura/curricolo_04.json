@@ -1,0 +1,515 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "curricolo/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Curricolo di scuola"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Curricolo dell'insegnamento trasversale di educazione civica"
+  },
+  {
+   "t": "Scuola primaria"
+  },
+  {
+   "t": "COSTITUZIONE"
+  },
+  {
+   "t": "SVILUPPO ECONOMICO E SOSTENIBILITÀ"
+  },
+  {
+   "t": "CITTADINANZA DIGITALE"
+  },
+  {
+   "t": "Sviluppare atteggiamenti e adottare comportamenti fondati su"
+  },
+  {
+   "d": "dettaglioobiettivo ciclo nucleo traguardo obiettivo",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "ciclo nucleo traguardo obiettivo-elimina",
+   "guard": "delete button (elimina eliminaObiettivo)",
+   "t": "fa fa-trash"
+  },
+  {
+   "t": "Interagire correttamente con le istituzioni nella vita quoti"
+  },
+  {
+   "t": "Rispettare le regole e le norme che governano la democrazia,"
+  },
+  {
+   "t": "Sviluppare atteggiamenti e comportamenti responsabili volti"
+  },
+  {
+   "t": "Comprendere l'importanza della crescita economica e del lavo"
+  },
+  {
+   "t": "Comprendere le cause dei cambiamenti climatici, gli effetti"
+  },
+  {
+   "t": "Maturare scelte e condotte di tutela dei beni materiali e im"
+  },
+  {
+   "t": "Maturare scelte e condotte di tutela del risparmio e assicur"
+  },
+  {
+   "t": "Maturare scelte e condotte di contrasto all'illegalità."
+  },
+  {
+   "t": "Sviluppare la capacità di accedere alle informazioni, alle f"
+  },
+  {
+   "t": "Interagire con gli altri attraverso le tecnologie digitali c"
+  },
+  {
+   "t": "Gestire l'identità digitale e i dati della rete, salvaguarda"
+  },
+  {
+   "t": "Scuola secondaria di I grado"
+  },
+  {
+   "t": "Iniziative di sensibilizzazione alla cittadinanza responsabi"
+  },
+  {
+   "d": "dettaglioiniziativa prginiziativa",
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "d": "idinz-elimina",
+   "guard": "delete button (elimina eliminaIniziativa)",
+   "t": "fa fa-trash"
+  },
+  {
+   "d": "dettaglioiniziativa prginiziativa",
+   "guard": "button \"AGGIUNGI INIZIATIVA\"",
+   "t": "AGGIUNGI INIZIATIVA"
+  },
+  {
+   "t": "Eventuali aspetti qualificanti del curricolo"
+  },
+  {
+   "guard": "button \"Aggiungi sezione\"",
+   "t": "Aggiungi sezione"
+  },
+  {
+   "guard": "delete button (btn-elimina-dati btn btn-danger pull-right)",
+   "t": "Elimina"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "save or delete button",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Scuola Primaria",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Scuola Primaria",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Nuclei concettuali",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Nuclei concettuali",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Scuola Secondaria I grado",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "N"
+  },
+  {
+   "blk": "#collapse-1",
+   "g": "* Monte ore annuale",
+   "k": "radio",
+   "l": "Scuola Secondaria I grado",
+   "n": "listaCicli[].listaMonteOre[].flgMntMag33",
+   "v": "S"
+  },
+  {
+   "k": "richtext",
+   "l": "Curricolo di scuola",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Curricolo verticale",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Proposta formativa per lo sviluppo delle competenze trasversali",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Curricolo delle competenze chiave di cittadinanza",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Utilizzo della quota di autonomia",
+   "n": ""
+  },
+  {
+   "k": "richtext",
+   "l": "Attività di Ed. Civica a seguito di Sanzioni Disciplinari",
+   "n": ""
+  }
+ ],
+ "crawled": "2026-12-05T19:42:07.781Z",
+ "fp": "80c3c818f2289d02",
+ "fpScuola": true,
+ "key": "curricolo/04",
+ "limiti": [
+  "maxlength=\"60"
+ ],
+ "menu": "curricolo",
+ "nascosti": [
+  "codiceCiclo",
+  "codiceNucleo",
+  "codiceObiettivo",
+  "codiceTraguardo",
+  "listaCicli[].codice",
+  "listaCicli[].descrizione",
+  "listaCicli[].listaMonteOre[].codOrdScu",
+  "listaCicli[].listaMonteOre[].numAnnCor",
+  "listaObiettivi[].obiettivi",
+  "listaObiettivi[].value",
+  "prg",
+  "standardArea.downList.lista[].codKeyPag",
+  "standardArea.downList.lista[].codSez",
+  "standardArea.downList.lista[].codSezPag",
+  "standardArea.downList.lista[].codSotSez",
+  "standardArea.downList.lista[].custom",
+  "standardArea.downList.lista[].desTesParLib",
+  "standardArea.downList.lista[].desTitSez",
+  "standardArea.downList.lista[].keyCode",
+  "standardArea.downList.lista[].perAnnScoPle",
+  "standardArea.downList.lista[].prgSezPag",
+  "standardArea.downList.lista[].statoRecord",
+  "standardArea.downList.lista[].tableCode",
+  "standardArea.upList.lista[].codKeyPag",
+  "standardArea.upList.lista[].codSez",
+  "standardArea.upList.lista[].codSezPag",
+  "standardArea.upList.lista[].codSotSez",
+  "standardArea.upList.lista[].custom",
+  "standardArea.upList.lista[].desTesParLib",
+  "standardArea.upList.lista[].desTitSez",
+  "standardArea.upList.lista[].keyCode",
+  "standardArea.upList.lista[].perAnnScoPle",
+  "standardArea.upList.lista[].prgSezPag",
+  "standardArea.upList.lista[].statoRecord",
+  "standardArea.upList.lista[].tableCode",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "#.",
+    "(dato della scuola)",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Elenco iniziative di sensibilizzazione *",
+    "Iniziative totali: #"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

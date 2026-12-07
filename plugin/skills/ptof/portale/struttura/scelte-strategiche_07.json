@@ -1,0 +1,193 @@
+{
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scelte-strategiche/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Progetti dell'istituzione scolastica"
+  },
+  {
+   "d": "dettaglio prg lin",
+   "t": "Seleziona per inserire il progetto nel PTOF da pubblicare"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "path scelte-strategiche/eliminaSottosezione/07",
+   "mod": 1,
+   "path": "scelte-strategiche/eliminaSottosezione/<n>",
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Progetti dell'istituzione scolastica",
+   "k": "checkbox",
+   "l": "Pubblica nel PTOF",
+   "n": "lineeInvestimento[].listaProgetti[].flagHasScuola",
+   "v": "true"
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernoteSottosezione"
+  }
+ ],
+ "crawled": "2026-12-05T20:56:47.685Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "c3a5cc5e5a5d6367",
+ "fpScuola": true,
+ "key": "scelte-strategiche/07",
+ "menu": "scelte-strategiche",
+ "nascosti": [
+  "desTesParLib",
+  "lineeInvestimento[].codiceLinea",
+  "lineeInvestimento[].descrizioneLinea",
+  "lineeInvestimento[].listaProgetti[].codLinInv",
+  "lineeInvestimento[].listaProgetti[].codiceTitoloAvviso",
+  "lineeInvestimento[].listaProgetti[].dataFinePrevistaStr",
+  "lineeInvestimento[].listaProgetti[].dataInizioPrevistaStr",
+  "lineeInvestimento[].listaProgetti[].desProgetto",
+  "lineeInvestimento[].listaProgetti[].desRisultatiAttesi",
+  "lineeInvestimento[].listaProgetti[].desRisultatiRaggiunti",
+  "lineeInvestimento[].listaProgetti[].desTitoloAvviso",
+  "lineeInvestimento[].listaProgetti[].desTitoloProgetto",
+  "lineeInvestimento[].listaProgetti[].impFinanziamentoAutorizzato",
+  "lineeInvestimento[].listaProgetti[].impFinanziamentoAutorizzatoStr",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].descrizioneTarget",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].risultatoAtteso",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].risultatoRaggiunto",
+  "lineeInvestimento[].listaProgetti[].listaTarget[].unitaMisura",
+  "lineeInvestimento[].listaProgetti[].numPgtIstSco",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Titolo progetto",
+    "Riferimento avviso/decreto",
+    "Data inizio prevista",
+    "Data fine prevista",
+    "Pubblica nel PTOF",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Titolo progetto",
+    "Riferimento avviso/decreto",
+    "Data inizio prevista",
+    "Data fine prevista",
+    "Pubblica nel PTOF",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Titolo progetto",
+    "Riferimento avviso/decreto",
+    "Data inizio prevista",
+    "Data fine prevista",
+    "Pubblica nel PTOF",
+    ""
+   ]
+  },
+  {
+   "col": [
+    "Titolo progetto",
+    "Riferimento avviso/decreto",
+    "Data inizio prevista",
+    "Data fine prevista",
+    "Pubblica nel PTOF",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Iniziative della scuola in relazione alla «Missione 1.4-Istruzione» del PNRR",
+ "url": "/PTOF/index"
+}

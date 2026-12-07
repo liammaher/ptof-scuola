@@ -1,0 +1,1176 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Risultati di sviluppo e apprendimento nella scuola dell’infa"
+  },
+  {
+   "t": "Risultati scolastici"
+  },
+  {
+   "t": "Risultati nelle prove standardizzate nazionali"
+  },
+  {
+   "t": "Risultati a distanza"
+  },
+  {
+   "t": "Esiti in termini di benessere a scuola"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "Agenda SUD/NORD",
+   "js": true,
+   "k": "text",
+   "l": "Titolo attività",
+   "max": 1000,
+   "n": "titolo",
+   "req": true
+  },
+  {
+   "g": "Agenda SUD/NORD",
+   "js": true,
+   "k": "text",
+   "l": "Classe",
+   "max": 1000,
+   "n": "classe",
+   "req": true
+  },
+  {
+   "g": "Agenda SUD/NORD",
+   "k": "text",
+   "l": "Destinatari",
+   "max": 1000,
+   "n": "destinatari"
+  },
+  {
+   "g": "Agenda SUD/NORD",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaObiettiviFormativi[].checked",
+   "righe": [
+    "1. · valorizzazione e potenziamento delle competenze linguistiche, con particolare riferimento all'italiano nonché alla lingua inglese e ad ",
+    "2. · potenziamento delle competenze matematico-logiche e scientifiche",
+    "3. · potenziamento delle competenze nella pratica e nella cultura musicali, nell'arte e nella storia dell'arte, nel cinema, nelle tecniche e",
+    "4. · sviluppo delle competenze in materia di cittadinanza attiva e democratica attraverso la valorizzazione dell'educazione interculturale e",
+    "5. · sviluppo di comportamenti responsabili ispirati alla conoscenza e al rispetto della legalità, della sostenibilità ambientale, dei beni ",
+    "6. · alfabetizzazione all'arte, alle tecniche e ai media di produzione e diffusione delle immagini",
+    "7. · potenziamento delle discipline motorie e sviluppo di comportamenti ispirati a uno stile di vita sano, con particolare riferimento all'a",
+    "8. · sviluppo delle competenze digitali degli studenti, con particolare riguardo al pensiero computazionale, all'utilizzo critico e consapev",
+    "9. · potenziamento delle metodologie laboratoriali e delle attività di laboratorio",
+    "10. · prevenzione e contrasto della dispersione scolastica, di ogni forma di discriminazione e del bullismo, anche informatico; potenziament",
+    "11. · valorizzazione della scuola intesa come comunità attiva, aperta al territorio e in grado di sviluppare e aumentare l'interazione con l",
+    "12. · apertura pomeridiana delle scuole e riduzione del numero di alunni e di studenti per classe o per articolazioni di gruppi di classi, a",
+    "13. · valorizzazione di percorsi formativi individualizzati e coinvolgimento degli alunni e degli studenti",
+    "14. · individuazione di percorsi e di sistemi funzionali alla premialità e alla valorizzazione del merito degli alunni e degli studenti",
+    "15. · definizione di un sistema di orientamento"
+   ],
+   "v": "true"
+  },
+  {
+   "blk": "#collapsePrt-0",
+   "g": "Priorità",
+   "k": "textarea",
+   "l": "",
+   "n": ""
+  },
+  {
+   "blk": "#collapsePrt-0",
+   "g": "Traguardi",
+   "k": "checkbox",
+   "l": "",
+   "n": "prioritaStrategiche.aree[].rows[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Traguardi",
+   "k": "textarea",
+   "l": "Risorse materiali necessarie",
+   "max": 1000,
+   "n": "risorseMateriali"
+  },
+  {
+   "g": "Traguardi",
+   "k": "textarea",
+   "l": "Risorse professionali",
+   "max": 1000,
+   "n": "risorseProfessionali"
+  },
+  {
+   "g": "Traguardi",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagPnrr",
+   "v": "S"
+  },
+  {
+   "g": "Traguardi",
+   "k": "radio",
+   "l": "No",
+   "n": "flagPnrr",
+   "v": "N"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Didattica laboratoriale (learning by doing)",
+   "n": "metodologieScelte",
+   "v": "MET|001|1"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Apprendimento cooperativo (cooperative learning)",
+   "n": "metodologieScelte",
+   "v": "MET|001|2"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Jigsaw / puzzle di gruppo",
+   "n": "metodologieScelte",
+   "v": "MET|001|3"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Peer tutoring",
+   "n": "metodologieScelte",
+   "v": "MET|001|4"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Peer education",
+   "n": "metodologieScelte",
+   "v": "MET|001|5"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Tutoring tra classi diverse (cross-age tutoring)",
+   "n": "metodologieScelte",
+   "v": "MET|001|6"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Flipped classroom (classe capovolta)",
+   "n": "metodologieScelte",
+   "v": "MET|001|7"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Problem solving",
+   "n": "metodologieScelte",
+   "v": "MET|001|8"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Problem posing",
+   "n": "metodologieScelte",
+   "v": "MET|001|9"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Inquiry Based Learning (apprendimento per scoperta/indagine)",
+   "n": "metodologieScelte",
+   "v": "MET|001|10"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Project Based Learning",
+   "n": "metodologieScelte",
+   "v": "MET|001|11"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Challenge Based Learning",
+   "n": "metodologieScelte",
+   "v": "MET|001|12"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Task Based Learning",
+   "n": "metodologieScelte",
+   "v": "MET|001|13"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Debate (argomentazione strutturata)",
+   "n": "metodologieScelte",
+   "v": "MET|001|14"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Role playing",
+   "n": "metodologieScelte",
+   "v": "MET|001|15"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Simulazione e giochi di simulazione",
+   "n": "metodologieScelte",
+   "v": "MET|001|16"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Gamification e game based learning",
+   "n": "metodologieScelte",
+   "v": "MET|001|17"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Escape room didattica",
+   "n": "metodologieScelte",
+   "v": "MET|001|18"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Webquest",
+   "n": "metodologieScelte",
+   "v": "MET|001|19"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Brainstorming",
+   "n": "metodologieScelte",
+   "v": "MET|001|20"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Mappe concettuali e mentali condivise",
+   "n": "metodologieScelte",
+   "v": "MET|001|21"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Circle time",
+   "n": "metodologieScelte",
+   "v": "MET|001|22"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Discussione guidata e conversazione clinica",
+   "n": "metodologieScelte",
+   "v": "MET|001|23"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Tinkering e making",
+   "n": "metodologieScelte",
+   "v": "MET|001|24"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Storytelling",
+   "n": "metodologieScelte",
+   "v": "MET|001|25"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Digital storytelling",
+   "n": "metodologieScelte",
+   "v": "MET|001|26"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Compiti di realtà e apprendimento situato",
+   "n": "metodologieScelte",
+   "v": "MET|001|27"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Case study (studio di caso)",
+   "n": "metodologieScelte",
+   "v": "MET|001|28"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Service learning",
+   "n": "metodologieScelte",
+   "v": "MET|001|29"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Outdoor education",
+   "n": "metodologieScelte",
+   "v": "MET|001|30"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Didattica per scenari (scenario based learning)",
+   "n": "metodologieScelte",
+   "v": "MET|001|31"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Apprendistato cognitivo (modeling, coaching, scaffolding, fading)",
+   "n": "metodologieScelte",
+   "v": "MET|001|32"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Didattica per concetti / per situazioni",
+   "n": "metodologieScelte",
+   "v": "MET|001|33"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Ricerca-azione",
+   "n": "metodologieScelte",
+   "v": "MET|001|34"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Learning by teaching (insegnare per apprendere)",
+   "n": "metodologieScelte",
+   "v": "MET|001|35"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Didattica narrativa",
+   "n": "metodologieScelte",
+   "v": "MET|001|36"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Didattica euristico-partecipativa",
+   "n": "metodologieScelte",
+   "v": "MET|001|37"
+  },
+  {
+   "g": "A. Metodologie attive e strategie didattiche",
+   "k": "checkbox",
+   "l": "Studio di ambiente e uscite sul territorio",
+   "n": "metodologieScelte",
+   "v": "MET|001|38"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Personalizzazione dei percorsi",
+   "n": "metodologieScelte",
+   "v": "MET|002|19"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Individualizzazione degli obiettivi",
+   "n": "metodologieScelte",
+   "v": "MET|002|1"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Didattica inclusiva e Universal Design for Learning (UDL)",
+   "n": "metodologieScelte",
+   "v": "MET|002|2"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Uso di mediatori didattici differenziati (attivi, iconici, analogici, simbolici)",
+   "n": "metodologieScelte",
+   "v": "MET|002|3"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Valorizzazione degli stili cognitivi e di apprendimento",
+   "n": "metodologieScelte",
+   "v": "MET|002|4"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Riferimento alle intelligenze multiple (Gardner)",
+   "n": "metodologieScelte",
+   "v": "MET|002|5"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Attenzione alla zona di sviluppo prossimale",
+   "n": "metodologieScelte",
+   "v": "MET|002|6"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Scaffolding e progressiva riduzione dell'aiuto",
+   "n": "metodologieScelte",
+   "v": "MET|002|7"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Sviluppo dell'autonomia e dell'imparare a imparare",
+   "n": "metodologieScelte",
+   "v": "MET|002|8"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Metacognizione e riflessione sul processo di apprendimento",
+   "n": "metodologieScelte",
+   "v": "MET|002|9"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Coinvolgimento degli alunni nella progettazione delle attività",
+   "n": "metodologieScelte",
+   "v": "MET|002|10"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Negoziazione degli obiettivi e patto formativo",
+   "n": "metodologieScelte",
+   "v": "MET|002|11"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Contratto formativo condiviso",
+   "n": "metodologieScelte",
+   "v": "MET|002|12"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Valorizzazione degli errori come risorsa di apprendimento",
+   "n": "metodologieScelte",
+   "v": "MET|002|13"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Attenzione alle preconoscenze e alle misconcezioni",
+   "n": "metodologieScelte",
+   "v": "MET|002|14"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Motivazione intrinseca e ancoraggio all'esperienza vissuta",
+   "n": "metodologieScelte",
+   "v": "MET|002|15"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Cura del clima relazionale e del benessere in classe",
+   "n": "metodologieScelte",
+   "v": "MET|002|16"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Educazione tra pari sui temi trasversali",
+   "n": "metodologieScelte",
+   "v": "MET|002|17"
+  },
+  {
+   "g": "B. Centralità dello studente e personalizzazione",
+   "k": "checkbox",
+   "l": "Percorsi di orientamento formativo",
+   "n": "metodologieScelte",
+   "v": "MET|002|18"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Uso delle TIC come supporto ordinario",
+   "n": "metodologieScelte",
+   "v": "MET|003|1"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "LIM / monitor interattivo",
+   "n": "metodologieScelte",
+   "v": "MET|003|2"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Piattaforme digitali e classi virtuali",
+   "n": "metodologieScelte",
+   "v": "MET|003|3"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Ambienti di scrittura e documenti collaborativi",
+   "n": "metodologieScelte",
+   "v": "MET|003|4"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "App e software specifici per la disciplina",
+   "n": "metodologieScelte",
+   "v": "MET|003|5"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Coding e pensiero computazionale",
+   "n": "metodologieScelte",
+   "v": "MET|003|6"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Robotica educativa",
+   "n": "metodologieScelte",
+   "v": "MET|003|7"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Realtà aumentata (AR)",
+   "n": "metodologieScelte",
+   "v": "MET|003|8"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Realtà virtuale (VR)",
+   "n": "metodologieScelte",
+   "v": "MET|003|9"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Stampa 3D e modellazione digitale",
+   "n": "metodologieScelte",
+   "v": "MET|003|10"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Podcast e produzioni audio",
+   "n": "metodologieScelte",
+   "v": "MET|003|11"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Video making e montaggio",
+   "n": "metodologieScelte",
+   "v": "MET|003|12"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Uso critico e consapevole dell'IA generativa",
+   "n": "metodologieScelte",
+   "v": "MET|003|13"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "BYOD (uso didattico dei dispositivi personali)",
+   "n": "metodologieScelte",
+   "v": "MET|003|14"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Educazione ai media e media literacy",
+   "n": "metodologieScelte",
+   "v": "MET|003|15"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Cittadinanza digitale e sicurezza in rete",
+   "n": "metodologieScelte",
+   "v": "MET|003|16"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Setting d'aula flessibile e modulare",
+   "n": "metodologieScelte",
+   "v": "MET|003|17"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Disposizione a isole / a ferro di cavallo",
+   "n": "metodologieScelte",
+   "v": "MET|003|18"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Aule tematiche e ambienti decentrati (laboratori, biblioteca, palestra, giardino)",
+   "n": "metodologieScelte",
+   "v": "MET|003|19"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Angoli attrezzati e spazi per il lavoro autonomo",
+   "n": "metodologieScelte",
+   "v": "MET|003|20"
+  },
+  {
+   "g": "C. Tecnologie, ambienti e setting",
+   "k": "checkbox",
+   "l": "Uso di spazi esterni alla scuola (musei, aziende, enti, associazioni)",
+   "n": "metodologieScelte",
+   "v": "MET|003|21"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Interdisciplinarità e trasversalità dei saperi",
+   "n": "metodologieScelte",
+   "v": "MET|004|1"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Curricolo verticale e continuità tra ordini di scuola",
+   "n": "metodologieScelte",
+   "v": "MET|004|2"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Codocenza e compresenza",
+   "n": "metodologieScelte",
+   "v": "MET|004|3"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Team teaching e programmazione condivisa",
+   "n": "metodologieScelte",
+   "v": "MET|004|4"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Gruppi eterogenei",
+   "n": "metodologieScelte",
+   "v": "MET|004|5"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Gruppi di livello",
+   "n": "metodologieScelte",
+   "v": "MET|004|6"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Classi aperte e gruppi elettivi",
+   "n": "metodologieScelte",
+   "v": "MET|004|7"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Didattica modulare e flessibilità oraria",
+   "n": "metodologieScelte",
+   "v": "MET|004|8"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Rotazione dei ruoli all'interno del gruppo",
+   "n": "metodologieScelte",
+   "v": "MET|004|9"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Alternanza di momenti individuali, in coppia, in piccolo e grande gruppo",
+   "n": "metodologieScelte",
+   "v": "MET|004|10"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Collaborazione con esperti esterni",
+   "n": "metodologieScelte",
+   "v": "MET|004|11"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Coinvolgimento delle famiglie",
+   "n": "metodologieScelte",
+   "v": "MET|004|12"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Reti di scuole e partenariati con il territorio",
+   "n": "metodologieScelte",
+   "v": "MET|004|13"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Raccordo con i traguardi delle Indicazioni Nazionali e le competenze chiave europee",
+   "n": "metodologieScelte",
+   "v": "MET|004|14"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Integrazione con l'Educazione civica",
+   "n": "metodologieScelte",
+   "v": "MET|004|15"
+  },
+  {
+   "g": "D. Organizzazione didattica",
+   "k": "checkbox",
+   "l": "Riferimento agli obiettivi dell'Agenda 2030",
+   "n": "metodologieScelte",
+   "v": "MET|004|16"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Valutazione autentica e per competenze",
+   "n": "metodologieScelte",
+   "v": "MET|005|1"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Valutazione formativa in itinere",
+   "n": "metodologieScelte",
+   "v": "MET|005|2"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Rubriche di valutazione condivise con gli alunni",
+   "n": "metodologieScelte",
+   "v": "MET|005|3"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Griglie di osservazione sistematica del processo",
+   "n": "metodologieScelte",
+   "v": "MET|005|4"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Autovalutazione dell'alunno",
+   "n": "metodologieScelte",
+   "v": "MET|005|5"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Valutazione tra pari",
+   "n": "metodologieScelte",
+   "v": "MET|005|6"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Feedback formativo continuo e descrittivo",
+   "n": "metodologieScelte",
+   "v": "MET|005|7"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Giudizi descrittivi e livelli di padronanza",
+   "n": "metodologieScelte",
+   "v": "MET|005|8"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Diario di bordo",
+   "n": "metodologieScelte",
+   "v": "MET|005|9"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Portfolio delle competenze",
+   "n": "metodologieScelte",
+   "v": "MET|005|10"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Certificazione delle competenze",
+   "n": "metodologieScelte",
+   "v": "MET|005|11"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Documentazione fotografica e multimediale del percorso",
+   "n": "metodologieScelte",
+   "v": "MET|005|12"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Restituzione e condivisione pubblica del prodotto finale",
+   "n": "metodologieScelte",
+   "v": "MET|005|13"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Monitoraggio e revisione in itinere della progettazione",
+   "n": "metodologieScelte",
+   "v": "MET|005|14"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Autovalutazione del docente sull'efficacia del percorso",
+   "n": "metodologieScelte",
+   "v": "MET|005|15"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Valutazione senza voto",
+   "n": "metodologieScelte",
+   "v": "MET|005|16"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagSvoltaInRete",
+   "v": "S"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "radio",
+   "l": "No",
+   "n": "flagSvoltaInRete",
+   "v": "N"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "retiCollegate"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagCollegataPdm",
+   "v": "S"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "radio",
+   "l": "No",
+   "n": "flagCollegataPdm",
+   "v": "N"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "percorsiCollegati"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Fondo FIS",
+   "n": "fondiScelti",
+   "v": "001"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "PON",
+   "n": "fondiScelti",
+   "v": "002"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "PNRR",
+   "n": "fondiScelti",
+   "v": "003"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Agenda SUD",
+   "n": "fondiScelti",
+   "v": "004"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Agenda Nord",
+   "n": "fondiScelti",
+   "v": "005"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Piano estate",
+   "n": "fondiScelti",
+   "v": "006"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "checkbox",
+   "l": "Attività realizzata con i seguenti fondi",
+   "n": "fondiScelti",
+   "v": "999"
+  },
+  {
+   "g": "E. Valutazione e documentazione",
+   "k": "text",
+   "l": "Attività realizzata con i seguenti fondi",
+   "max": 1000,
+   "n": "desAltroFondi[]"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione sintetica dell'attività, con eventuale indicazione dell'area tematica di riferimento",
+   "n": "summernoteDescrizione",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Risultati attesi",
+   "n": "summernoteRisultati",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-06T14:13:32.286Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "33b6e54e16a304b6",
+ "fpScuola": true,
+ "key": "curricolo/scheda-attivita#PRT",
+ "menu": "curricolo",
+ "menuVoci": [
+  {
+   "p": "curricolo/02",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "p": "curricolo/04",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "p": "curricolo/03",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "p": "curricolo/08",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "p": "curricolo/06",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "p": "curricolo/07",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "p": "curricolo/09",
+   "t": "Inclusione"
+  },
+  {
+   "p": "curricolo/17",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "p": "curricolo/15",
+   "t": "STEM/STEAM"
+  },
+  {
+   "p": "curricolo/16",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "p": "curricolo/18",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-professionale"
+  },
+  {
+   "p": "curricolo/19",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "p": "curricolo/20",
+   "t": "Progetti in raccordo con il territorio"
+  }
+ ],
+ "nascosti": [
+  "codArea",
+  "codSottoArea",
+  "descrizione",
+  "listaObiettiviFormativi[].description",
+  "listaObiettiviFormativi[].prg",
+  "listaObiettiviFormativi[].value",
+  "occorrenza",
+  "prgAttivita",
+  "prgVoce",
+  "prioritaStrategiche.aree[].codAreRav",
+  "prioritaStrategiche.aree[].codSezRav",
+  "prioritaStrategiche.aree[].perRifRav",
+  "prioritaStrategiche.aree[].rows[].numPrtTrg",
+  "risultatiAttesi",
+  "token"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "#.",
+    "valorizzazione e potenziamento delle competenze linguistiche",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Agenda SUD/NORD",
+ "url": "/PTOF/curricolo/dettaglio/attivita-voce/20/PRT/001/1/1/0"
+}

@@ -1,0 +1,62 @@
+{
+ "azioni": [
+  {
+   "path": "home/gestione",
+   "t": "gestisci piano"
+  },
+  {
+   "t": "Storico piano"
+  },
+  {
+   "path": "scuola-contesto",
+   "t": "gestisci"
+  },
+  {
+   "guard": "Genera PDF needs SIDI.allow(\"pdf\")",
+   "t": "genera pdf"
+  },
+  {
+   "guard": "button \"Pulisci sezione scuola e contesto\"",
+   "t": "Pulisci sezione"
+  },
+  {
+   "path": "scelte-strategiche",
+   "t": "gestisci"
+  },
+  {
+   "path": "curricolo",
+   "t": "gestisci"
+  },
+  {
+   "path": "modello-organizzativo",
+   "t": "gestisci"
+  },
+  {
+   "path": "monitoraggio",
+   "t": "gestisci"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "button \"Prosegui\"",
+   "mod": 1,
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:44:57.662Z",
+ "fp": "b16ba394aacf74c6",
+ "fpScuola": true,
+ "key": "home",
+ "menu": "home",
+ "nascosti": [],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

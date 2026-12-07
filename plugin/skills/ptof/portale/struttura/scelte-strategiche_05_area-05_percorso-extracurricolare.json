@@ -1,0 +1,448 @@
+{
+ "allegati": [
+  ""
+ ],
+ "azioni": [
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istr"
+  },
+  {
+   "path": "scelte-strategiche/<n>",
+   "t": "Mission e Vision"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/innovazione/05/05/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "path": "scelte-strategiche/dettaglio/innovazione/05/05/<n>",
+   "t": "Area di innovazione"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Eventuale allegato"
+  },
+  {
+   "guard": "download (zip or attachment) needs SIDI.allow(\"zip\")",
+   "t": "fa fa-download"
+  },
+  {
+   "guard": "delete button (btn-delete-file)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  },
+  {
+   "t": "SU"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo Percorso",
+   "js": true,
+   "k": "text",
+   "l": "Titolo Percorso",
+   "max": 256,
+   "n": "titolo",
+   "req": true
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento cooperativo (Cooperative learning)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Educazione tra pari e tutoraggio tra pari (Peer education e peer tutoring)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Brainstorming",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Scrittura creativa collettiva (Brainwriting)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Problem solving",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Classe capovolta (Flipped classroom)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Gioco di ruolo (Role play)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Cerchio di discussione (Circle time)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento per padronanza (Mastery learning)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Service learning",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Jigsaw",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Insegnamento reciproco (Reciprocal teaching)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Team teaching",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento situato",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Tinkering",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Coding",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Making",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Ricerca online guidata (Webquest)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Intervento TED (TED talk - Technology Entertainment Design)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Dibattito regolamentato (Debate)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento basato su problemi (PBL - Problem Based Learning)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Apprendimento basato su compiti (CBL - Challenge Based Learning)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Booktrailer",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Project work",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Hackathon",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Simulazioni ONU",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Simulazioni tribunale",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Philosophy for Children",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Mentoring",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Orientiring",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Storytelling",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Metodologia Steam",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Learning by doing",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Gamification",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Realtà aumentata",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Metaverso",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Intelligenza Artificiale",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Metodologie",
+   "k": "checkbox",
+   "l": "Writing and Reading Workshop (WRW)",
+   "n": "listaMetodologie[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Tutti i docenti",
+   "n": "listaDestinatari[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Destinatari",
+   "k": "checkbox",
+   "l": "Docenti di specifiche discipline",
+   "n": "listaDestinatari[].checked",
+   "v": "true"
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione Percorso",
+   "n": "summernoteDescrizione",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-06T12:39:45.022Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "905089c06a5845fe",
+ "fpScuola": true,
+ "key": "scelte-strategiche/05/area-05/percorso-extracurricolare",
+ "menu": "scelte-strategiche",
+ "menuVoci": [
+  {
+   "p": "scelte-strategiche/02",
+   "t": "Priorità desunte dal RAV"
+  },
+  {
+   "p": "scelte-strategiche/03",
+   "t": "Obiettivi formativi prioritari (art. 1, comma 7 L. 107/15)"
+  },
+  {
+   "p": "scelte-strategiche/04",
+   "t": "Piano di miglioramento"
+  },
+  {
+   "p": "scelte-strategiche/05",
+   "t": "Principali elementi di innovazione"
+  },
+  {
+   "p": "scelte-strategiche/07",
+   "t": "Iniziative della scuola in relazione alla «Missione 1.4-Istruzione» del PNRR"
+  },
+  {
+   "p": "scelte-strategiche/08",
+   "t": "Mission e Vision"
+  }
+ ],
+ "nascosti": [
+  "codAreRav",
+  "codSezRav",
+  "codiceObiettivo",
+  "codiceProgressivoArea",
+  "codiceTipoArea",
+  "descrizione.testo",
+  "listaDestinatari[].codice",
+  "listaDestinatari[].tipo",
+  "listaMetodologie[].codice",
+  "listaMetodologie[].descrizione",
+  "listaMetodologie[].tipo",
+  "numObiettivo",
+  "path",
+  "perRifRav",
+  "prgAttivita",
+  "prgPercorso",
+  "progressivo",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "Percorso extracurricolare",
+ "url": "/PTOF/scelte-strategiche/dettaglio/innovazione/05/05/0/percorsoxc"
+}

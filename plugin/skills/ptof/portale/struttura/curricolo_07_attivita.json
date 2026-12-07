@@ -1,0 +1,291 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Introduzione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Iniziative di ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni della Scuola per l'inclusione scolastica"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni per lo sviluppo dei processi di internazionalizzazion"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Azioni per lo sviluppo delle competenze STEM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Moduli di orientamento formativo"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo attività",
+   "js": true,
+   "k": "text",
+   "l": "Titolo attività",
+   "max": 256,
+   "n": "titoloAttivita",
+   "req": true
+  },
+  {
+   "g": "ACCESSO",
+   "js": true,
+   "k": "radio",
+   "l": "#1 - Fibra e banda ultra-larga alla porta di ogni scuola",
+   "n": "radioAzione",
+   "v": "01-01-01"
+  },
+  {
+   "g": "ACCESSO",
+   "js": true,
+   "k": "radio",
+   "l": "#2 - Cablaggio interno di tutti gli spazi delle scuole (LAN/W-Lan)",
+   "n": "radioAzione",
+   "v": "01-01-02"
+  },
+  {
+   "g": "ACCESSO",
+   "js": true,
+   "k": "radio",
+   "l": "#3 - Canone di connettività: il diritto a Internet parte a scuola",
+   "n": "radioAzione",
+   "v": "01-01-03"
+  },
+  {
+   "g": "SPAZI E AMBIENTI PER L’APPRENDIMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#4 - Ambienti per la didattica digitale integrata",
+   "n": "radioAzione",
+   "v": "01-02-01"
+  },
+  {
+   "g": "SPAZI E AMBIENTI PER L’APPRENDIMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#5 - Challenge Prize per la scuola digitale (Ideas’ Box)",
+   "n": "radioAzione",
+   "v": "01-02-02"
+  },
+  {
+   "g": "SPAZI E AMBIENTI PER L’APPRENDIMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#6 - Linee guida per politiche attive di BYOD (Bring Your Own Device)",
+   "n": "radioAzione",
+   "v": "01-02-03"
+  },
+  {
+   "g": "SPAZI E AMBIENTI PER L’APPRENDIMENTO",
+   "js": true,
+   "k": "radio",
+   "l": "#7 - Piano per l’apprendimento pratico (Sinergie - Edilizia Scolastica Innovativa)",
+   "n": "radioAzione",
+   "v": "01-02-04"
+  },
+  {
+   "g": "IDENTITA’ DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#8 - Sistema di Autenticazione unica (Single-Sign-On)",
+   "n": "radioAzione",
+   "v": "01-03-01"
+  },
+  {
+   "g": "IDENTITA’ DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#9 - Un profilo digitale per ogni studente",
+   "n": "radioAzione",
+   "v": "01-03-02"
+  },
+  {
+   "g": "IDENTITA’ DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#10 - Un profilo digitale per ogni docente",
+   "n": "radioAzione",
+   "v": "01-03-03"
+  },
+  {
+   "g": "AMMINISTRAZIONE DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#11 - Digitalizzazione amministrativa della scuola",
+   "n": "radioAzione",
+   "v": "01-04-01"
+  },
+  {
+   "g": "AMMINISTRAZIONE DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#12 - Registro elettronico per tutte le scuole primarie",
+   "n": "radioAzione",
+   "v": "01-04-02"
+  },
+  {
+   "g": "AMMINISTRAZIONE DIGITALE",
+   "js": true,
+   "k": "radio",
+   "l": "#13 - Strategia \"Dati della scuola\"",
+   "n": "radioAzione",
+   "v": "01-04-03"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_01",
+   "js": true,
+   "k": "radio",
+   "l": "Docenti",
+   "n": "radioTipoDestinatario",
+   "v": "01"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_02",
+   "js": true,
+   "k": "radio",
+   "l": "ATA",
+   "n": "radioTipoDestinatario",
+   "v": "02"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_03",
+   "js": true,
+   "k": "radio",
+   "l": "Studenti",
+   "n": "radioTipoDestinatario",
+   "v": "03"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_04",
+   "js": true,
+   "k": "radio",
+   "l": "Famiglie",
+   "n": "radioTipoDestinatario",
+   "v": "04"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "radioTipoDestinatario_99",
+   "js": true,
+   "k": "radio",
+   "l": "Altro (specificare)",
+   "n": "radioTipoDestinatario",
+   "v": "99"
+  },
+  {
+   "g": "* Destinatari",
+   "id": "desDestinatarioAltro",
+   "js": true,
+   "k": "text",
+   "l": "Destinatari",
+   "max": 256,
+   "n": "desDestinatarioAltro",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Descrizione sintetica attività",
+   "n": "summernoteDesSintetica",
+   "req": true
+  },
+  {
+   "k": "richtext",
+   "l": "Risultati attesi",
+   "n": "summernotePnsd",
+   "req": true
+  }
+ ],
+ "crawled": "2026-12-05T19:47:11.072Z",
+ "fp": "95d311fa7fe2e2b5",
+ "fpScuola": true,
+ "key": "curricolo/07/attivita",
+ "menu": "curricolo",
+ "nascosti": [
+  "desAttivita",
+  "desSinteticaAttivita",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/curricolo/dettaglioprecedente/pnsd/01/3/6/202223"
+}

@@ -1,0 +1,162 @@
+{
+ "azioni": [
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Aspetti generali"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Modello organizzativo"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Organizzazione Uffici e modalità di rapporto con l'utenza"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Reti e Convenzioni attivate"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale docente"
+  },
+  {
+   "path": "modello-organizzativo/<n>",
+   "t": "Piano di formazione del personale ATA"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "modello-organizzativo//<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "fa fa-pencil-square-o"
+  },
+  {
+   "guard": "delete button (btn-del-responsabile-ufficio)",
+   "t": "fa fa-trash"
+  },
+  {
+   "guard": "button \"Aggiungi Responsabile/Ufficio\"",
+   "t": "Aggiungi Responsabile/Ufficio"
+  },
+  {
+   "guard": "button \"Aggiungi servizio offerto\"",
+   "t": "Aggiungi servizio offerto"
+  }
+ ],
+ "campi": [
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "Organizzazione Uffici amministrativi",
+   "js": true,
+   "k": "select",
+   "l": "Accedi",
+   "n": "selectedVal"
+  },
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "Organizzazione Uffici amministrativi",
+   "js": true,
+   "k": "text",
+   "l": "Accedi",
+   "max": 256,
+   "n": "alternativeText"
+  },
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "* Funzioni",
+   "js": true,
+   "k": "textarea",
+   "l": "Accedi",
+   "n": "downBox"
+  },
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "* Funzioni",
+   "js": true,
+   "k": "select",
+   "l": "Responsabile/Ufficio",
+   "n": "selectedVal",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "* Funzioni",
+   "js": true,
+   "k": "text",
+   "l": "Altro: specificare",
+   "max": 256,
+   "n": "alternativeText",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-responsabile-ufficio-modal-body",
+   "g": "* Funzioni",
+   "js": true,
+   "k": "textarea",
+   "l": "Funzioni",
+   "n": "downBox",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-servizio-offerto-modal-body",
+   "g": "Link eventuale al servizio",
+   "js": true,
+   "k": "text",
+   "l": "Accedi",
+   "max": 256,
+   "n": "downBox"
+  },
+  {
+   "blk": ".dettaglio-servizio-offerto-modal-body",
+   "g": "Link eventuale al servizio",
+   "js": true,
+   "k": "select",
+   "l": "Servizio offerto",
+   "n": "selectedVal",
+   "req": true
+  },
+  {
+   "blk": ".dettaglio-servizio-offerto-modal-body",
+   "g": "Link eventuale al servizio",
+   "js": true,
+   "k": "text",
+   "l": "Link eventuale al servizio",
+   "max": 256,
+   "n": "downBox"
+  }
+ ],
+ "crawled": "2026-12-05T19:45:26.597Z",
+ "fp": "268346c6411e7226",
+ "fpScuola": true,
+ "key": "modello-organizzativo/03",
+ "menu": "modello-organizzativo",
+ "nascosti": [
+  "statoRecord"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "Responsabile/Ufficio",
+    "Accedi"
+   ]
+  },
+  {
+   "col": [
+    "Servizio offerto",
+    "Accedi"
+   ]
+  }
+ ],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

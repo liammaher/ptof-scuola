@@ -1,0 +1,64 @@
+{
+ "azioni": [
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Anagrafica scuola"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Analisi del contesto e dei bisogni del territorio"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Ricognizione attrezzature e infrastrutture materiali"
+  },
+  {
+   "path": "scuola-contesto/<n>",
+   "t": "Risorse professionali"
+  },
+  {
+   "guard": "button \"Pulisci\"",
+   "path": "scuola-contesto/<n>",
+   "t": "Pulisci"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "Salva"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "guard": "save or delete button",
+   "t": "IMPORTA OPPORTUNITÀ E VINCOLI DAL RAV"
+  },
+  {
+   "mod": 1,
+   "t": "x"
+  },
+  {
+   "mod": 1,
+   "t": "Annulla"
+  },
+  {
+   "guard": "path scuola-contesto/eliminaSottosezione/02",
+   "mod": 1,
+   "path": "scuola-contesto/eliminaSottosezione/<n>",
+   "t": "Prosegui"
+  }
+ ],
+ "campi": [],
+ "crawled": "2026-12-05T19:44:50.112Z",
+ "fp": "e89f878401d9d867",
+ "fpScuola": true,
+ "key": "scuola-contesto/02",
+ "menu": "scuola-contesto",
+ "nascosti": [
+  "desTesParLib",
+  "token"
+ ],
+ "tabelle": [],
+ "titolo": "SIDI PTOF - Piano Triennale Offerta Formativa",
+ "url": "/PTOF/index"
+}

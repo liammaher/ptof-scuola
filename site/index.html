@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTOF su SIDI: installazione</title>
+<meta name="description" content="Il plugin per l'app Claude che compila il PTOF della scuola su SIDI: come installarlo.">
+<style>
+  :root { --bg: #f6f7f9; --surface: #fff; --text: #1b1d21; --muted: #646a73; --line: #e0e3e8;
+          --accent: #1f4f7a; --accent-soft: #e5edf5; --focus: #2d6aa3; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --surface: #1d2024; --text: #eceef1; --muted: #a0a6ae; --line: #33373d;
+            --accent: #7fb0de; --accent-soft: #1b2530; --focus: #9cc6ec; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, Arial, sans-serif; }
+  main { max-width: 620px; margin: 0 auto; padding: 56px 16px 64px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  h1 { margin: 0 0 8px; font-size: clamp(30px, 7vw, 40px); line-height: 1.1; letter-spacing: -.02em; }
+  .lead { margin: 0 0 28px; color: var(--muted); font-size: 18px; }
+  .notice { margin: 0 0 36px; padding: 14px 16px; background: var(--accent-soft); border-radius: 12px; font-size: 15px; }
+  .notice p { margin: 0; }
+  h2 { margin: 0 0 14px; font-size: 22px; }
+  h3 { margin: 2px 0 6px; font-size: 18px; }
+  section { margin: 0 0 40px; }
+  ol { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  ol > li { position: relative; padding: 0 0 22px 50px; counter-increment: step; }
+  ol > li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 34px; height: 34px;
+                    border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft);
+                    color: var(--accent); font-weight: 700; }
+  ol > li p { margin: 0; }
+  code { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 15px; }
+  footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>PTOF su SIDI</h1>
+  <p class="lead">Il PTOF della tua scuola su SIDI, compilato da Claude. Tu entri in SIDI e rispondi
+  alle domande; Claude pubblica solo dopo il tuo «sì» in chat.</p>
+  <div class="notice"><p>Non è un prodotto del Ministero. Compila, non è una consulenza: Claude può
+  sbagliare, e il controllo finale è di chi dirige la scuola.</p></div>
+  <section aria-labelledby="installa">
+    <h2 id="installa">Installazione</h2>
+    <ol>
+      <li><h3>Apri Personalizzazione</h3><p>Nell'app Claude per computer: <strong>Personalizzazione</strong> (Customize), scheda <strong>Plugin</strong>.</p></li>
+      <li><h3>Aggiungi il marketplace</h3><p><strong>Aggiungi</strong> (Add) → <strong>Aggiungi marketplace</strong> → <strong>Aggiungi da un repository</strong>. Scrivi <code>liammaher/ptof-scuola</code>, scegli la voce e clicca <strong>Sincronizza</strong> (Sync).</p></li>
+      <li><h3>Aggiungi il plugin</h3><p>Cerca <strong>PTOF su SIDI</strong> e clicca <strong>+</strong>. Se avevi caricato un file <code>ptof.plugin</code>, rimuovi prima quello: fanno la stessa cosa.</p></li>
+      <li><h3>Comincia</h3><p>Nella cartella del PTOF metti la cartella <code>scuola/</code> con i dati della tua scuola (per ora la prepara chi ti assiste). Poi scrivi «Compiliamo il PTOF». Claude ti fa le domande; quando te lo chiede, entri in SIDI. Nel browser non premi niente.</p></li>
+    </ol>
+    <p>Per aggiornarlo: <strong>Aggiungi</strong> → <strong>Gestisci marketplace</strong> → <strong>⋯</strong>
+    accanto a ptof-scuola → <strong>Verifica aggiornamenti</strong>.</p>
+  </section>
+  <footer><a href="https://github.com/liammaher/ptof-scuola">Il repository</a> · Licenza MIT</footer>
+</main>
+</body>
+</html>

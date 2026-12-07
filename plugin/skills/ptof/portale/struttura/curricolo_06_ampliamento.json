@@ -1,0 +1,969 @@
+{
+ "azioni": [
+  {
+   "path": "curricolo/<n>",
+   "t": "Traguardi attesi in uscita"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Curricolo di Istituto"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Insegnamenti e quadri orario"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Valutazione degli apprendimenti"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Ampliamento dell'offerta formativa"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Attività previste in relazione al PNSD"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Inclusione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Internazionalizzazione"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "STEM/STEAM"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Continuità/Orientamento"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Percorsi connessi con la filiera formativa tecnologico-profe"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Benessere a scuola e prevenzione disagio e fragilità"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Progetti in raccordo con il territorio"
+  },
+  {
+   "path": "curricolo/<n>",
+   "t": "Indietro"
+  },
+  {
+   "path": "home",
+   "t": "Home"
+  },
+  {
+   "t": "Risultati di sviluppo e apprendimento nella scuola dell’infa"
+  },
+  {
+   "t": "Risultati scolastici"
+  },
+  {
+   "t": "Risultati nelle prove standardizzate nazionali"
+  },
+  {
+   "t": "Risultati a distanza"
+  },
+  {
+   "t": "Esiti in termini di benessere a scuola"
+  },
+  {
+   "t": "Metodologie"
+  },
+  {
+   "mod": 1,
+   "t": "×"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Link"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Image"
+  },
+  {
+   "mod": 1,
+   "t": "Insert Video"
+  },
+  {
+   "mod": 1,
+   "t": "Summernote #.#.#"
+  },
+  {
+   "mod": 1,
+   "t": "Project"
+  },
+  {
+   "mod": 1,
+   "t": "Issues"
+  },
+  {
+   "t": "Attività svolta in raccordo con il territorio"
+  },
+  {
+   "t": "Attività collegata al piano di miglioramento"
+  },
+  {
+   "t": "Attività realizzata con i seguenti fondi"
+  },
+  {
+   "t": "Eventuale approfondimento"
+  },
+  {
+   "guard": "button \"Salva\"",
+   "t": "Salva"
+  },
+  {
+   "mod": 1,
+   "t": "Chiudi"
+  }
+ ],
+ "campi": [
+  {
+   "g": "* Titolo attività",
+   "js": true,
+   "k": "text",
+   "l": "Titolo attività",
+   "max": 256,
+   "n": "titoloAttivita",
+   "req": true
+  },
+  {
+   "g": "* Titolo attività",
+   "js": true,
+   "k": "textarea",
+   "l": "Descrizione sintetica dell'attività con eventuale indicazione dell'area tematica di riferimento",
+   "n": "desAttivita",
+   "req": true
+  },
+  {
+   "g": "* Titolo attività",
+   "k": "checkbox",
+   "l": "",
+   "n": "listaObiettiviFormativi[].checked",
+   "righe": [
+    "1. · valorizzazione e potenziamento delle competenze linguistiche, con particolare riferimento all'italiano nonché alla lingua inglese e ad ",
+    "2. · potenziamento delle competenze matematico-logiche e scientifiche",
+    "3. · potenziamento delle competenze nella pratica e nella cultura musicali, nell'arte e nella storia dell'arte, nel cinema, nelle tecniche e",
+    "4. · sviluppo delle competenze in materia di cittadinanza attiva e democratica attraverso la valorizzazione dell'educazione interculturale e",
+    "5. · sviluppo di comportamenti responsabili ispirati alla conoscenza e al rispetto della legalità, della sostenibilità ambientale, dei beni ",
+    "6. · alfabetizzazione all'arte, alle tecniche e ai media di produzione e diffusione delle immagini",
+    "7. · potenziamento delle discipline motorie e sviluppo di comportamenti ispirati a uno stile di vita sano, con particolare riferimento all'a",
+    "8. · sviluppo delle competenze digitali degli studenti, con particolare riguardo al pensiero computazionale, all'utilizzo critico e consapev",
+    "9. · potenziamento delle metodologie laboratoriali e delle attività di laboratorio",
+    "10. · prevenzione e contrasto della dispersione scolastica, di ogni forma di discriminazione e del bullismo, anche informatico; potenziament",
+    "11. · valorizzazione della scuola intesa come comunità attiva, aperta al territorio e in grado di sviluppare e aumentare l'interazione con l",
+    "12. · apertura pomeridiana delle scuole e riduzione del numero di alunni e di studenti per classe o per articolazioni di gruppi di classi, a",
+    "13. · valorizzazione di percorsi formativi individualizzati e coinvolgimento degli alunni e degli studenti",
+    "14. · individuazione di percorsi e di sistemi funzionali alla premialità e alla valorizzazione del merito degli alunni e degli studenti",
+    "15. · definizione di un sistema di orientamento"
+   ],
+   "v": "true"
+  },
+  {
+   "blk": "#collapse-area-0",
+   "g": "Priorità",
+   "k": "textarea",
+   "l": "",
+   "n": ""
+  },
+  {
+   "blk": "#collapse-area-0",
+   "g": "Traguardi",
+   "k": "checkbox",
+   "l": "",
+   "n": "prioritaStrategiche.aree[].rows[].checked",
+   "v": "true"
+  },
+  {
+   "g": "Traguardi",
+   "js": true,
+   "k": "textarea",
+   "l": "Risultati attesi",
+   "n": "desObiettiviForm",
+   "req": true
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-01",
+   "k": "checkbox",
+   "l": "Gruppi classe",
+   "n": "listeDestinatari[].codDestinatario",
+   "v": "01"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-02",
+   "k": "checkbox",
+   "l": "Classi aperte verticali",
+   "n": "listeDestinatari[].codDestinatario",
+   "v": "02"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-03",
+   "k": "checkbox",
+   "l": "Classi aperte parallele",
+   "n": "listeDestinatari[].codDestinatario",
+   "v": "03"
+  },
+  {
+   "g": "Destinatari",
+   "id": "checkBoxDest-04",
+   "k": "checkbox",
+   "l": "Altro",
+   "n": "listeDestinatari[].codDestinatario",
+   "v": "04"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "risorseMateriali[].listaAttrezzature[].flagHasScuola"
+  },
+  {
+   "g": "Laboratori",
+   "k": "text",
+   "l": "Risorsa esterna (specificare)",
+   "max": 256,
+   "n": "risorseMateriali[].listaAttrezzature[].desAttrezzaturaAltro"
+  },
+  {
+   "g": "Strutture sportive",
+   "id": "codTipiRisorseProf",
+   "js": true,
+   "k": "select",
+   "l": "Risorse professionali",
+   "n": "codTipiRisorseProf",
+   "opt": [
+    "Specificare il tipo di risorsa professionale",
+    "Interno",
+    "Esterno",
+    "Altro"
+   ]
+  },
+  {
+   "g": "Strutture sportive",
+   "k": "text",
+   "l": "Specificare",
+   "max": 60,
+   "n": "desTipoRisorsaIsAltro"
+  },
+  {
+   "blk": "#collapse-6",
+   "g": "Attività svolta in raccordo con il territorio",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagRaccordoTerritorio",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-6",
+   "g": "Attività svolta in raccordo con il territorio",
+   "k": "radio",
+   "l": "No",
+   "n": "flagRaccordoTerritorio",
+   "v": "N"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "retiCollegate"
+  },
+  {
+   "blk": "#collapse-7",
+   "g": "Attività collegata al piano di miglioramento",
+   "k": "radio",
+   "l": "Sì",
+   "n": "flagCollegataPdm",
+   "v": "S"
+  },
+  {
+   "blk": "#collapse-7",
+   "g": "Attività collegata al piano di miglioramento",
+   "k": "radio",
+   "l": "No",
+   "n": "flagCollegataPdm",
+   "v": "N"
+  },
+  {
+   "k": "checkbox",
+   "l": "(dato della scuola)",
+   "n": "percorsiCollegati"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "Fondo FIS",
+   "n": "fondiScelti",
+   "v": "001"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "PON",
+   "n": "fondiScelti",
+   "v": "002"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "PNRR",
+   "n": "fondiScelti",
+   "v": "003"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "Agenda SUD",
+   "n": "fondiScelti",
+   "v": "004"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "Agenda Nord",
+   "n": "fondiScelti",
+   "v": "005"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "Piano estate",
+   "n": "fondiScelti",
+   "v": "006"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "checkbox",
+   "l": "",
+   "n": "fondiScelti",
+   "v": "999"
+  },
+  {
+   "blk": "#collapse-8",
+   "g": "Attività realizzata con i seguenti fondi",
+   "k": "text",
+   "l": "Altro (specificare)",
+   "max": 1000,
+   "n": "desAltroFondi[]"
+  },
+  {
+   "k": "richtext",
+   "l": "Eventuale approfondimento",
+   "n": "summernoteAmpliamento"
+  }
+ ],
+ "crawled": "2026-12-05T20:57:39.223Z",
+ "editor": {
+  "limitChars": 0,
+  "maxTextLength": 0
+ },
+ "fp": "e2349642dfa8643e",
+ "fpScuola": true,
+ "key": "curricolo/06/ampliamento",
+ "menu": "curricolo",
+ "nascosti": [
+  "desEventualeApprofondimento",
+  "listaObiettiviFormativi[].description",
+  "listaObiettiviFormativi[].prg",
+  "listaObiettiviFormativi[].value",
+  "prgAttivita",
+  "prioritaStrategiche.aree[].codAreRav",
+  "prioritaStrategiche.aree[].codSezRav",
+  "prioritaStrategiche.aree[].perRifRav",
+  "prioritaStrategiche.aree[].rows[].numPrtTrg",
+  "risorseMateriali[].codGruppo",
+  "risorseMateriali[].desGruppo",
+  "risorseMateriali[].listaAttrezzature[].codAttrezzatura",
+  "risorseMateriali[].listaAttrezzature[].desAttrezzatura",
+  "risorseMateriali[].listaAttrezzature[].flagHasScuolaRicognizione",
+  "risorseMateriali[].listaAttrezzature[].flagIsAltro",
+  "risorseMateriali[].listaAttrezzature[].progressivo",
+  "sel_MET",
+  "token"
+ ],
+ "statiVoce": [
+  "Selezionare",
+  "Presente a regime",
+  "In fase di attivazione"
+ ],
+ "tabelle": [
+  {
+   "col": [
+    "#.",
+    "valorizzazione e potenziamento delle competenze linguistiche",
+    ""
+   ]
+  }
+ ],
+ "titolo": "Ampliamento dell'offerta formativa",
+ "url": "/PTOF/curricolo/dettaglio/ampliamento/30",
+ "voci": [
+  {
+   "k": "MET|001|1|1",
+   "l": "Didattica laboratoriale (learning by doing)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|2|1",
+   "l": "Apprendimento cooperativo (cooperative learning)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|3|1",
+   "l": "Jigsaw / puzzle di gruppo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|4|1",
+   "l": "Peer tutoring",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|5|1",
+   "l": "Peer education",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|6|1",
+   "l": "Tutoring tra classi diverse (cross-age tutoring)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|7|1",
+   "l": "Flipped classroom (classe capovolta)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|8|1",
+   "l": "Problem solving",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|9|1",
+   "l": "Problem posing",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|10|1",
+   "l": "Inquiry Based Learning (apprendimento per scoperta/indagine)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|11|1",
+   "l": "Project Based Learning",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|12|1",
+   "l": "Challenge Based Learning",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|13|1",
+   "l": "Task Based Learning",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|14|1",
+   "l": "Debate (argomentazione strutturata)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|15|1",
+   "l": "Role playing",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|16|1",
+   "l": "Simulazione e giochi di simulazione",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|17|1",
+   "l": "Gamification e game based learning",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|18|1",
+   "l": "Escape room didattica",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|19|1",
+   "l": "Webquest",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|20|1",
+   "l": "Brainstorming",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|21|1",
+   "l": "Mappe concettuali e mentali condivise",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|22|1",
+   "l": "Circle time",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|23|1",
+   "l": "Discussione guidata e conversazione clinica",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|24|1",
+   "l": "Tinkering e making",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|25|1",
+   "l": "Storytelling",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|26|1",
+   "l": "Digital storytelling",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|27|1",
+   "l": "Compiti di realtà e apprendimento situato",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|28|1",
+   "l": "Case study (studio di caso)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|29|1",
+   "l": "Service learning",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|30|1",
+   "l": "Outdoor education",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|31|1",
+   "l": "Didattica per scenari (scenario based learning)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|32|1",
+   "l": "Apprendistato cognitivo (modeling, coaching, scaffolding, fading)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|33|1",
+   "l": "Didattica per concetti / per situazioni",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|34|1",
+   "l": "Ricerca-azione",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|35|1",
+   "l": "Learning by teaching (insegnare per apprendere)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|36|1",
+   "l": "Didattica narrativa",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|37|1",
+   "l": "Didattica euristico-partecipativa",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|001|38|1",
+   "l": "Studio di ambiente e uscite sul territorio",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|19|1",
+   "l": "Personalizzazione dei percorsi",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|1|1",
+   "l": "Individualizzazione degli obiettivi",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|2|1",
+   "l": "Didattica inclusiva e Universal Design for Learning (UDL)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|3|1",
+   "l": "Uso di mediatori didattici differenziati (attivi, iconici, analogici, simbolici)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|4|1",
+   "l": "Valorizzazione degli stili cognitivi e di apprendimento",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|5|1",
+   "l": "Riferimento alle intelligenze multiple (Gardner)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|6|1",
+   "l": "Attenzione alla zona di sviluppo prossimale",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|7|1",
+   "l": "Scaffolding e progressiva riduzione dell'aiuto",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|8|1",
+   "l": "Sviluppo dell'autonomia e dell'imparare a imparare",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|9|1",
+   "l": "Metacognizione e riflessione sul processo di apprendimento",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|10|1",
+   "l": "Coinvolgimento degli alunni nella progettazione delle attività",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|11|1",
+   "l": "Negoziazione degli obiettivi e patto formativo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|12|1",
+   "l": "Contratto formativo condiviso",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|13|1",
+   "l": "Valorizzazione degli errori come risorsa di apprendimento",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|14|1",
+   "l": "Attenzione alle preconoscenze e alle misconcezioni",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|15|1",
+   "l": "Motivazione intrinseca e ancoraggio all'esperienza vissuta",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|16|1",
+   "l": "Cura del clima relazionale e del benessere in classe",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|17|1",
+   "l": "Educazione tra pari sui temi trasversali",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|002|18|1",
+   "l": "Percorsi di orientamento formativo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|1|1",
+   "l": "Uso delle TIC come supporto ordinario",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|2|1",
+   "l": "LIM / monitor interattivo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|3|1",
+   "l": "Piattaforme digitali e classi virtuali",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|4|1",
+   "l": "Ambienti di scrittura e documenti collaborativi",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|5|1",
+   "l": "App e software specifici per la disciplina",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|6|1",
+   "l": "Coding e pensiero computazionale",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|7|1",
+   "l": "Robotica educativa",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|8|1",
+   "l": "Realtà aumentata (AR)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|9|1",
+   "l": "Realtà virtuale (VR)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|10|1",
+   "l": "Stampa 3D e modellazione digitale",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|11|1",
+   "l": "Podcast e produzioni audio",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|12|1",
+   "l": "Video making e montaggio",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|13|1",
+   "l": "Uso critico e consapevole dell'IA generativa",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|14|1",
+   "l": "BYOD (uso didattico dei dispositivi personali)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|15|1",
+   "l": "Educazione ai media e media literacy",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|16|1",
+   "l": "Cittadinanza digitale e sicurezza in rete",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|17|1",
+   "l": "Setting d'aula flessibile e modulare",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|18|1",
+   "l": "Disposizione a isole / a ferro di cavallo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|19|1",
+   "l": "Aule tematiche e ambienti decentrati (laboratori, biblioteca, palestra, giardino)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|20|1",
+   "l": "Angoli attrezzati e spazi per il lavoro autonomo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|003|21|1",
+   "l": "Uso di spazi esterni alla scuola (musei, aziende, enti, associazioni)",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|1|1",
+   "l": "Interdisciplinarità e trasversalità dei saperi",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|2|1",
+   "l": "Curricolo verticale e continuità tra ordini di scuola",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|3|1",
+   "l": "Codocenza e compresenza",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|4|1",
+   "l": "Team teaching e programmazione condivisa",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|5|1",
+   "l": "Gruppi eterogenei",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|6|1",
+   "l": "Gruppi di livello",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|7|1",
+   "l": "Classi aperte e gruppi elettivi",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|8|1",
+   "l": "Didattica modulare e flessibilità oraria",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|9|1",
+   "l": "Rotazione dei ruoli all'interno del gruppo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|10|1",
+   "l": "Alternanza di momenti individuali, in coppia, in piccolo e grande gruppo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|11|1",
+   "l": "Collaborazione con esperti esterni",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|12|1",
+   "l": "Coinvolgimento delle famiglie",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|13|1",
+   "l": "Reti di scuole e partenariati con il territorio",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|14|1",
+   "l": "Raccordo con i traguardi delle Indicazioni Nazionali e le competenze chiave europee",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|15|1",
+   "l": "Integrazione con l'Educazione civica",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|004|16|1",
+   "l": "Riferimento agli obiettivi dell'Agenda 2030",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|1|1",
+   "l": "Valutazione autentica e per competenze",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|2|1",
+   "l": "Valutazione formativa in itinere",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|3|1",
+   "l": "Rubriche di valutazione condivise con gli alunni",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|4|1",
+   "l": "Griglie di osservazione sistematica del processo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|5|1",
+   "l": "Autovalutazione dell'alunno",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|6|1",
+   "l": "Valutazione tra pari",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|7|1",
+   "l": "Feedback formativo continuo e descrittivo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|8|1",
+   "l": "Giudizi descrittivi e livelli di padronanza",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|9|1",
+   "l": "Diario di bordo",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|10|1",
+   "l": "Portfolio delle competenze",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|11|1",
+   "l": "Certificazione delle competenze",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|12|1",
+   "l": "Documentazione fotografica e multimediale del percorso",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|13|1",
+   "l": "Restituzione e condivisione pubblica del prodotto finale",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|14|1",
+   "l": "Monitoraggio e revisione in itinere della progettazione",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|15|1",
+   "l": "Autovalutazione del docente sull'efficacia del percorso",
+   "tipo": "A"
+  },
+  {
+   "k": "MET|005|16|1",
+   "l": "Valutazione senza voto",
+   "tipo": "A"
+  }
+ ]
+}
